@@ -1,0 +1,26 @@
+# Paths: how the lines of a spell run from one place to another. curve how many bends, how strong, how fast it moves along. even yes: also strong at its ends
+Straight: line 1 0 0; suits order, light, offensive
+Bow: hop 1 1 0; suits hunt, calm
+Counter bow: hop 1 -1 0; suits hunt, trick
+Gentle wave: wave 1 0.9 0.4; suits sea, wind, calm
+River: noise 2.5 1.4 0.3; suits water, life
+Serpent: wave 2.5 1.2 1.2; suits beast, poison
+Ripples: wave 5 0.6 2; suits sound, sea
+Zigzag: tri 3 1.1 0; suits lightning, war
+Tight zigzag: tri 6 0.7 1.5; suits lightning, craft
+Lightning path: jitter 7 1 0; suits lightning, chaotic
+Stairs: flip 2.5 0.8 0; suits order, metal
+Battlement: flip 4 0.7 1; suits guard, earth
+Shiver: noise 9 0.6 4; suits cold, fear
+Smoke trail: noise 3 1.6 1.2; suits smoke, spirit
+Crooked: noise 4 1.5 0; suits trick, decay
+Cracks: jitter 5 0.8 0; suits earth, ruin
+Pulse line: pop 3 1.3 1.5; suits heart, blood
+Heart monitor: beat 2.5 1.4 1; suits heart, life
+Breakers: saw 3 0.9 1; suits sea, power
+Saw: saw 6 0.7 0.5; suits metal, hunger
+Spring: wave 7 1 0.8; suits craft, luck
+Lasso: wave 1.5 1.6 1.4; suits bond, freedom
+Branch: tri 1.5 1.2 0; suits growth, nature
+Vine: wave 2 1.1 0.15; suits growth, nature, vine
+Drunken: noise 1.5 2 0.8; suits luck, chaotic

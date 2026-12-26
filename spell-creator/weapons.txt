@@ -1,0 +1,102 @@
+# Weapons a skill can conjure or strengthen. One per line: reach in meters · words for names. Which class uses which is in stones.txt.
+Sword: reach 2.5; words Sword, Edge, Blade
+Greatsword: reach 3; words Greatsword, Cleaver, Claymore
+Axe: reach 2.5; words Axe, Hatchet, Splitter
+Warhammer: reach 2.5; words Hammer, Maul, Mallet
+Spear: reach 4; words Spear, Lance, Pike
+Dagger: reach 1.5; words Dagger, Knife, Fang
+Bow: reach 14; words Bow, Longbow, String
+Crossbow: reach 12; words Crossbow, Arbalest, Trigger
+Gauntlet: reach 1.5; words Gauntlet, Knuckle, Fist
+Scythe: reach 3.5; words Scythe, Reaper, Sickle
+Whip: reach 5; words Whip, Lash, Coil
+Staff: reach 3; words Staff, Rod, Scepter
+# From here on: sorts of the weapons above. A class that may use a Sword may use every sort of sword. How it looks: art/made-parts.txt.
+Katana: kind Sword; words Katana, Blade, Draw
+Rapier: kind Sword; reach 3; words Rapier, Foil, Point
+Scimitar: kind Sword; words Scimitar, Crescent, Curve
+Longsword: kind Sword; reach 3; words Longsword, Steel, Edge
+Cutlass: kind Sword; words Cutlass, Boarding Blade, Hook
+Saber: kind Sword; words Saber, Slash, Cavalry Blade
+Falchion: kind Sword; words Falchion, Chopper, Edge
+Flamberge: kind Greatsword; words Flamberge, Wave Blade, Tongue
+Zweihander: kind Greatsword; reach 3.5; words Zweihander, Two-hander, Reach
+Executioner sword: kind Greatsword; words Verdict, Headsman, Drop
+Buster sword: kind Greatsword; words Buster, Slab, Wall
+Bone cleaver: kind Greatsword; words Cleaver, Jaw, Butcher
+Hatchet: kind Axe; reach 2; words Hatchet, Chop, Handaxe
+Battle axe: kind Axe; words Battle Axe, Crescent, Splitter
+Double axe: kind Axe; words Labrys, Double Axe, Twin Edge
+Halberd: kind Axe; reach 4; words Halberd, Poleaxe, Hook
+Pickaxe: kind Axe; words Pickaxe, Pick, Breaker
+Tomahawk: kind Axe; words Tomahawk, Throw, Feather Axe
+Mace: kind Warhammer; words Mace, Crown, Crusher
+Morning star: kind Warhammer; words Morning Star, Spikes, Dawn
+Maul: kind Warhammer; reach 3; words Maul, Sledge, Pounder
+Flail: kind Warhammer; reach 3.5; words Flail, Swing, Chain
+Club: kind Warhammer; words Club, Cudgel, Bludgeon
+Gavel: kind Warhammer; words Gavel, Ruling, Order
+Anchor: kind Warhammer; reach 3.5; words Anchor, Drag, Harbor
+Pike: kind Spear; reach 5; words Pike, Hedge, Reach
+Trident: kind Spear; words Trident, Fork, Tide
+Lance: kind Spear; reach 5; words Lance, Joust, Charge
+Javelin: kind Spear; reach 10; words Javelin, Throw, Flight
+Glaive: kind Spear; words Glaive, Arc, Moon
+Harpoon: kind Spear; reach 8; words Harpoon, Barb, Whaler
+Partisan: kind Spear; words Partisan, Guard, Wing
+Stiletto: kind Dagger; words Stiletto, Needle, Prick
+Kris: kind Dagger; words Kris, Ripple, Serpent
+Sickle blade: kind Dagger; words Sickle, Hook, Reaping
+Throwing knife: kind Dagger; reach 8; words Throwing Knife, Flick, Glint
+Claw dagger: kind Dagger; words Claw, Talon, Scratch
+Bone knife: kind Dagger; words Bone Knife, Splinter, Marrow
+Letter opener: kind Dagger; words Letter Opener, Secret, Seal
+Longbow: kind Bow; reach 16; words Longbow, Draw, Yew
+Shortbow: kind Bow; reach 11; words Shortbow, Snap, Quickdraw
+Recurve bow: kind Bow; words Recurve, Curve, Tension
+Bone bow: kind Bow; words Bone Bow, Rib, Sinew
+Horn bow: kind Bow; words Horn Bow, Antler, Echo
+War bow: kind Bow; reach 15; words War Bow, Volley, Yeoman
+Harp bow: kind Bow; words Harp Bow, String, Chord
+Heavy crossbow: kind Crossbow; reach 14; words Arbalest, Siege, Crank
+Hand crossbow: kind Crossbow; reach 9; words Hand Crossbow, Snap, Trigger
+Repeater: kind Crossbow; reach 10; words Repeater, Rattle, Magazine
+Ballista: kind Crossbow; reach 16; words Ballista, Siege, Beam
+Bolt thrower: kind Crossbow; words Bolt Thrower, Launcher, Rail
+Claws: kind Gauntlet; words Claws, Talons, Rake
+Brass knuckles: kind Gauntlet; words Knuckles, Punch, Brass
+Iron fist: kind Gauntlet; words Iron Fist, Grip, Press
+Spiked glove: kind Gauntlet; words Spiked Glove, Thorns, Jab
+Stone fist: kind Gauntlet; words Stone Fist, Quarry, Slam
+Katar: kind Gauntlet; reach 2; words Katar, Punch Blade, Lion's Tooth
+Bracers: kind Gauntlet; words Bracers, Ward, Wrist
+War scythe: kind Scythe; words War Scythe, Harvest, Swath
+Kama: kind Scythe; reach 2; words Kama, Rice Blade, Hook
+Moon scythe: kind Scythe; words Moon Scythe, Crescent, Waning
+Bone scythe: kind Scythe; words Bone Scythe, Rib, Grim
+Thorn scythe: kind Scythe; words Thorn Scythe, Bramble, Reap
+Chain whip: kind Whip; words Chain Whip, Links, Rattle
+Thorn whip: kind Whip; words Thorn Whip, Bramble, Vine
+Lasso: kind Whip; reach 7; words Lasso, Loop, Rope
+Cat o' nine: kind Whip; reach 4; words Nine Tails, Scourge, Welt
+Bladed whip: kind Whip; words Bladed Whip, Segment, Serpent
+Spine whip: kind Whip; words Spine Whip, Vertebra, Crack
+Wand: kind Staff; reach 8; words Wand, Flick, Spark
+Scepter: kind Staff; words Scepter, Reign, Orb
+Crook: kind Staff; words Crook, Shepherd, Bend
+Quarterstaff: kind Staff; words Quarterstaff, Pole, Balance
+Crystal staff: kind Staff; reach 6; words Crystal Staff, Facet, Focus
+Skull staff: kind Staff; reach 6; words Skull Staff, Grin, Last Word
+Lantern staff: kind Staff; words Lantern Staff, Lamp, Vigil
+Totem staff: kind Staff; words Totem Staff, Ancestor, Carving
+Branch: kind Staff; words Branch, Root, Bud
+Censer: kind Staff; words Censer, Incense, Swing
+Great hammer: kind Warhammer; reach 3; words Great Hammer, Quake, Forgefall
+Sword breaker: kind Dagger; words Sword Breaker, Notch, Catch
+Machete: kind Sword; words Machete, Undergrowth, Hack
+Broken sword: kind Sword; reach 2; words Broken Sword, Remnant, Stump
+Glass sword: kind Sword; words Glass Sword, Splinter, Clarity
+Boomerang: kind Crossbow; reach 9; words Boomerang, Return, Bend
+War fan: kind Dagger; reach 2; words War Fan, Fold, Breeze
+Great bow: kind Bow; reach 16; words Great Bow, Giant, Horizon
+Serpent staff: kind Staff; words Serpent Staff, Coil, Fang

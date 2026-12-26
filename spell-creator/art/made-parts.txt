@@ -1,0 +1,196 @@
+# When a spell may have a part made just for it. A shape or weapon type: what to make, then options. A look word: how it changes the options (+ or -).
+# What to make: Runes, Crystals, Weapons, Shapes. Options are those of the Art tuning screen; "drawn X" is a drawing plan from drawn-shapes.txt.
+# A shape that has a plan with its own name in drawn-shapes.txt needs no line here. Any other uses the pictures in the folders.
+Rune: Runes
+Shard: Crystals
+Spike: Crystals; form Cluster; sharp +0.3
+Blade: Weapons; weapon Sword
+Star: Crystals; form Burst
+Sharp: sharp +0.3
+Heavy: thick +0.3; length -0.15
+Soft: sharp -0.5; spikes -0.3; curves +0.3
+Jagged: sharp +0.2; wear +0.25; spikes +0.2
+Smooth: wear -0.5; sharp -0.3; curves +0.4; engrave -0.3
+Spiked: spikes +0.6
+Hollow: thick -0.2; hot -0.3
+Cracked: wear +0.6
+Glowing: hot +0.4
+Dark: hot -0.3
+Frozen: facets +0.2; sharp +0.2
+Burning: curves +0.3; hot +0.2
+Liquid: curves +0.5; sharp -0.3
+Crystal: facets +0.4
+Metallic: engrave +0.2; ornament +0.2
+Living: curves +0.3; even -0.3
+Ancient: wear +0.4; engrave +0.4
+Chaotic: wild +0.3; even -0.6; complex +0.2
+# Sorts of weapons.
+Katana: Weapons; weapon Sword; blade Curved; length +0.2; thick -0.3; spikes -0.3
+Rapier: Weapons; weapon Sword; blade Tapered; thick -0.5; length +0.25; ornament +0.4
+Scimitar: Weapons; weapon Sword; blade Curved; thick +0.4
+Longsword: Weapons; weapon Sword; blade Straight; length +0.3
+Cutlass: Weapons; weapon Sword; blade Hooked; length -0.25; thick +0.3
+Saber: Weapons; weapon Sword; blade Curved; ornament +0.3
+Falchion: Weapons; weapon Sword; blade Hooked; thick +0.5
+Machete: Weapons; weapon Sword; blade Leaf; ornament -0.4; thick +0.3; length -0.15
+Broken sword: Weapons; weapon Sword; blade Broken; wear +0.5
+Glass sword: Weapons; weapon Sword; blade Tapered; facets +0.4; hot +0.4; sharp +0.3
+Flamberge: Weapons; weapon Greatsword; blade Wavy
+Zweihander: Weapons; weapon Greatsword; blade Straight; length +0.4; thick -0.2
+Executioner sword: Weapons; weapon Greatsword; blade Straight; sharp -0.6; engrave +0.4
+Buster sword: Weapons; weapon Greatsword; blade Straight; thick +0.6; ornament -0.3
+Bone cleaver: Weapons; weapon Greatsword; blade Toothed; wear +0.3; thick +0.3
+Hatchet: Weapons; weapon Axe; length -0.4; ornament -0.3
+Battle axe: Weapons; weapon Axe; thick +0.4; ornament +0.2
+Double axe: Weapons; weapon Axe; thick +0.3; ornament +0.6; even +0.2
+Halberd: Shapes; drawn Halberd tool
+Pickaxe: Shapes; drawn Pick tool
+Tomahawk: Weapons; weapon Axe; length -0.2; ornament +0.5; thick -0.3
+Mace: Shapes; drawn Mace tool
+Morning star: Shapes; drawn Star tool
+Maul: Weapons; weapon Warhammer; thick +0.4; length +0.2; sharp -0.4
+Flail: Shapes; drawn Flail tool
+Club: Shapes; drawn Club tool
+Gavel: Shapes; drawn Gavel tool
+Anchor: Shapes; drawn Anchor
+Great hammer: Weapons; weapon Warhammer; thick +0.5; ornament +0.3
+Pike: Weapons; weapon Spear; blade Tapered; length +0.4; thick -0.4
+Trident: Shapes; drawn Trident
+Lance: Weapons; weapon Spear; blade Tapered; length +0.4; thick +0.4
+Javelin: Weapons; weapon Spear; blade Leaf; length -0.3; thick -0.4; ornament -0.4
+Glaive: Shapes; drawn Glaive tool
+Harpoon: Shapes; drawn Harpoon tool
+Partisan: Weapons; weapon Spear; blade Leaf; ornament +0.5; thick +0.2
+Stiletto: Weapons; weapon Dagger; blade Tapered; thick -0.5; length +0.3
+Kris: Weapons; weapon Dagger; blade Wavy; length +0.2
+Sickle blade: Shapes; drawn Sickle
+Throwing knife: Weapons; weapon Dagger; blade Leaf; ornament -0.4; thick -0.1
+Claw dagger: Weapons; weapon Dagger; blade Curved; thick +0.2
+Bone knife: Weapons; weapon Dagger; blade Toothed; wear +0.4
+Letter opener: Weapons; weapon Dagger; blade Straight; thick -0.4; ornament +0.5
+Sword breaker: Shapes; drawn Breaker tool
+War fan: Shapes; drawn Fan
+Longbow: Weapons; weapon Bow; length +0.4; ornament -0.2
+Shortbow: Weapons; weapon Bow; length -0.4
+Recurve bow: Weapons; weapon Bow; ornament +0.3; thick +0.2
+Bone bow: Weapons; weapon Bow; wear +0.4; spikes +0.3
+Horn bow: Weapons; weapon Bow; thick +0.4; spikes +0.2
+War bow: Weapons; weapon Bow; length +0.3; thick +0.3
+Harp bow: Shapes; drawn Harp
+Great bow: Weapons; weapon Bow; length +0.5; thick +0.5; ornament +0.3
+Heavy crossbow: Weapons; weapon Crossbow; thick +0.5
+Hand crossbow: Weapons; weapon Crossbow; length -0.5; thick -0.2
+Repeater: Weapons; weapon Crossbow; ornament +0.5
+Ballista: Shapes; drawn Ballista tool
+Bolt thrower: Weapons; weapon Crossbow; thick +0.2; length +0.3; spikes +0.3
+Boomerang: Shapes; drawn Boomerang tool
+Claws: Shapes; drawn Claws tool
+Brass knuckles: Shapes; drawn Knuckles tool
+Iron fist: Weapons; weapon Gauntlet; thick +0.4; ornament +0.4
+Spiked glove: Weapons; weapon Gauntlet; spikes +0.6
+Stone fist: Weapons; weapon Gauntlet; thick +0.5; wear +0.5; sharp -0.3
+Katar: Shapes; drawn Katar tool
+Bracers: Shapes; drawn Bracers tool
+War scythe: Weapons; weapon Scythe; length +0.4
+Kama: Shapes; drawn Kama tool
+Moon scythe: Weapons; weapon Scythe; thick +0.4; hot +0.3
+Bone scythe: Weapons; weapon Scythe; wear +0.4
+Thorn scythe: Weapons; weapon Scythe; spikes +0.6
+Chain whip: Weapons; weapon Whip; ornament +0.4
+Thorn whip: Weapons; weapon Whip; spikes +0.6
+Lasso: Shapes; drawn Lasso tool
+Cat o' nine: Weapons; weapon Whip; thick -0.2; complex +0.4
+Bladed whip: Weapons; weapon Whip; spikes +0.3; ornament +0.5; thick +0.3
+Spine whip: Shapes; drawn Spine tool
+Wand: Shapes; drawn Wand tool
+Scepter: Weapons; weapon Staff; length -0.3; ornament +0.6
+Crook: Shapes; drawn Crook tool
+Quarterstaff: Weapons; weapon Staff; ornament -0.4; length +0.3
+Crystal staff: Weapons; weapon Staff; facets +0.4; hot +0.3
+Skull staff: Shapes; drawn Skull tool
+Lantern staff: Shapes; drawn Lantern tool
+Totem staff: Shapes; drawn Totem tool
+Branch: Shapes; drawn Branch
+Censer: Shapes; drawn Censer tool
+Serpent staff: Shapes; drawn Serpent tool
+# Look words: how they change a drawing.
+Mossy: curves +0.3; wear +0.1
+Rusty: wear +0.5; engrave +0.1
+Gilded: ornament +0.5; engrave +0.3
+Silvery: ornament +0.2; hot +0.2
+Bronze: engrave +0.3; thick +0.1
+Marble: sharp -0.1; wear +0.05
+Glassy: facets +0.4; hot +0.3
+Pearly: sharp -0.4; hot +0.3
+Velvet: sharp -0.4; round +0.2
+Silken: curves +0.4; thick -0.2
+Leathery: wear +0.1; engrave +0.1
+Woolly: sharp -0.5; thick +0.2
+Feathered: curves +0.2; thick -0.1
+Scaly: engrave +0.4; sharp +0.1
+Furry: wear +0.1; sharp -0.1
+Barbed: spikes +0.5; thick -0.1
+Thorny: spikes +0.6; curves +0.2
+Knotted: complex +0.3; curves +0.3
+Twisted: curves +0.5; even -0.5
+Coiled: curves +0.6
+Woven: complex +0.4; engrave +0.3
+Tangled: complex +0.4; even -0.5
+Frayed: wear +0.4; thick -0.2
+Torn: wear +0.6
+Shattered: wear +0.7; sharp +0.2
+Splintered: wear +0.4; sharp +0.3
+Chipped: wear +0.4
+Pitted: wear +0.3; round -0.1
+Molten: curves +0.3; hot +0.4
+Smoldering: hot +0.1; wear +0.2
+Charred: hot -0.3; wear +0.4
+Sooty: hot -0.3; round -0.1
+Ashen: hot -0.2; wear +0.3
+Blazing: hot +0.4; spikes +0.1
+Flickering: curves +0.3; hot +0.2
+Radiant: hot +0.5; spikes +0.1
+Shimmering: hot +0.3; facets +0.2
+Sparkling: facets +0.3; dots +0.3
+Pale: hot +0.1; outline -0.5
+Faded: wear +0.3; hot -0.2
+Dim: hot -0.2
+Shadowed: hot -0.3; round +0.1
+Moonlit: hot +0.2; curves +0.2
+Starry: dots +0.5; hot +0.2
+Misty: sharp -0.4; hot -0.1
+Foggy: sharp -0.5; hot -0.2
+Dewy: dots +0.4; hot +0.2
+Dripping: curves +0.4; sharp -0.2
+Slimy: curves +0.4; sharp -0.5
+Oily: curves +0.3; hot +0.1
+Bubbling: dots +0.5; sharp -0.3
+Foaming: sharp -0.4; dots +0.3
+Icy: facets +0.3; sharp +0.2
+Snowy: sharp -0.2; hot +0.2
+Windswept: curves +0.3; even -0.4
+Dusty: wear +0.2; hot -0.1
+Sandy: round -0.1; wear +0.2
+Muddy: sharp -0.4; hot -0.2
+Stony: thick +0.2; wear +0.2
+Earthen: thick +0.2; sharp -0.1
+Wooden: engrave +0.2; wear +0.1
+Leafy: curves +0.3; complex +0.2
+Blooming: curves +0.4; ornament +0.3
+Withered: wear +0.4; thick -0.3
+Rotten: wear +0.5; sharp -0.2
+Bony: thick -0.2; hot +0.1
+Bloody: curves +0.2; dots +0.3
+Veined: engrave +0.4; curves +0.2
+Pulsing: hot +0.3; round +0.2
+Humming: even +0.2; engrave +0.2
+Magnetic: even +0.2; thick +0.1
+Charged: sharp +0.2; hot +0.3
+Clockwork: even +0.2; complex +0.3; ornament +0.2
+Carved: engrave +0.6
+Jeweled: ornament +0.6; facets +0.3
+Painted: ornament +0.3; shades -2
+Hooked: spikes +0.3; curves +0.3
+Swollen: thick +0.4; sharp -0.3
+Slender: thick -0.4; length +0.3
+Huge: thick +0.3; length +0.2

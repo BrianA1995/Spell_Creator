@@ -1,0 +1,104 @@
+# Colours, dark to bright, six for each damage type. A crest may have its own line, which then goes first. Any number of colours works.
+Physical: 2b1d24 5c3a3a 94614e c79a72 eacfa0 fff6dc
+Fire: 3a0d1c 8a1f1f d1441f f58a2a ffcf5a fff6cf
+Water: 0c1a45 17408a 1f78c4 3fb4e6 93e6f5 f0ffff
+Ice: 1c2a5c 3d62a8 6ba5dc a5d9f2 dcf6fc ffffff
+Lightning: 1f1550 4a35b0 7a6cf0 ffe14a fff29a ffffff
+Wind: 16383c 2c6f68 5db098 9fdcb8 daf6d8 ffffff
+Earth: 2a1a14 5b3a22 8f6232 c0924c e3c882 fbf0c4
+Nature: 0f2c1e 1e5a30 3d9440 84c84a cdec74 fbffd0
+Light: 5a3413 a86a1f e6a93a ffd979 fff2bd ffffff
+Shadow: 120a24 2e1a52 55328c 8455bd ba8fe0 f0d8ff
+Poison: 16240f 33541a 5f8f1e 9ccb2b d9f25a fbffc4
+Blood: 26060f 5e0c1c 9c1628 d63a3c f58070 ffdccb
+Arcane: 260c44 5a1c8c 9a34c8 dd5fe4 ffa6ee fff0ff
+Sound: 31103a 7a1f6a c83c86 f57a9a ffc0b4 fff4e2
+Gravity: 0b0b1e 25234f 474487 7a78b8 b9a7d6 ffd9a8
+Time: 2c1c0e 6b4a1e 4d8c7c 86c9a4 e8dc8e fffbe0
+Spirit: 0d2b3e 1f5f72 3fa39c 86dcc0 cdf8dc ffffff
+Metal: 1a1d2b 3e465c 6c7a90 a3b1bf d8e1e4 ffffff
+Acid: 1f2408 4c5c08 8ea800 cdea1c f1ff7a ffffe0
+Void: 05040c 1c0f33 43184f 8a1e63 e04a6a ffd0a0
+# The sorts. Three or four colours are enough, the rest is mixed between them.
+Slashing: 1d2433 5a7392 b4cbdc ffffff
+Piercing: 2a1c30 7a4a66 d99a8e fff0d8
+Crushing: 241a18 6a4a3a b88a5a f4dcae
+Bone: 2b2430 7d6f66 cdbd9a fffbe6
+Ember: 24090c 9c2414 ff6a1f ffb648 fff0b8
+Magma: 1a0a10 5c1016 d9360f ff8c1a ffe680
+Ash: 1c1a22 4e4650 a0705a ff9a5c ffe2c0
+Solar: 5a1c08 d9731a ffc23a fff19a ffffff
+Smoke: 17151e 3e3a48 7d7582 c9a68c ffd9a0
+Plasma: 2a0a4a a01f7a ff5a5a ffb06a fff4e0
+Tide: 071f3a 0f5f8a 22a8b8 8fe8d8 f4fffa
+Rain: 141f3a 3a5a92 7a9fd0 c4dcf2 ffffff
+Mist: 223142 5a7a8a 9fbcc0 dcece8 ffffff
+Ink: 07070f 141c3a 2a3f7a 5f8ad8 d8ecff
+Steam: 2c3444 7a8696 c2ccd2 f6e6d8 ffffff
+Frost: 14304f 2f7fa8 7fd0e0 d0f8f4 ffffff
+Snow: 3a4668 8a9cc4 cfdcf0 ffffff
+Hail: 1f2a44 566a94 9cb8d4 e8f4ff ffffff
+Glacier: 08263f 0f5a7a 2aa6b4 a2f0e6 ffffff
+Thunder: 14122e 3b3a78 8a84d8 ffe98a ffffff
+Static: 1a2440 3a6fd0 6ae0ff e8ffff ffffff
+Magnetic: 2a0f2e 8a1f4f e04a5a 6ac0ff f0f8ff
+Aurora: 0f1f48 1f8a7a 4ae08a b06af0 fdeaff
+Storm: 1a2430 40607a 7fa8b0 d4e8d8 ffffff
+Dust: 2e2418 7a6242 b89a6a e6d2a2 fffbe8
+Pressure: 142436 3a6a8a 9ac8d8 f4fff8 ffffff
+Cloud: 3a4460 8494b8 c8d2e6 fff4ea ffffff
+Stone: 1e1e26 4e505c 868a90 c6c6ba fbf6e2
+Sand: 3a2414 9a6a32 dcaa5a f6dc9a fffbe0
+Mud: 1a120e 4a3222 80603c b4925e e6d2a4
+Salt: 3e2e3a 9a7a86 dcc4bc fdf2e4 ffffff
+Glass: 10343a 3a8a86 9ae0cc eafff4 ffffff
+Clay: 341610 8a3e26 cc7448 f2b27e ffe8cc
+Thorn: 14200f 3a5a1e 7a8c2a c86a4a ffd8b8
+Spore: 1f1a2e 5a4a6a 8fa04a d8e07a fffdd0
+Moss: 101f16 2c5a34 5c8c42 a8b860 eef0b8
+Wood: 24140c 66401f a4703a d8b06a c8e88a
+Amber: 3a1606 a4500e ea9a1a ffd45a fff8c8
+Pollen: 4a3a08 b0941a eed83a fff69a ffffff
+Holy: 4a3a5a b89a6a ffe9a0 fffbe6 ffffff
+Dawn: 4a1a4a c84a6a ff9a6a ffd89a fffbe8
+Prism: 3a1a6a 3a8ae0 5ae8a8 ffe45a ff8ab0 ffffff
+Candle: 2e140a 8a4414 e8942a ffdc7a fffdea
+Dusk: 1a1030 4a2a62 a04a72 e88a6a ffdcae
+Night: 060818 141c48 2e3f8a 7a8ae0 f0f0ff
+Gloom: 10141a 2c3a40 5a6e6a 9ab0a0 e4f0dc
+Nightmare: 0c0410 3a0a38 7a144a d83a5a ffc0a0
+Venom: 0c1a18 14564a 1fa06a 8ae83a f4ffb0
+Plague: 1a1c10 4a4a1e 8a7a2a c8b84a f6f0a8
+Toxin: 1a0a2e 4e1a7a 5ab03a c8f04a fbffd0
+Mold: 141e1e 34504a 6a8a72 a8c4a0 f0fae0
+Marrow: 2e0a14 8a2230 d8806a f8d4b0 fffaec
+Sacrifice: 1c0410 5a0a2a a81a3a f0a03a fff0b0
+Fever: 3a0a1e a01f4a f05a6a ffaa8a fff0dc
+Star: 0c1040 2a3a9a 6a7af0 f0d06a ffffff
+Moon: 141838 44508a 9aa6d8 e4e4f4 ffffff
+Hex: 1a0a24 5a1a5a 9a3a8a 6ad04a eaffb8
+Chaos: 2a0a3a c81f6a ff8a2a 5ae0c8 ffffff
+Illusion: 1c1a4a 5a4ac0 c07af0 7af0e8 ffffff
+Mirror: 1a2636 5a7c96 a8d0d8 f0e8ff ffffff
+Echo: 1a1a3a 4a4a92 9a86d0 f0b8c8 fff8ee
+Song: 3a1440 a02a8a f06aa0 ffc86a fffbe0
+Scream: 24040e 8a0f2a f03a4a ffd0b0 ffffff
+Silence: 12141c 34384a 6a708a b0b6c8 f2f4fa
+Meteor: 120a1a 4a1f3a b8502a ffb04a fff6d0
+Cosmic: 08061e 2a1a6a 7a3ab8 f06ac0 ffe8f0
+Weight: 0e1016 2a2e42 545a80 a49ac0 ffe6c0
+Age: 1e160e 5a4826 9a8450 d4c896 fbf8e4
+Memory: 2e2030 7a5a6a c89a8a f0d8b4 fffcf0
+Fate: 14102a 4a2a6a b04a7a f0c05a fff8dc
+Soul: 08283a 1a7a92 5ad8d8 c8fff0 ffffff
+Ghost: 1a2c30 4a7a74 98c8b0 e0f8e0 ffffff
+Dream: 241a4a 6a4ab0 c08ae8 ffc8e8 fffaff
+Grief: 0e1428 2e4068 6a86b0 b8c8dc f8fbff
+Iron: 14161e 383e4c 666e7e a2a8b0 eceee8
+Silver: 2a3040 6e7c92 b4c2d2 f0f6fa ffffff
+Gold: 3a1e08 9a5c12 e8a824 ffe26a fffde0
+Rust: 200e0a 6a2a16 b05a2a dc9a5a f8e0b8
+Bile: 1e1e06 5a5a08 a8a010 e8e03a ffffb8
+Slime: 06221a 0f6a3a 3ad05a b0ff7a f8ffe0
+Entropy: 08080c 26202e 5a4a5a c86a4a ffe0b0
+Abyss: 02040c 061c34 0c4a5a 1fa08a c0ffd8

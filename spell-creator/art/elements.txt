@@ -1,0 +1,67 @@
+# How each damage type behaves when it is drawn. One per line: name: strokes (what its lines are made of, the spell picks one) ; loose (what flies off it) ; glow (how much light, 1 is normal).
+# Strokes: flame, bolt, liquid, crystal, smoke, light, wind, earth, vine, runes, void, links
+# Loose: spark, ember, flake, puff, chunk, star, drip
+Physical: strokes light, wind, earth; loose spark, chunk; glow 0.8
+Fire: strokes flame; loose ember, spark, puff; glow 1.3
+Water: strokes liquid; loose drip, star; glow 0.9
+Ice: strokes crystal, light; loose flake, star, chunk; glow 1
+Lightning: strokes bolt; loose spark, star; glow 1.3
+Wind: strokes wind; loose spark, chunk; glow 0.7
+Earth: strokes earth; loose chunk, puff; glow 0.6
+Nature: strokes vine; loose chunk, star; glow 0.8
+Light: strokes light; loose star, spark; glow 1.4
+Shadow: strokes void, void, smoke; loose puff, ember; glow 0.8
+Poison: strokes liquid, smoke; loose puff, drip; glow 0.9
+Blood: strokes liquid, flame; loose drip, spark; glow 0.9
+Arcane: strokes runes, light, bolt; loose star, spark, chunk; glow 1.2
+Sound: strokes wind, light; loose star, chunk; glow 1
+Gravity: strokes void, light; loose ember, chunk; glow 0.9
+Time: strokes runes, light; loose star, chunk; glow 1
+Spirit: strokes smoke, wind, light; loose ember, star; glow 1.1
+Metal: strokes links, light; loose spark, chunk; glow 0.8
+Acid: strokes liquid; loose drip, puff; glow 1.1
+Void: strokes void, bolt; loose ember, spark; glow 1
+# The sorts; one without a line is drawn like its kind.
+Magma: strokes flame, earth; loose ember, chunk; glow 1.2
+Ash: strokes flame, smoke, flame; loose puff, ember; glow 0.8
+Smoke: strokes smoke; loose puff; glow 0.6
+Plasma: strokes bolt, flame; loose spark; glow 1.4
+Solar: strokes light, flame; loose star, ember; glow 1.5
+Mist: strokes liquid, smoke; loose puff, drip; glow 0.8
+Steam: strokes liquid, wind, smoke; loose puff; glow 0.8
+Ink: strokes void, liquid; loose drip; glow 0.7
+Rain: strokes liquid, wind; loose drip; glow 0.8
+Snow: strokes wind, light; loose flake; glow 0.9
+Glacier: strokes crystal; loose chunk, flake; glow 0.9
+Magnetic: strokes bolt, links; loose spark, chunk; glow 1.1
+Aurora: strokes wind, light; loose star; glow 1.4
+Storm: strokes wind, bolt; loose spark, puff; glow 1
+Dust: strokes wind, earth; loose puff; glow 0.5
+Cloud: strokes smoke, wind; loose puff; glow 0.7
+Sand: strokes earth, wind; loose chunk, puff; glow 0.6
+Mud: strokes liquid, earth; loose drip, chunk; glow 0.5
+Salt: strokes crystal; loose chunk, flake; glow 0.8
+Glass: strokes crystal, light; loose chunk, star; glow 1.1
+Spore: strokes smoke, vine; loose puff, star; glow 0.8
+Amber: strokes liquid, crystal; loose drip, star; glow 1.1
+Pollen: strokes light, vine; loose star, puff; glow 1.1
+Holy: strokes light, runes; loose star; glow 1.4
+Prism: strokes light, crystal; loose star, spark; glow 1.3
+Candle: strokes flame, light; loose ember, star; glow 1.2
+Nightmare: strokes void, smoke, vine; loose ember; glow 0.9
+Mold: strokes smoke, vine; loose puff; glow 0.6
+Marrow: strokes liquid, crystal; loose chunk, drip; glow 0.8
+Fever: strokes flame; loose drip, ember; glow 1.1
+Star: strokes light, runes; loose star; glow 1.3
+Hex: strokes runes, smoke, vine; loose star, puff; glow 1
+Chaos: strokes bolt, flame, runes; loose spark, star, chunk; glow 1.3
+Mirror: strokes crystal, light; loose chunk, star; glow 1.1
+Scream: strokes bolt, wind; loose spark; glow 1.1
+Meteor: strokes flame, earth; loose ember, chunk; glow 1.2
+Cosmic: strokes void, light; loose star; glow 1.3
+Memory: strokes smoke, light; loose star, puff; glow 0.9
+Dream: strokes smoke, light, runes; loose star, puff; glow 1.1
+Slime: strokes liquid; loose drip; glow 1
+Rust: strokes links, earth; loose chunk, puff; glow 0.6
+Entropy: strokes void, smoke; loose ember, chunk; glow 0.8
+Abyss: strokes liquid, void; loose drip, star; glow 0.9

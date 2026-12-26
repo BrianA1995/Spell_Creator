@@ -1,0 +1,21 @@
+# Rhythms: how time runs in a spell. Pairs "when shown > what moment"; both run from 0 to 1, always forward. Steep is quick, flat is held.
+Steady: 0>0, 1>1
+Slow start: 0>0, 0.4>0.24, 1>1; suits heavy, earth
+Quick start: 0>0, 0.15>0.24, 1>1; suits stealth, lightning
+Held breath: 0>0, 0.18>0.17, 0.34>0.2, 0.42>0.36, 1>1; suits calm, power, order
+Long wind-up: 0>0, 0.42>0.22, 0.55>0.5, 1>1; suits war, heavy
+Snap: 0>0, 0.3>0.2, 0.42>0.55, 1>1; suits offensive, hunt
+Freeze on the hit: 0>0, 0.46>0.5, 0.54>0.52, 1>1; suits war, time
+Slow end: 0>0, 0.5>0.62, 0.8>0.84, 1>1; suits spirit, sorrow, calm
+Abrupt end: 0>0, 0.8>0.7, 1>1; suits void, end
+Two steps: 0>0, 0.24>0.3, 0.38>0.34, 0.62>0.66, 0.74>0.7, 1>1; suits passion, sound
+Stutter: 0>0, 0.12>0.16, 0.2>0.17, 0.34>0.38, 0.42>0.39, 0.56>0.6, 0.64>0.61, 1>1; suits chaotic, time
+Rush: 0>0, 0.3>0.45, 0.7>0.75, 1>1; suits motion, wind
+Drag: 0>0, 0.3>0.2, 0.7>0.6, 1>1; suits death, decay
+Swing time: 0>0, 0.2>0.12, 0.4>0.44, 0.6>0.56, 0.8>0.86, 1>1; suits sound, luck
+Wave after wave: 0>0, 0.15>0.22, 0.3>0.28, 0.5>0.55, 0.65>0.61, 1>1; suits sea, water
+Creep then pounce: 0>0, 0.38>0.23, 0.46>0.46, 1>1; suits beast, stealth, hunt
+Heartbeat: 0>0, 0.16>0.2, 0.26>0.24, 0.4>0.46, 0.55>0.5, 1>1; suits heart, blood
+Clockwork: 0>0, 0.1>0.12, 0.2>0.2, 0.3>0.34, 0.4>0.4, 0.5>0.54, 0.6>0.6, 0.7>0.74, 0.8>0.8, 1>1; suits time, craft, metal
+Lingering: 0>0, 0.35>0.5, 0.85>0.8, 1>1; suits soft, light, support
+Whiplash: 0>0, 0.3>0.18, 0.38>0.42, 0.5>0.46, 0.6>0.66, 1>1; suits ruin, lightning

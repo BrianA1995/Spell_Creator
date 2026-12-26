@@ -1,0 +1,120 @@
+# The little helpers of the Spell creator: what shows when the mouse rests on an option. One per line: option: text. Change the words here, nothing else is needed.
+# Tabs and buttons
+tab create: Make skills: choose two crests, then a class stone for each skill.
+tab library: Every skill you have made so far. Search, filter and sort them here.
+tab nine: Puts three random class stones into each of the three crests and makes all nine skills at once.
+tab tuning: Sliders for how the drawn parts and the spells look. They never change what a skill does.
+crest: A crest is what a skill is about: an element, a creature, a feeling. Two crests form a third, and the same two always form the same one.
+stone: The class stone decides how a skill is used: the attacks, weapons, effects and reach that class may have.
+create: Makes the skill for this crest and this class stone, and keeps it in the library.
+known: You already made this skill. Press it to see it on the right.
+search: Shows only skills with these letters in their name, text, crest, class stone or attack.
+filter crest: Shows only skills of this crest.
+filter stone: Shows only skills of this class stone.
+filter group: Shows only skills of this group, such as Offensive or Support.
+sort: The order of the list.
+reset: Empties the whole library: skills, crests and pictures. It asks once more and saves a backup first.
+redraw: Gives this skill a new picture and animation. What the skill does stays the same.
+why: Why you throw this skill out. It is written down with the skill, so the bad ones can be learned from.
+more: Anything else you want to note about why it is not good.
+again: Throws this skill out and makes another one from the same crest and class stone.
+delete: Throws this skill out of the library. You can make a new one from the same crest and stone later.
+# Art tuning
+page Runes: Magic signs and symbols. Used as the middle of a spell.
+page Crystals: Shards, spikes, bursts and gems.
+page Weapons: Weapons that skills strengthen or conjure.
+page Shapes: Things and animals drawn from the plans in art/drawn-shapes.txt.
+page Spells: How finished spells look when they play. This changes every spell at once.
+styles: A finished set of slider values. Choosing one moves all the sliders; you can go on from there.
+preview: Shows the parts in the colors of a damage type. Only for looking, it is not saved.
+new set: Draws other examples with the same sliders.
+surprise: Moves every slider on this page to a random place.
+usual: Puts every slider back where it was at the start.
+pick: Press it to choose this part, then press Keep the chosen.
+keep: Saves the parts you chose as pictures. From then on any new spell may use them.
+frame: What goes around a rune, such as a circle or a square. Any lets each rune choose.
+mirror: How the two sides of a rune match: not at all, left and right, or all around like a star.
+ends: What sits at the end of loose lines: nothing, points, dots, bars or forks.
+curves: Low: straight lines. High: more of the lines are bent.
+dots: How many small loose dots stand between the lines.
+form: How crystals stand together: alone, in a cluster, a burst, splinters, a ring or a cut gem.
+facets: How many flat faces a crystal has. More faces catch more light.
+lean: How far the crystals lean away from each other.
+weapon: Which kind of weapon is drawn. Any shows a mix.
+blade: The form of the blade, such as straight, curved or wavy. Only weapons with a blade use it.
+length: Low: short weapons. High: long ones.
+ornament: How decorated a weapon is: gems, rings and fancy guards.
+engrave: How many lines and signs are cut into the metal.
+shape: Which thing is drawn. Any shows a mix of all of them.
+wild: How much parts differ from each other. At 0% they stay close to the sliders, at 100% anything can happen.
+complex: Low: simple with few lines or pieces. High: busy with many.
+thick: Low: thin and light. High: fat and heavy.
+sharp: Low: round and soft corners. High: sharp points.
+even: Low: crooked and uneven, as if grown. High: neat, both sides alike.
+spikes: Adds thorns and spikes.
+wear: Adds cracks and broken-off pieces, so it looks old.
+pixels: How big one pixel is. 1 is the finest, 4 is very blocky.
+shades: How many steps from dark to bright. Few looks flat and old-school, many looks smooth.
+outline: How thick the dark line around a part is. 0 means no line.
+round: Low: flat like paper. High: looks round and solid.
+hot: Makes the middle of a part brighter, as if it glows from inside.
+fresh: How often a new spell gets a part drawn only for it, instead of a picture from the folders.
+fx_care: How many versions of a spell are drawn before the best one is kept. Higher looks better but takes longer to make. Only for new or redrawn spells.
+fx_detail: How fine the pixels of a spell are, from fine to very chunky.
+fx_glow: How much light shines around a spell.
+fx_steps: How many brightness steps the light has. Few shows clear bands, many is smooth.
+fx_line: How thick the lines, trails and rings are.
+fx_sparks: How many sparks, embers and loose bits fly around.
+fx_fill: Low: shapes are see-through with a bright edge. High: shapes are solid.
+fx_rim: How bright the edges of shapes are.
+fx_color: Low: pale colors. High: strong colors.
+fx_hue: Moves all colors a little along the rainbow. In the middle nothing changes.
+# The numbers of a skill
+Passive or active: Active: you press a button. Passive: it always works by itself.
+One shot or channel: One shot: it happens once. Channel: it goes on while you hold it.
+Single target or area: Whether it reaches one enemy or friend, or everything in a place.
+Instant or continuous: Whether it works at once or goes on for a while.
+Damage type: What kind of damage it does, such as Fire. It also decides the colors.
+Damage: Health one hit takes away.
+Healing: Health it gives back.
+Shield amount: Damage the shield takes before it breaks.
+Critical chance: How often a hit is a critical hit.
+Critical damage: How much a critical hit does, compared with a normal one.
+Armor penetration: How much of the armor of an enemy it ignores.
+Distance: How far away it can reach.
+Area size: How big the place is that it covers.
+Number of targets: How many it can reach at most.
+Number of projectiles: How many shots fly at once. The picture shows as many.
+Projectile speed: How fast a shot flies.
+Pierce: How many enemies a shot goes through before it stops.
+Bounces: How often it jumps on to another enemy.
+Cooldown: How long you wait before you can use it again.
+Cast time: How long it takes to start after you press the button.
+Duration: How long it stays.
+Tick rate: How often it works while it stays.
+Number of hits: How often it hits in one use.
+Charges: How often you can use it before you have to wait.
+Mana cost: Mana one use takes.
+Health cost: Your own health one use takes.
+Stamina cost: Stamina one use takes.
+Effect chance: How often the effect happens when it hits.
+Effect strength: How strong the effect is.
+Effect duration: How long the effect stays.
+Max stacks: How often the effect can add up on the same target.
+Knockback or pull: How far it pushes enemies away or pulls them in.
+Life steal: How much of the damage comes back to you as health.
+balance: Every skill gets a budget of points. Strong numbers cost points, long waits and high costs give some back. The closer the two numbers, the fairer the skill.
+# Your own pictures, and the game
+arena: The skill as it plays in the game: your hero, real enemies, its real reach and size. A passive waits for its moment, an aura stays on.
+save game: Saves the spell for the game in the folder spells: its pictures, its icon and all its numbers.
+save all: Saves every skill in the list below for the game. Use the filters above to save only some.
+page My art: Bring in your own pixel art. The creator animates it like its own parts.
+my file: Choose a PNG from your computer, or drag one onto this window. It should have a see-through background and point to the right.
+my role: What the picture is used for: the middle of a spell, the sign of a crest, a weapon, a small loose bit that flies around, or a pattern on top.
+my words: What the picture is about, with commas: fire, dragon, sword. A spell looks for pictures whose words fit it.
+my name: The name the picture is saved under.
+my across: How many frames stand next to each other, if the picture is an animation sheet. 1 if it is a single picture.
+my down: How many rows of frames the sheet has.
+my own: On: the picture keeps its own colors. Off: it is colored to fit each spell.
+my save: Puts the picture with the others. From then on any new spell may use it.
+picture: How good the judge finds the picture: light and shade, clear shapes, movement, nothing burnt out or cut off. Redraw makes another one.

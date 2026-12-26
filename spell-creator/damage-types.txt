@@ -1,0 +1,104 @@
+# Damage types. One per line. A new line may be just a name; after the colon it can say: just the name.
+Physical
+Fire
+Water
+Ice
+Lightning
+Wind
+Earth
+Nature
+Light
+Shadow
+Poison
+Blood
+Arcane
+Sound
+Gravity
+Time
+Spirit
+Metal
+Acid
+Void
+# From here on: sorts of the damage types above. An effect that suits Fire suits these too. Colours: art/palettes.txt, how it is drawn: art/elements.txt.
+Slashing: kind Physical
+Piercing: kind Physical
+Crushing: kind Physical
+Bone: kind Physical
+Ember: kind Fire
+Magma: kind Fire
+Ash: kind Fire
+Solar: kind Fire
+Smoke: kind Fire
+Plasma: kind Fire
+Tide: kind Water
+Rain: kind Water
+Mist: kind Water
+Ink: kind Water
+Steam: kind Water
+Frost: kind Ice
+Snow: kind Ice
+Hail: kind Ice
+Glacier: kind Ice
+Thunder: kind Lightning
+Static: kind Lightning
+Magnetic: kind Lightning
+Aurora: kind Lightning
+Storm: kind Wind
+Dust: kind Wind
+Pressure: kind Wind
+Cloud: kind Wind
+Stone: kind Earth
+Sand: kind Earth
+Mud: kind Earth
+Salt: kind Earth
+Glass: kind Earth
+Clay: kind Earth
+Thorn: kind Nature
+Spore: kind Nature
+Moss: kind Nature
+Wood: kind Nature
+Amber: kind Nature
+Pollen: kind Nature
+Holy: kind Light
+Dawn: kind Light
+Prism: kind Light
+Candle: kind Light
+Dusk: kind Shadow
+Night: kind Shadow
+Gloom: kind Shadow
+Nightmare: kind Shadow
+Venom: kind Poison
+Plague: kind Poison
+Toxin: kind Poison
+Mold: kind Poison
+Marrow: kind Blood
+Sacrifice: kind Blood
+Fever: kind Blood
+Star: kind Arcane
+Moon: kind Arcane
+Hex: kind Arcane
+Chaos: kind Arcane
+Illusion: kind Arcane
+Mirror: kind Arcane
+Echo: kind Sound
+Song: kind Sound
+Scream: kind Sound
+Silence: kind Sound
+Meteor: kind Gravity
+Cosmic: kind Gravity
+Weight: kind Gravity
+Age: kind Time
+Memory: kind Time
+Fate: kind Time
+Soul: kind Spirit
+Ghost: kind Spirit
+Dream: kind Spirit
+Grief: kind Spirit
+Iron: kind Metal
+Silver: kind Metal
+Gold: kind Metal
+Rust: kind Metal
+Bile: kind Acid
+Slime: kind Acid
+Entropy: kind Void
+Abyss: kind Void

@@ -1,0 +1,102 @@
+# Effects. One per line. A new line may be just a name; after the colon it can say: on enemies|you · groups that use it · cost comes from power-budget.txt (1 second of …) · strength lowest-highest unit · says.
+Burn: on enemies; groups Offensive, Companion; strength 3-9 damage a second; says burn
+Bleed: on enemies; groups Offensive, Companion; strength 3-9 damage a second; says bleed
+Poison: on enemies; groups Offensive, Control, Companion; strength 2-7 damage a second; says poison
+Slow: on enemies; groups Offensive, Control, Defensive, Companion; strength 20-60 %; says slow
+Stun: on enemies; hard yes; groups Control, Offensive, Companion; longest 2; says stun
+Root: on enemies; hard yes; groups Control, Companion; longest 3.5; says root
+Silence: on enemies; groups Control; longest 5; says silence
+Blind: on enemies; groups Control, Defensive; longest 5; says blind
+Fear: on enemies; groups Control; longest 3; says frighten
+Charm: on enemies; groups Control; longest 3; says charm
+Weaken: on enemies; groups Defensive, Control; strength 15-40 % less damage dealt; says weaken; protects yes
+Expose: on enemies; groups Offensive, Companion; strength 10-30 % more damage taken; says expose
+Mark: on enemies; groups Offensive, Control; strength 30-80 % more damage from the next hit; says mark
+Shield: on you; groups Defensive, Support; gives shield; protects yes
+Heal over time: on you; groups Support; gives healing
+Haste: on you; groups Support, Utility; strength 15-45 % faster; says haste; opposite Slow
+Strengthen: on you; groups Support; strength 10-30 % more damage; says strengthen; opposite Weaken
+Reflect: on you; groups Defensive; strength 20-60 % of damage sent back; says reflect; protects yes
+Invisible: on you; groups Utility, Defensive; longest 5; says invisibility; protects yes
+Cleanse: on you; groups Support, Utility; instant yes; says cleanse
+# From here on: sorts of the effects above. "kind Burn" takes everything it does not say from Burn. cost: its price for 1 second · suits: the damage types it belongs to · hard yes: may never last long
+Scorch: kind Burn; strength 5-11 damage a second; longest 3; cost 8; says scorch; suits Fire, Light
+Smoulder: kind Burn; strength 2-5 damage a second; longest 12; cost 4; says smoulder; suits Fire, Earth, Shadow
+Blister: kind Burn; strength 3-7 damage a second; cost 5; says blister; suits Fire, Acid, Poison
+Boil: kind Burn; strength 4-9 damage a second; cost 6; says boil; suits Water, Fire, Blood
+Electrify: kind Burn; strength 4-10 damage a second; longest 4; cost 7; says electrify; suits Lightning, Metal, Arcane
+Lacerate: kind Bleed; strength 5-12 damage a second; longest 3; cost 8; says lacerate; suits Physical, Metal, Wind, Ice
+Gore: kind Bleed; strength 4-10 damage a second; cost 7; says gore; suits Physical, Blood
+Drain: kind Bleed; strength 2-6 health a second taken for yourself; cost 9; says drain; suits Blood, Shadow, Spirit, Void
+Infect: kind Poison; strength 2-6 damage a second, jumping to whoever comes near; cost 8; says infect; suits Poison, Nature, Blood
+Corrode: kind Poison; strength 3-8 damage a second, more against armor; cost 6; says corrode; suits Acid, Metal, Poison
+Sicken: kind Poison; strength 20-50 % less healing received; cost 5; says sicken; suits Poison, Acid, Shadow
+Wither: kind Poison; strength 2-5 damage a second, growing each second; cost 7; says wither; suits Nature, Time, Spirit, Void
+Rattle: kind Poison; strength 2-6 damage a second while it moves; cost 4; says rattle; suits Sound, Earth, Physical
+Unravel: kind Poison; strength 3-8 damage a second while it casts; cost 4; says unravel; suits Arcane, Void, Time
+Chill: kind Slow; strength 15-45 %; longest 10; cost 6; says chill; suits Ice, Water, Wind
+Burden: kind Slow; strength 25-60 %, and no dashing; cost 10; says burden; suits Gravity, Earth, Metal
+Cripple: kind Slow; strength 30-70 %; longest 3; cost 9; says cripple; suits Physical, Blood, Metal
+Entangle: kind Slow; strength 20-60 %; cost 8; says entangle; suits Nature, Spirit, Shadow
+Numb: kind Slow; strength 15-40 % slower attacks; cost 8; says numb; suits Ice, Poison, Lightning
+Delay: kind Slow; strength 20-50 % longer cooldowns; cost 7; says delay; suits Time, Gravity, Arcane
+Soak: kind Slow; strength 10-30 %, and lightning hits it harder; cost 6; says soak; suits Water, Blood
+Daze: kind Stun; longest 1.5; cost 28; says daze; suits Sound, Physical, Light
+Petrify: kind Stun; longest 2.5; cost 38; says petrify; suits Earth, Time, Metal
+Freeze: kind Stun; longest 2.5; cost 36; says freeze; suits Ice, Water
+Shock: kind Stun; longest 1; cost 30; says shock; suits Lightning, Arcane
+Suspend: kind Stun; longest 1.5; cost 34; says suspend; suits Gravity, Wind, Time
+Disarm: kind Stun; hard no; groups Control, Defensive; longest 4; cost 20; says disarm; suits Metal, Physical, Sound, Gravity
+Sleep: kind Stun; groups Control; longest 4; cost 26; says lull; suits Spirit, Sound, Nature, Shadow
+Pin: kind Root; longest 2.5; cost 18; says pin; suits Physical, Metal, Ice
+Bind: kind Root; longest 4; cost 20; says bind; suits Spirit, Arcane, Shadow, Light
+Entomb: kind Root; longest 3; cost 24; says entomb; suits Earth, Ice, Metal
+Ensnare: kind Root; longest 3; cost 20; says ensnare; suits Nature, Physical, Poison
+Mire: kind Root; longest 3; cost 20; says mire; suits Water, Earth, Acid, Blood
+Mute: kind Silence; longest 4; cost 14; says mute; suits Sound, Spirit, Void
+Interrupt: kind Silence; longest 1.5; cost 12; says interrupt; suits Lightning, Sound, Physical
+Jinx: kind Silence; strength 20-50 % chance that its next skill fails; cost 9; says jinx; suits Arcane, Shadow, Void, Time
+Dazzle: kind Blind; longest 3; cost 11; says dazzle; suits Light, Fire, Lightning
+Befog: kind Blind; longest 6; cost 12; says befog; suits Water, Wind, Shadow, Poison
+Disorient: kind Blind; strength 20-50 % of its attacks miss; cost 9; says disorient; suits Sound, Gravity, Arcane, Spirit
+Blindfold: kind Blind; longest 4; cost 13; says blindfold; suits Shadow, Void
+Terrify: kind Fear; longest 2; cost 28; says terrify; suits Shadow, Void, Sound
+Haunt: kind Fear; longest 4; cost 20; says haunt; suits Spirit, Shadow, Time
+Panic: kind Fear; longest 3; cost 22; says panic; suits Fire, Physical, Poison
+Taunt: kind Charm; groups Defensive, Control; longest 4; cost 10; says taunt; protects yes
+Beguile: kind Charm; longest 2.5; cost 28; says beguile; suits Spirit, Arcane, Nature, Sound
+Confuse: kind Charm; longest 3; cost 20; says confuse; suits Arcane, Gravity, Void, Time
+Pacify: kind Charm; groups Control, Defensive; longest 3; cost 24; says pacify; suits Light, Spirit, Nature, Water
+Exhaust: kind Weaken; strength 15-35 % less damage dealt; longest 8; cost 9; says exhaust; suits Time, Physical, Wind
+Blunt: kind Weaken; strength 20-50 % less weapon damage dealt; cost 7; says blunt; suits Metal, Earth, Ice
+Discourage: kind Weaken; strength 10-30 % less damage dealt, less for each ally of yours nearby; cost 8; says discourage; suits Spirit, Sound, Light
+Dampen: kind Weaken; strength 20-50 % less spell damage dealt; cost 7; says dampen; suits Water, Arcane, Void
+Shatter: kind Expose; strength 15-35 % more damage taken; longest 3; cost 12; says shatter; suits Ice, Earth, Metal, Sound
+Soften: kind Expose; strength 10-25 % more damage taken; longest 10; cost 9; says soften; suits Water, Fire, Acid
+Unmask: kind Expose; strength 10-30 % more critical damage taken; cost 8; says unmask; suits Light, Arcane, Spirit
+Flay: kind Expose; strength 10-30 % less armor; cost 8; says flay; suits Physical, Wind, Acid, Blood
+Hunt: kind Mark; strength 20-60 % more damage from you; cost 8; says stalk; suits Physical, Nature, Wind
+Condemn: kind Mark; strength 40-90 % more damage from the next hit; longest 5; cost 7; says condemn; suits Light, Spirit, Blood
+Doom: kind Mark; strength 10-30 % of its missing health as damage when it ends; cost 11; says doom; suits Void, Shadow, Time
+Attune: kind Mark; strength 20-60 % more damage from other damage types; cost 8; says attune; suits Arcane, Gravity, Lightning
+Quicken: kind Haste; strength 15-35 % faster attacks; cost 9; says quickened hands
+Momentum: kind Haste; strength 10-30 % faster, more the longer you run; cost 7; says momentum
+Second wind: kind Haste; strength 5-15 stamina back a second; cost 7; says a second wind
+Clear mind: kind Haste; strength 3-9 mana back a second; cost 8; says a clear mind
+Weightless: kind Haste; strength 20-60 % farther dodges; cost 5; says weightless steps
+Focus: kind Strengthen; strength 5-20 % critical chance; cost 11; says focus
+Precision: kind Strengthen; strength 20-60 % critical damage; cost 9; says precision
+Bloodlust: kind Strengthen; strength 5-20 % of your damage back as health; cost 13; says bloodlust
+Rage: kind Strengthen; strength 20-50 % more damage, and you take a little more; cost 10; says rage
+Resonance: kind Strengthen; strength 15-40 % more damage with your next skill; cost 8; says resonance
+Thorns: kind Reflect; strength 3-12 damage to whoever strikes you; cost 8; says a skin of thorns
+Riposte: kind Reflect; strength 30-90 % of your weapon damage against whoever strikes you; longest 4; cost 11; says a ready riposte
+Harden: kind Reflect; strength 10-35 % less damage taken; cost 10; says hardened skin
+Evasion: kind Reflect; strength 10-35 % chance to dodge any blow; cost 11; says evasion
+Deflect: kind Reflect; strength 20-70 % of projectiles turned away; cost 8; says deflection
+Steadfast: kind Reflect; strength 30-90 % less knockback and control; cost 6; says steadfastness
+Last stand: kind Invisible; groups Defensive, Support; longest 2.5; cost 30; hard yes; says a last stand, so you can't fall below 1 health,
+Camouflage: kind Invisible; longest 8; cost 11; says camouflage, as long as you stand still,
+Ghost walk: kind Invisible; groups Utility, Defensive; longest 4; cost 14; says the walk of a ghost, straight through any enemy,
+Purify: kind Cleanse; cost 26; says purify
+Betray: kind Mark; strength 30-70 % more damage from your companion; cost 7; says betray

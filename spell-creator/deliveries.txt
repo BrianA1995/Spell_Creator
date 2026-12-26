@@ -1,0 +1,182 @@
+# Deliveries: the ways a skill works. What each one does step by step is in behaviours.txt. sort: the kind of skill (Special attack, Weapon enchantment, Conjuration, Spell, Movement, Summon, Form, Passive, Aura) · arm melee, ranged or any: uses your own weapon · creature yes: a creature that suits the crest · like X: who may use X may use it · gives: the effects a passive may have.
+# One per line. A new line may be just a name; after the colon it can say: groups · reach melee, short, long or self · area yes/maybe · lasts yes/maybe · moving, shot (uses projectile stats) · travels (moves you) · always (how it reads as a passive that never stops) · words for names · says ({thing}, {things} are filled in).
+Projectile: sort Spell; groups Offensive, Control, Companion; reach long; shot yes; moving yes; words Bolt, Dart, Lance, Shot, Arrow; says launch {thing}
+Beam: sort Spell; groups Offensive, Control, Companion; reach long; lasts maybe; channel maybe; words Ray, Beam, Gaze, Thread; says pour out a beam from {thing}
+Cone: sort Spell; groups Offensive, Control, Companion; reach short; area yes; lasts maybe; channel maybe; words Breath, Gale, Roar, Exhale; says breathe out a cone of {things}
+Ground circle: sort Spell; groups Offensive, Control, Support, Defensive, Utility; reach long; area yes; lasts maybe; words Circle, Field, Garden, Pool, Hollow; says fill a circle on the ground with {things}
+Ring around you: sort Spell; groups Offensive, Defensive, Support, Control, Utility; reach self; area yes; lasts maybe; words Ring, Halo, Tide, Crown, Pulse; says send out a ring of {things}; always a ring of {things} surrounds you
+Falling from above: sort Spell; groups Offensive, Control, Support; reach long; area yes; hits maybe; words Fall, Rain, Judgment, Descent, Hail; says call {things} down from above
+Erupting from below: sort Spell; groups Offensive, Control, Defensive; reach long; area maybe; hits maybe; words Eruption, Upheaval, Harvest, Rising, Bloom; says make {thing} burst out of the ground
+Dash: sort Movement; groups Offensive, Utility, Defensive; reach short; travels yes; words Rush, Charge, Step, Stride, Pass; says dash forward behind {thing}
+Teleport: sort Movement; groups Utility, Offensive, Defensive; reach long; travels yes; words Blink, Gate, Passage, Crossing, Vanishing; says step through {thing} and appear somewhere else
+Trap: sort Spell; groups Offensive, Control; reach short; area maybe; lasts yes; words Snare, Trap, Pitfall, Bait, Vigil; says bury {thing} to wait for an enemy
+Wall: sort Spell; groups Defensive, Control; reach short; area yes; lasts yes; words Wall, Bastion, Barrier, Rampart, Hedge; says raise a wall of {things}
+Summon: sort Summon; groups Offensive, Support, Defensive, Control; reach short; area maybe; lasts yes; words Totem, Idol, Effigy, Sentinel, Altar; says set up {thing} that works by itself
+Transformation: sort Form; groups Offensive, Defensive, Support, Utility; reach self; lasts yes; words Form, Skin, Shape, Mantle, Aspect; says take on the shape of {thing}; always {thing} has become part of you
+Thrown object that returns: sort Spell; groups Offensive, Control, Companion; reach long; shot yes; moving yes; returns yes; words Wheel, Glaive, Orbit, Return, Comet; says throw {thing} out and back again
+Orbiting objects: sort Spell; groups Offensive, Defensive, Support, Utility; reach self; area yes; lasts yes; words Orbit, Satellites, Swarm, Carousel, Procession; says let {things} orbit around you; always {things} orbit around you
+Chain between enemies: sort Spell; groups Offensive, Control, Companion; reach long; chain yes; moving yes; words Chain, Leap, Arc, Whisper, Contagion; says send {thing} leaping from enemy to enemy
+Melee swing: sort Special attack; groups Offensive, Control, Companion; reach melee; area maybe; hits maybe; words Cleave, Strike, Sweep, Rend, Blow; says swing your {arm}, and {things} follow it; arm melee
+Moving wave: sort Spell; groups Offensive, Control, Defensive; reach short; area yes; moving yes; words Wave, Surge, Crest, Avalanche, Tide; says roll out a wave of {things}
+Link to a target: sort Spell; groups Control, Support, Offensive; reach short; lasts yes; channel maybe; words Tether, Bond, Leash, Vein, Pact; says tie {thing} between you and a target
+Mark that detonates: sort Spell; groups Offensive, Control; reach long; area maybe; delayed yes; words Brand, Sentence, Omen, Fuse, Countdown; says brand an enemy with {thing} that goes off after a moment
+Weapon enhancement: sort Weapon enchantment; groups Offensive, Control, Support, Defensive; reach self; area maybe; lasts yes; weapon yes; words Edge, Temper, Coating, Brand, Grip; says bind {things} to your weapon; always {things} are bound to your weapon for good
+Conjured weapon: sort Conjuration; groups Offensive, Control; reach weapon; area maybe; lasts yes; weapon yes; conjured yes; words Arms; says call {weapon} of {crest} into your hands
+Passive trait: sort Passive; groups Support, Utility, Defensive; reach self; lasts yes; unseen yes; words Instinct, Nature, Gift, Blessing, Habit; says carry a hidden strength; always the {crest} has left something {words} in you
+# From here on: sorts of the deliveries above. "kind Projectile" takes everything it does not say from Projectile, and every class that may use a Projectile may use it. Its picture is staged by art/layouts.txt.
+Homing shot: kind Projectile; words Seeker, Hound, Pursuit; says send {thing} that hunts its target
+Lobbed shot: kind Projectile; area yes; words Lob, Toss, Bomb; says lob {thing} in a high arc
+Fan of shots: kind Projectile; words Fan, Spread, Scatter; says throw a fan of {things}
+Volley: kind Projectile; hits yes; words Volley, Barrage, Salvo; says let fly one volley after another of {things}
+Heavy shot: kind Projectile; area yes; words Cannon, Breaker, Boulder; says hurl {thing}, slow and heavy
+Spiral shot: kind Projectile; words Corkscrew, Twist, Drill; says launch {thing} on a winding path
+Sweeping beam: kind Beam; area yes; words Sweep, Scythe Ray, Searchlight; says swing a beam from {thing} across the ground
+Twin beam: kind Beam; words Twin Ray, Double Gaze, Parallel; says pour out two beams from {thing}
+Pulsing beam: kind Beam; hits yes; words Pulse, Staccato, Beat; says fire a beam from {thing} in short bursts
+Thunderclap cone: kind Cone; lasts no; words Clap, Blast, Shout; says let out a blast of {things}
+Spray: kind Cone; hits yes; words Spray, Spatter, Shower; says spray {things} before you
+Fissure: kind Cone; reach short; words Fissure, Rift, Furrow; says tear a line of {things} into the ground
+Vortex: kind Ground circle; words Vortex, Maelstrom, Whirlpool; says open a whirl of {things} that draws enemies in
+Cloud: kind Ground circle; lasts yes; words Cloud, Haze, Fog; says let a cloud of {things} gather
+Rain: kind Ground circle; lasts yes; words Rain, Shower, Downpour; says let {things} rain on a wide circle
+Glyph: kind Ground circle; words Glyph, Sigil, Seal; says draw {thing} on the ground
+Growing circle: kind Ground circle; lasts yes; words Spread, Bloom, Stain; says let a patch of {things} grow outwards
+Wandering circle: kind Ground circle; lasts yes; words Drift, Wanderer, Prowl; says let a patch of {things} wander over the ground
+Double ring: kind Ring around you; hits yes; lasts no; words Echo Ring, Double Tide, Afterwave; says send out two rings of {things}
+Closing ring: kind Ring around you; lasts no; words Grasp, Collapse, Undertow; says let a ring of {things} close in on you; always {things} close in around you
+Star burst: kind Ring around you; lasts no; words Burst, Nova, Outcry; says let {things} burst from you in every direction
+Whirlwind: kind Ring around you; lasts yes; words Whirlwind, Cyclone, Tempest; says turn into a whirlwind of {things}; always a wind of {things} turns around you
+Meteor: kind Falling from above; hits no; words Meteor, Ruin, Impact; says call down {thing}, huge and slow
+Pillar from above: kind Falling from above; lasts maybe; words Pillar, Column, Beam of Heaven; says bring down a pillar of {things}
+Carpet of blows: kind Falling from above; hits yes; words Carpet, Path, Bombardment; says let {things} fall in a line before you
+Geyser: kind Erupting from below; hits no; words Geyser, Fountain, Spout; says make {thing} shoot up from the ground
+Row of spikes: kind Erupting from below; area yes; words Row, Spine, Teeth; says make a row of {things} break out of the ground
+Grasping field: kind Erupting from below; area yes; lasts yes; words Grasp, Clutch, Tangle; says make {things} reach out of the ground
+Leap: kind Dash; area yes; words Leap, Jump, Pounce; says leap and land with {thing}
+Slide: kind Dash; words Slide, Glide, Skim; says slide forward on {things}
+Triple dash: kind Dash; hits yes; words Flurry Step, Zigzag, Triple Step; says dash up to three times, trailing {things}
+Backstep: kind Dash; words Backstep, Retreat, Withdrawal; says spring back and leave {thing} where you stood
+Swap: kind Teleport; words Swap, Trade, Exchange; says trade places with {thing} you left behind
+Double: kind Teleport; words Double, Mirror Step, Twin; says step away and leave {thing} in your shape
+Vanish and strike: kind Teleport; reach short; words Vanish, Reappearance, Shadowfall; says vanish and come back with {thing}
+Mines: kind Trap; area yes; words Mines, Seeds, Caltrops; says scatter {things} that wait for enemies
+Tripwire: kind Trap; words Tripwire, Threshold, String; says stretch a line of {things} that waits for enemies
+Cage: kind Trap; area yes; words Cage, Prison, Cell; says close a cage of {things} around an enemy
+Web: kind Trap; area yes; words Web, Net, Mesh; says spread a web of {things}
+Curved wall: kind Wall; words Crescent Wall, Half Moon, Curtain; says raise a curved wall of {things}
+Moving wall: kind Wall; moving yes; words Advance, Rolling Wall, Front; says push a wall of {things} forward
+Dome: kind Wall; reach self; words Dome, Shelter, Cupola; says close a dome of {things} over you
+Turret: kind Summon; words Turret, Watchtower, Lookout; says set up {thing} that shoots by itself
+Beacon: kind Summon; words Beacon, Lantern, Lighthouse; says set up {thing} that spreads its power around it
+Standing banner: kind Summon; words Banner, Standard, Pennant; says plant {thing} to fight under
+Portal: kind Summon; words Portal, Gate, Doorway; says open {thing} from which {type} energy comes by itself
+Second skin: kind Transformation; words Second Skin, Shell, Carapace; says cover yourself in {things}; always {things} cover your skin
+Giant form: kind Transformation; words Giant, Colossus, Bulk; says grow large and carry {thing}; always you are larger, and {thing} is part of you
+Half form: kind Transformation; words Half Shape, Changeling, Blend; says let one arm become {thing}; always one of your arms has become {thing}
+Spirit form: kind Transformation; words Spirit Shape, Wraith, Outline; says leave your body behind as {thing}; always {thing} walks half a step beside you
+Circling throw: kind Thrown object that returns; words Circle, Lasso, Round; says throw {thing} in a wide circle
+Yo-yo: kind Thrown object that returns; hits yes; words Pendulum, Swing, Tug; says swing {thing} out and back, again and again
+Tight orbit: kind Orbiting objects; words Halo, Escort, Bodyguard; says let {things} circle close to you; always {things} circle close to you
+Widening orbit: kind Orbiting objects; words Spiral, Unwinding, Galaxy; says let {things} circle farther and farther out; always {things} circle in and out around you
+Released orbit: kind Orbiting objects; shot yes; words Slingshot, Release, Planetfall; says let {things} circle you and then fly off
+Split chain: kind Chain between enemies; words Fork, Branch, Tree; says send {thing} that forks from enemy to enemy
+Closed chain: kind Chain between enemies; words Circuit, Loop, Ring; says send {thing} from enemy to enemy and back to the first
+Thrust: kind Melee swing; words Thrust, Stab, Pierce; says thrust your {arm} straight ahead, {thing} on its point
+Overhead blow: kind Melee swing; area yes; words Smash, Hammerfall, Crush; says bring your {arm} down before you, heavy with {things}
+Spinning blow: kind Melee swing; area yes; words Spin, Pirouette, Mill; says spin with your {arm}, trailing {things}
+Flurry: kind Melee swing; hits yes; words Flurry, Frenzy, Thousand Cuts; says strike again and again with your {arm}, faster than {things} can fall
+Uppercut: kind Melee swing; words Uppercut, Rising Blow, Launcher; says swing your {arm} upwards and throw them into the air with {things}
+Double wave: kind Moving wave; hits yes; words Second Wave, Swell, Breakers; says roll out two waves of {things}
+Stampede: kind Moving wave; words Stampede, Herd, Charge; says send {things} running over everything before you
+Creeping wave: kind Moving wave; lasts yes; words Creep, Flood, Overflow; says let {things} creep forward over the ground
+Leash: kind Link to a target; words Leash, Anchor, Hook; says hook {thing} into a target and hold it
+Siphon: kind Link to a target; channel yes; words Siphon, Straw, Leech; says draw {type} energy out of a target through {thing}
+Three-way link: kind Link to a target; area yes; words Triangle, Web, Triad; says tie {thing} between you and two targets
+Slow curse: kind Mark that detonates; words Curse, Seed, Rot; says plant {thing} in an enemy that ripens
+Stacking mark: kind Mark that detonates; hits yes; words Tally, Notch, Count; says cut {thing} into an enemy with every hit until it goes off
+Contagious mark: kind Mark that detonates; area yes; words Rumor, Fever, Spread; says brand an enemy with {thing} that spreads before it goes off
+Loaded strike: kind Weapon enhancement; words Loaded Strike, Charge, Primer; says load your next hits with {things}; always every hit of your weapon is loaded with {things}
+Living weapon: kind Weapon enhancement; words Awakening, Hunger, Will; says wake {thing} inside your weapon; always {thing} lives in your weapon
+Twin weapons: kind Conjured weapon; words Twins, Pair; says call two of {weapon} of {crest}, one for each hand
+Giant weapon: kind Conjured weapon; area yes; words Colossus, Great; says call {weapon} of {crest}, twice its size
+Floating weapon: kind Conjured weapon; words Dancing, Free; says call {weapon} of {crest} that fights beside you
+# From here on: attacks with your own weapon. "arm melee" or "arm ranged" says which weapons can do it; {arm} is the weapon in your hand.
+Dash cut: kind Melee swing; words Pass, Drawcut, Crossing; says cut straight through everyone before you with your {arm}, trailing {things}
+Skewer: kind Melee swing; words Skewer, Impaler, Spit; says run an enemy through with your {arm} and drive it back on {things}
+Ground slam: kind Melee swing; area yes; words Slam, Quake, Landfall; says slam your {arm} into the ground, and {things} run out from the crack
+Draining strike: kind Melee swing; words Bite, Drain, Sip; says strike with your {arm} and draw {things} out of the wound back to you
+Execution: kind Melee swing; words Sentence, Beheading, Last Blow; says leap at an enemy and bring down {things} the size of a house on it with your {arm}
+Crosscut: kind Melee swing; hits yes; words Crosscut, Scissors, Seam; says cut a cross with your {arm}, and the cut stays in the air as {things}
+Counter: kind Melee swing; words Answer, Parry, Return; says raise your {arm} and answer the next blow with {things}
+Weapon throw: kind Melee swing; moving yes; words Throw, Hurl, Farewell; says hurl your {arm} wrapped in {things}, and it flies back to your hand; far yes
+Three-part combo: kind Melee swing; hits yes; words Combination, Triad, Sequence; says strike left, right and down with your {arm}, the last time with {things}
+Pinning shot: kind Projectile; sort Special attack; arm ranged; words Nail, Pin, Stake; says shoot {thing} from your {arm} that nails an enemy to the spot
+Splitting arrow: kind Projectile; sort Special attack; arm ranged; words Split Arrow, Feathering, Burst; says shoot {thing} from your {arm} that splits into many on the way
+Rain of arrows: kind Projectile; sort Special attack; arm ranged; area yes; hits yes; words Arrow Rain, Downpour, Curtain; says shoot into the sky with your {arm}, and {things} rain down
+Rope arrow: kind Projectile; sort Special attack; arm ranged; words Rope, Line, Harpoon; says shoot {thing} on a rope from your {arm} and pull the enemy in
+Ricochet shot: kind Projectile; sort Special attack; arm ranged; chain yes; words Ricochet, Carom, Rebound; says shoot {thing} from your {arm} that glances from enemy to enemy
+Charged shot: kind Projectile; sort Special attack; arm ranged; words Full Draw, Railshot, Held Breath; says draw your {arm} until {things} gather, then shoot through everything
+Whistling arrow: kind Projectile; sort Special attack; arm ranged; words Whistler, Curve, Songbird; says shoot {thing} from your {arm} that curves around and strikes from behind
+# Enchantments: they change what your own weapon does while you fight on.
+Shadow strikes: kind Weapon enhancement; words Second Shadow, Afterimage, Shade; says let a shadow made of {things} repeat every blow of your {arm}; always a shadow made of {things} repeats every blow of your {arm}
+Hanging cuts: kind Weapon enhancement; words Hanging Cut, Lasting Wound, Scar; says let every cut of your {arm} hang in the air as {thing}; always every cut of your {arm} stays in the air as {thing}
+Leaping edge: kind Weapon enhancement; chain yes; words Leaping Edge, Spark, Transfer; says let {things} leap from everyone your {arm} hits to the next; always {things} leap from everyone your {arm} hits to the next
+Growing edge: kind Weapon enhancement; area yes; words Growing Edge, Reach, Longing; says let {things} make your {arm} longer with every blow; always {things} make your {arm} longer with every blow in a row
+Marking blows: kind Weapon enhancement; words Tally, Third Strike, Signature; says let your {arm} write {thing} on an enemy, and the third blow sets it off; always your {arm} writes {thing} on an enemy, and every third blow sets it off
+Second edge: kind Weapon enhancement; words Second Edge, Wing Blade, Echo Edge; says send {thing} flying from every blow of your {arm}; always {thing} flies from every blow of your {arm}; far yes
+Biting weapon: kind Weapon enhancement; words Teeth, Appetite, Maw; says wake teeth of {things} on your {arm} that bite whoever it touches; always teeth of {things} on your {arm} bite whoever it touches
+# Conjured: weapons and armor out of nothing.
+Weapon rain: sort Conjuration; like Conjured weapon; arm any; groups Offensive, Control; reach long; area yes; hits yes; words Armory, Blade Rain, Downpour; says let copies of your {arm} made of {crest} rain from above, crusted with {things}; far yes
+Weapon ring: sort Conjuration; like Conjured weapon; arm any; groups Offensive, Defensive; reach self; area yes; lasts yes; words Blade Crown, Guard of Honor, Fan; says call a ring of copies of your {arm} made of {crest} around you, and they fly at whoever comes close; far yes
+Conjured armor: sort Conjuration; like Conjured weapon; groups Defensive, Support; reach self; lasts yes; words Armor, Plate, Mail, Cuirass; says put on armor made of {things}, piece by piece
+Weapon wall: sort Conjuration; like Conjured weapon; arm any; groups Defensive, Control; reach short; area yes; lasts yes; words Fence, Palisade, Picket; says drive a row of copies of your {arm} made of {crest} into the ground
+# Creatures you call for a while. Which creature comes depends on the crest (see creatures.txt).
+Summoned beast: kind Summon; creature yes; words Call, Whistle, Summons; says call {creature} of {crest} that fights for you
+Pack: kind Summon; creature yes; hits yes; words Pack, Litter, Brood; says call three small {creatures} of {crest} that fall on one enemy together
+Swarm: kind Summon; creature yes; area yes; words Swarm, Host, Plague; says let a swarm of tiny {creatures} of {crest} loose on everyone
+Guardian beast: kind Summon; creature yes; groups Defensive, Support, Control; words Guardian, Watchbeast, Keeper; says call {creature} of {crest} that stays at your side and bites whoever comes near
+Risen fighter: kind Summon; words Risen, Revenant, Recruit; says raise a fighter made of {things} that strikes when you strike
+Nest: kind Summon; creature yes; words Nest, Den, Hatchery; says set down a nest from which small {creatures} of {crest} keep hatching
+# Forms: your own body changes for a while.
+Beast form: kind Transformation; creature yes; groups Offensive, Defensive; words Beast Shape, Skinwalk, Wild Shape; says turn into {creature} of {crest} and tear into your enemies
+Wings: kind Transformation; groups Utility, Offensive, Defensive; words Wings, Pinions, Flight; says grow wings of {things} and swoop over your enemies
+Claws: kind Transformation; groups Offensive; words Claws, Talons, Raking; says grow claws of {things} and tear at everything in reach
+Tail sweep: kind Transformation; groups Offensive, Control, Defensive; area yes; words Tail, Backlash, Sweep; says grow a tail of {things} that sweeps your enemies off their feet
+Mount: kind Dash; creature yes; words Ride, Mount, Gallop; says ride down everyone before you on {creature} of {crest}
+# Auras: always there, hardly seen, and only one in a build. Every class may have one.
+Aura: sort Aura; aura yes; groups Offensive, Defensive, Support, Control, Utility; reach self; area yes; lasts yes; words Aura, Presence, Air; says let {things} breathe around you; always {things} breathe around you
+Footsteps: kind Aura; words Footsteps, Trail, Path; always {things} rise wherever you set your foot
+Watchers: kind Aura; creature yes; words Watchers, Entourage, Vigil; always small {creatures} of {crest} circle you and look at whoever comes near
+Reaching tendrils: kind Aura; words Reach, Tendrils, Longing; always {things} reach out for whoever comes near
+Falling motes: kind Aura; words Drizzle, Fall, Dust; always {things} drift down around you
+Drifting mist: kind Aura; words Mist, Haze, Shroud; always a mist full of {things} drifts along with you
+Hovering splinters: kind Aura; words Splinters, Suspension, Stillness; always {things} hover around you and tremble when an enemy comes near
+Lighting tiles: kind Aura; words Ground, Threshold, Domain; always the floor around you lights up with {things}
+Ticking hand: kind Aura; words Dial, Hour, Hand; always a hand made of {things} goes round you like the hand of a clock
+Bent space: kind Aura; words Weight, Bend, Lens; always the room bends around you, and {things} fall towards you
+Whispering threads: kind Aura; words Threads, Whispers, Loom; always threads of {things} tie you to everyone who comes near
+Second shadow: kind Aura; words Second Shadow, Follower, Shade; always a second shadow with {things} walks behind you
+Growing garden: kind Aura; words Garden, Bloom, Bed; always {things} grow around you when you stand still
+Breathing ground: kind Aura; words Breath, Pulse, Heartbeat; always the ground around you breathes with {things}
+Star signs: kind Aura; words Signs, Constellation, Chart; always {things} stand around you like a sign of the stars
+Leaning wind: kind Aura; words Wind, Draft, Lean; always a wind of {things} leans against everyone near you
+Leaping sparks: kind Aura; words Static, Tension, Prickle; always {things} leap from you to whoever comes near
+Turning pages: kind Aura; words Pages, Chronicle, Verse; always {things} turn around you like the pages of a book
+Low growl: kind Aura; words Growl, Rumble, Dread; always a low growl like {things} runs through the ground around you
+Watchful blade: kind Aura; arm any; words Watch, Drawn Blade, Sentry; always a thin copy of your {arm} hovers at your shoulder and turns to whoever comes near
+Open eyes: kind Aura; words Gaze, Stare, Regard; always {things} open around you like eyes and follow your enemies
+Sinking floor: kind Aura; words Mire, Undertow, Sag; always the floor sags under everyone near you, soft with {things}
+# Passives you never see. "gives" says which effects one of them may have.
+Quick hands: kind Passive trait; groups Support, Utility; gives Quicken, Haste; words Quick Hands, Knack, Reflex; always the {crest} has given you quick hands
+Light feet: kind Passive trait; groups Utility, Support; gives Haste, Momentum, Weightless; words Light Feet, Stride, Gait; always the {crest} has given you light feet
+Thick skin: kind Passive trait; groups Defensive; gives Harden, Steadfast, Shield; words Thick Skin, Hide, Callus; always the {crest} has given you a thick skin
+Thorny hide: kind Passive trait; groups Defensive; gives Thorns, Reflect; words Thorny Hide, Barbs, Retort; always the {crest} makes it hurt to touch you
+Second lungs: kind Passive trait; groups Support, Utility; gives Second wind; words Second Wind, Deep Breath, Lungs; always the {crest} keeps you from getting out of breath
+Quiet mind: kind Passive trait; groups Support, Utility; gives Clear mind; words Quiet Mind, Clarity, Still Water; always the {crest} keeps your mind clear
+Sharp eyes: kind Passive trait; groups Support, Offensive, Utility; gives Focus, Precision; words Sharp Eyes, Keen Sight, Aim; always the {crest} shows you where it hurts
+Strong back: kind Passive trait; groups Support; gives Strengthen, Rage; words Strong Back, Muscle, Brawn; always the {crest} has made you stronger
+Old instincts: kind Passive trait; groups Defensive, Utility; gives Evasion, Deflect; words Old Instinct, Sixth Sense, Premonition; always the {crest} warns you just before a blow lands
+Slow healing: kind Passive trait; groups Support, Defensive; gives Heal over time; words Mending, Knitting, Scab; always the {crest} closes your wounds little by little
+Red thirst: kind Passive trait; groups Support; gives Bloodlust; words Thirst, Red Hunger, Appetite; always the {crest} lets you live on the wounds you give
+Good rhythm: kind Passive trait; groups Support; gives Resonance, Quicken; words Rhythm, Tempo, Cadence; always the {crest} has taught you a rhythm
+Firm footing: kind Passive trait; groups Defensive, Utility; gives Steadfast, Weightless; words Footing, Stance, Balance; always the {crest} keeps you on your feet

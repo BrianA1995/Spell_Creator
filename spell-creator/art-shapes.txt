@@ -1,0 +1,109 @@
+# Art shapes. One per line. A new line may be just a name; after the colon it can say: just the name.
+Blade
+Spike
+Orb
+Ring
+Crescent
+Star
+Shard
+Chain
+Claw
+Eye
+Wing
+Skull
+Hand
+Flower
+Feather
+Rune
+Spiral
+Serpent
+Shield
+Crown
+# From here on: shapes the part maker can draw, by the blueprints in art/drawn-shapes.txt. suits: ideas and look words they go well with.
+Arrow: suits hunt, war, motion
+Anchor: suits sea, endure, heavy, metal
+Antler: suits beast, growth, sky, forest
+Anvil: suits craft, iron, heavy, war
+Axe head: suits war, craft, sharp, metal
+Banner: suits war, heart, pride, order
+Bell: suits sound, order, calm, time
+Bird: suits sky, freedom, motion
+Lightning: suits lightning, storm, power, sky
+Bone: suits bone, death, past
+Book: suits mind, past, truth, magic
+Branch: suits forest, growth, nature, living
+Bubble: suits water, sea, soft, dream
+Butterfly: suits change, freedom, life, luck
+Candle: suits light, heat, calm, time
+Chalice: suits blood, order, passion, magic
+Clover: suits luck, growth, nature, life
+Coin: suits greed, luck, craft
+Comet: suits sky, fate, motion, star
+Compass: suits motion, truth, freedom, craft
+Coral: suits sea, growth, endure, living
+Crab: suits sea, guard, beast
+Dagger: suits stealth, war, sharp, death
+Dragon head: suits dragon, beast, power, heat
+Drop: suits water, blood, sorrow, liquid
+Drum: suits sound, war, heart
+Fan: suits wind, trick, passion, calm
+Fang: suits hunger, beast, sharp
+Fin: suits sea, hunt, motion
+Fish: suits sea, life, motion
+Flame: suits fire, heat, passion, burning
+Fork: suits craft, hunger, sharp
+Gear: suits craft, metal, time
+Halo: suits light, kindness, order
+Hammer: suits craft, war, heavy
+Harp: suits sound, calm, light
+Heart: suits heart, life, passion
+Helmet: suits war, guard, pride, metal
+Honeycomb: suits craft, bond, growth, order
+Hook: suits control, hunt, sea, metal
+Horn: suits beast, sound, power, war
+Horseshoe: suits luck, motion, metal
+Hourglass: suits time, fate, past
+Key: suits secret, craft, order
+Kite: suits sky, wind, freedom
+Knot: suits bond, secret, endure
+Lantern: suits light, guard, secret
+Leaf: suits nature, growth, forest, life
+Lily: suits calm, sorrow, life
+Lock: suits secret, order, guard
+Loop: suits fate, endure, time
+Lyre: suits sound, passion, light
+Mask: suits trick, secret, fear, mind
+Maw: suits hunger, beast, fear
+Moth: suits dark, light, change
+Mountain: suits earth, endure, sky, cold
+Mushroom: suits growth, decay, mind
+Nest: suits life, craft, growth
+Pendant: suits magic, passion, greed
+Pyramid: suits past, order, secret, earth
+Quill: suits mind, truth, sky
+Ram horn: suits beast, power, endure
+Rib cage: suits death, past, hollow
+Root: suits earth, growth, endure, bond
+Rose: suits passion, growth, heart
+Sail: suits sea, freedom, wind
+Balance: suits order, truth, greed
+Scarab: suits past, magic, guard
+Scorpion: suits poison, hunt, war
+Scroll: suits mind, past, magic, truth
+Shell: suits sea, guard, calm
+Sickle: suits death, growth, time
+Snowflake: suits cold, ice, calm
+Spider: suits hunt, fear, secret
+Spine: suits death, order, endure
+Sun: suits light, heat, power, life
+Tentacle: suits sea, control, beast, dark
+Tooth: suits hunger, beast, bone
+Torch: suits heat, light, guard
+Tower: suits guard, order, power
+Tree: suits forest, life, growth, endure
+Trident: suits sea, war, power
+Urn: suits death, past, secret
+Wave: suits sea, motion, power
+Web: suits hunt, control, secret, craft
+Wheel: suits fate, motion, time
+Wisp: suits spirit, light, ghostly

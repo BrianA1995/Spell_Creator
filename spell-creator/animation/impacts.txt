@@ -1,0 +1,37 @@
+# Impacts: what is left flying when a spell strikes. On top of its flash and debris. Written like gathers.txt.
+Rays: arms 8 0.4>1 line 2.2; hoop 1 0.3>1; suits offensive
+Shockwave: band 1 0.3>1.05; hoop 1 0.3>1.1; suits power, earth
+Double shock: band 1 0.2>0.8; band 1 0.2>1.1 wait 0.2 two; suits ruin, sound
+Crater: cracks 9 0.2>1 line 1.5 fade hold; suits earth, heavy
+Splash crown: arms 11 0.5>1 line 1.6; dots 20 0.6>1.2; suits water, liquid
+Star burst: star 7 0.3>1.1; rays 14 0.5>1.1 wait 0.1; suits light, sky
+Thorn burst: rays 9 0.3>1 line 2.4; chevrons 6 0.5>1.1 wait 0.1; suits nature, spiked, war
+Smoke ring: band 1 0.4>1; smoke 1 0.5>1.1; suits smoky, death
+Whirlpool: spiral 4 0.2>1 turn 0.7 line 2; suits sea, void
+Blossom: rose 7 0.3>1.05 turn 0.1; motifs 5 0.4>0.8 size 0.2 two; suits growth, life
+Shatter: chevrons 11 0.3>1.2; bits 8 0.3>1.1 size 0.15; suits ice, crystal, ruin
+Lightning strike: cracks 7 0.1>1.1 hot; hoop 1 0.2>0.9; suits lightning
+Echo: ripples 4 0.2>1.15; suits sound, past
+Implosion: ripples 2 1.1>0.1 for 0.4; band 1 0.2>1 wait 0.35; suits gravity, void
+Crest stamp: motifs 1 0>0 size 0.75 two fade hold; hoop 1 0.3>1; suits magic, order, truth
+Tentacles: lash 6 0.2>1.05 turn 0.12 line 2.2; suits beast, sea, dark
+Slashes: rays 3 0.2>1.2 line 2.6 hot; rays 2 0.2>1.1 line 1.6 wait 0.15; suits war, sharp, metal
+Claw marks: arcs 3 0.4>0.8 wide 0.2 line 2.4; suits beast, hunt
+Flower of fire: arms 7 0.2>0.9 line 3; rose 5 0.3>0.8 two; suits fire, passion
+Falling stars: motes 18 0.2>1.1; glints 10 0.4>1.1; suits sky, luck, magic
+Broken clock: cog 12 0.4>1 turn 0.3; arcs 2 0.6>0.8 wide 0.2 turn 0.6; suits time, craft
+Net: web 8 0.3>1; hoop 1 0.4>1; suits control, fate
+Orbit flung open: orbit 5 0.2>1.1 turn 0.6 size 0.14; suits gravity, sky
+Bubbles: ripples 2 0.2>0.6; motes 14 0.3>1; hoop 3 0.2>0.9 two; suits poison, acid, water
+Cinders: motes 26 0.1>1.15; smoke 1 0.4>0.9; suits heat, fire
+Banner: chevrons 5 0.2>0.9 turn 0.08; hoop 1 0.5>1 two; suits war, heart
+Mirror cracks: shape 5 0.3>1; cracks 5 0.1>1; suits crystal, trick, truth
+Grasping hands: arms 6 1.1>0.4 line 2.6; suits death, fear
+Cold front: band 1 0.3>1.1; glints 14 0.4>1.1; suits cold, ice
+Heart break: ripples 2 0.1>0.9 pace snap; cracks 4 0.1>0.7 two; suits heart, sorrow
+Gears: cog 8 0.3>0.7 turn 0.3; cog 13 0.6>1.1 turn -0.2 two; suits metal, craft
+Chain reaction: bodies 3 0.4>0.9 size 0.25 turn 0.2; band 1 0.2>0.9; suits chaotic, bond
+Roots: arms 9 0.1>1.05 line 1.8 pace slow fade hold; suits growth, earth, vine
+Curtain: arcs 6 0.5>1 wide 0.14 line 2 turn 0.2; suits secret, stealth
+Sunrise: rays 16 0.5>1.15 line 1.2; band 1 0.4>0.8 two; suits light, kindness
+Quiet: hoop 1 0.3>0.9; dots 16 0.4>1; suits calm, stealth, support

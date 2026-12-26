@@ -1,0 +1,21 @@
+# Combination rules. One per line: add, change or delete lines freely.
+Passives have no cast time
+Passives have no mana, health or stamina cost
+Passives can't channel
+Channels must last longer than an instant
+Tick rate needs a continuous effect
+Single target spells have no area size
+Only projectiles use projectile speed and pierce
+Bounces need a second enemy to jump to
+Melee spells stay short range
+Every Offensive spell deals damage
+Every Defensive spell prevents or absorbs damage
+Control spells deal low damage
+Support spells must help you or a companion
+Stun and root can't be permanent
+A spell has one damage type unless a twist changes it
+No more than two effects per spell
+No more than two twists per spell
+A spell can't trigger itself forever
+A refund can't return more than the spell cost
+Opposite effects can't share a target, such as slow and haste

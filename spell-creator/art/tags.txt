@@ -1,0 +1,130 @@
+# What each picture is about, so the art generator can find one that suits a spell. One per line: file name: words. The words of the file name count too, so a new PNG needs no line here.
+# Useful words: shapes (blade, orb …), crests (fire, cat …), what crests stand for (heat, war, luck …), damage types, effects, look words (sharp, frozen …). "turn" = has no front, may face any way.
+sword: blade, war, sharp, metal, order
+saber: blade, motion, sharp, passion
+saw-blade: blade, craft, jagged, bleed, ruin
+spike: spike, sharp, spiked, war
+spike-cluster: spike, spiked, frozen, earth, ice
+thorn-branch: spike, growth, nature, forest, root
+orb: orb, smooth, magic, calm, turn
+atom: orb, magic, lightning, arcane, motion, turn
+cratered-orb: orb, earth, heavy, sky, moon, turn
+ring: ring, smooth, order, bond, turn
+spiked-ring: ring, spiked, guard, metal, turn
+broken-ring: ring, cracked, time, motion, turn
+crescent: crescent, moon, smooth, light
+double-crescent: crescent, wind, sound, motion
+toothed-crescent: crescent, jagged, hunger, beast
+star: star, light, luck, sky, turn
+cross-star: star, sharp, kindness, light, truth, turn
+sun-star: star, heat, light, power, turn
+shard: shard, ice, crystal, sharp
+crystal-cluster: shard, crystal, ice, growth, frozen
+splinters: shard, cracked, ruin, chaotic, turn
+chain: chain, metal, bond, order, root
+barbed-chain: chain, sharp, hunt, guilt
+chain-loop: chain, bond, endure, turn
+claw-marks: claw, beast, bleed, jagged
+paw-claw: claw, beast, cat, wolf, living
+talon: claw, sky, raven, dragon, hunt
+eye: eye, truth, mind, secret, mark
+slit-eye: eye, beast, serpent, fear, trick
+lashed-eye: eye, fear, ancient, dream, chaotic
+feather-wing: wing, sky, freedom, light, angel
+bat-wing: wing, dark, fear, dragon
+thin-wing: wing, wind, soft, motion
+skull: skull, death, fear, turn
+horned-skull: skull, power, war, ancient, sin
+beast-skull: skull, beast, hunger, past
+open-hand: hand, kindness, heart, life
+fist: hand, power, war, stun, heavy
+bone-hand: hand, death, fear, hollow
+blossom: flower, growth, life, kindness, turn
+lotus: flower, calm, life, soft, turn
+petal-flower: flower, growth, passion, living, turn
+feather: feather, sky, wind, soft
+peacock-feather: feather, pride, passion, mind
+split-feather: feather, motion, wind, sharp
+rune-r: rune, magic, ancient, past
+rune-star: rune, magic, fate, order, turn
+rune-x: rune, secret, craft, end
+coil: spiral, mind, time, dream, turn
+three-arm-spiral: spiral, chaotic, wind, storm, turn
+two-arm-spiral: spiral, sea, change, void, turn
+snake: serpent, beast, poison, trick
+coiled-snake: serpent, change, endure, living, turn
+rearing-snake: serpent, poison, fear, decay
+kite-shield: shield, guard, order, courage
+round-shield: shield, guard, metal, turn
+hex-shield: shield, craft, guard, crystal, turn
+crown: crown, power, order, greed, pride
+thorn-crown: crown, sacrifice, guilt, spiked, turn
+laurel: crown, heart, glory, peace, past
+flame: fire, heat, passion, burn, burning
+drop: water, sea, blood, poison, liquid, sorrow
+bolt: storm, lightning, sky, power, stun
+snowflake: frost, ice, cold, winter, slow, frozen, turn
+rock: stone, earth, endure, heavy
+paw: cat, wolf, beast, hunt, bond
+heart: heart, life, courage, mercy, passion, blood, charm
+bone: bone, death, past
+hourglass: time, fate, past, slow
+mask: trick, secret, mind, change, dream
+hammer: iron, craft, war, stun
+spore: plague, decay, poison, disease, turn
+leaf: forest, growth, nature, living
+note: song, sound, dance
+maw: hunger, greed, acid, beast
+black-hole: void, dark, end, gravity, turn
+compass: wander, motion, freedom, truth, turn
+coin: luck, greed, fortune, turn
+scales: order, truth, judgment, oath
+key: door, secret, craft
+door: door, motion, change, end
+die: luck, trick, fate, carnival
+sickle: harvest, death, time, growth
+knot: oath, bond, union
+gear: craft, metal, machine, time, turn
+web: trap, root, stealth, silence, turn
+wave: water, sea, motion, ocean
+peak: earth, stone, endure, pride, cold
+cloud: sky, wind, storm, calm, silence
+arrow: hunt, war, motion, revenge
+vine: forest, growth, root, poison, change
+candle: light, shadow, sorrow, calm, silence, sacrifice
+dagger: knife, stealth, bleed, murder
+moon: moon, dark, sky, secret
+bell: sound, calm, silence, order, time
+beak: raven, sky, trick, death
+banner: courage, war, rebellion, pride, strengthen
+footsteps: wander, stealth, motion, haste
+spark: light, magic, star, lightning, luck
+ember: fire, heat, burning, glowing, metal
+bubble: water, poison, liquid, acid, sea
+droplet: water, blood, liquid, poison, acid
+chip: earth, stone, crystal, ice, cracked, ruin
+petal: nature, life, growth, soft, living, charm
+streak: wind, motion, lightning, haste, sound
+needle: sharp, metal, ice, spiked, physical
+puff: smoky, shadow, dream, wind, soft, void
+mote: spirit, light, ghostly, arcane, time
+glyph: magic, arcane, ancient, order, time
+tooth: beast, hunger, bone, bleed, jagged, physical
+plume: sky, wind, freedom, raven, soft
+link: metal, bond, order, trap, heavy
+flames: fire, heat, burning, blood, chaotic
+smoke: smoky, shadow, soft, ghostly, dream, void
+cracks: cracked, earth, stone, heavy, ruin
+facets: crystal, ice, frozen, light, mirror
+scales: serpent, dragon, beast, metallic, spiked
+ripples: water, liquid, sound, smooth, time
+veins: blood, living, poison, nature, plague
+bubbles: acid, poison, liquid, plague, sea
+grain: nature, ancient, forest, calm
+stars: star, sky, arcane, void, glowing, dark
+static: lightning, chaotic, storm, jagged, sound
+weave: metallic, craft, metal, order, physical
+fur: beast, cat, wolf, living, physical
+swirl: wind, arcane, magic, spirit, gravity, dream
+bark: forest, hollow, bone, ancient, decay
+mosaic: time, craft, crystal, hollow, order, luck

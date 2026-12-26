@@ -1,0 +1,37 @@
+# Releases: the instant a spell lets go or hits something. Short. Written like gathers.txt; from the middle outwards.
+Flare: flare 1 0.9>1.2; suits light, offensive
+Circle: hoop 1 0.2>1.1; suits calm, order
+Polygon: shape 6 0.2>1.1; suits craft, crystal
+Star: star 6 0.2>1.15; suits sky, light
+Needles: rays 13 0.4>1.2; suits ice, sharp, spiked
+Crest: motifs 1 0>0 size 1.1 two; suits magic
+Outline: bodies 1 0>0 size 1.1; suits change
+Crescents: arcs 3 0.4>1.1 wide 0.35 turn 0.2 line 1.6; suits stealth, war
+Thrown pieces: bits 7 0.2>1.1 size 0.16; suits craft, ruin
+Quiet: glow 1 0.8>1.2; suits stealth, calm
+Double ring: ripples 2 0.2>1.2; suits sound, sea
+Three rings: ripples 3 0.1>1.3; suits sound, power
+Cracks: cracks 7 0.1>1.1; suits earth, cracked, ruin
+Forked light: cracks 5 0.1>1.2 hot; flare 1 0.6>0.9; suits lightning
+Puff: smoke 1 0.3>1; suits smoky, trick
+Splash: arms 7 0.2>1 line 1.5; dots 14 0.4>1.2; suits water, liquid, blood
+Petals: rose 6 0.2>1.1; suits growth, life, passion
+Broken circle: arcs 5 0.3>1.1 wide 0.12 line 1.4; suits past, ruin
+Whip crack: lash 2 0.2>1.3 line 1.2; suits passion, control
+Shutter: rays 6 1.2>0.5 line 2; hoop 1 1>0.6; suits time, secret
+Swallow: ripples 2 1.2>0.1; suits void, hunger, gravity
+Sparkle: glints 10 0.3>1.1; suits light, luck, kindness
+Cogs: cog 9 0.3>1.05 turn 0.12; suits craft, metal, time
+Shards: chevrons 8 0.3>1.2; suits ice, crystal
+Web: web 7 0.3>1.1; suits fate, hunt
+Fireball: ball 1 0.3>0.9; suits fire, heat, ruin
+Bright bar: rays 2 0.2>1.5 line 1.5 hot; suits war, truth
+Cross light: rays 3 0.1>1.3 hot; hoop 1 0.2>0.7; suits kindness, truth
+Swirl: spiral 3 0.1>1 turn 0.4; suits wind, magic, mind
+Pinpricks: dots 26 0.2>1.2 turn 0.1; suits spirit, sky
+Muzzle: star 9 0.2>0.8 hot; smoke 1 0.3>0.8; suits war, metal
+Blossom: motifs 5 0.1>0.8 size 0.22 two; suits growth, bond
+Toll: hoop 1 0.1>1.3; hoop 1 0.1>1 wait 0.25 two; suits death, sound
+Tear: lash 1 0.1>1.4 line 2 hot; suits void, secret
+Halo: band 1 0.7>1; suits light, guard
+Gasp: motes 14 0.1>1; suits spirit, sorrow

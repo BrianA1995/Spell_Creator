@@ -1,0 +1,101 @@
+# Look words. One per line, a new line may be just a name. For the art, all optional: ripple (edges move) · grain (how much of the surface shows) · edge dark, light or none · drift of loose bits: up, down, out, in, still · speed · size · teeth (notched outline) · hollow · holes · hot (brighter, or darker below 0).
+Sharp: ripple 0; grain 0.15; edge dark; drift out; speed 1.3
+Heavy: ripple 0; grain 0.3; edge dark; drift down; speed 0.7; size 1.15
+Soft: ripple 0.15; grain 0.25; edge none; drift up; speed 0.8
+Jagged: ripple 0.3; grain 0.5; edge dark; drift out; speed 1.3; teeth 0.3
+Smooth: ripple 0; grain 0; edge dark; drift still; speed 0.9
+Spiked: ripple 0; grain 0.2; edge dark; drift out; speed 1; teeth 0.45
+Hollow: ripple 0.05; grain 0.2; edge dark; drift in; speed 0.9; hollow 0.5
+Cracked: ripple 0; grain 0.6; edge dark; drift down; speed 0.8; holes 0.2
+Glowing: ripple 0.05; grain 0.1; edge light; drift up; speed 1; hot 0.25
+Dark: ripple 0.1; grain 0.35; edge light; drift in; speed 0.8; hot -0.3
+Frozen: ripple 0; grain 0.4; edge light; drift still; speed 0.6; hot 0.1
+Burning: ripple 0.5; grain 0.45; edge none; drift up; speed 1.4; hot 0.1; holes 0.1
+Liquid: ripple 0.4; grain 0.3; edge dark; drift down; speed 0.9
+Smoky: ripple 0.45; grain 0.5; edge none; drift up; speed 0.6; hot -0.1; holes 0.3
+Crystal: ripple 0; grain 0.5; edge light; drift out; speed 1; hot 0.15
+Metallic: ripple 0; grain 0.3; edge dark; drift out; speed 1.1
+Living: ripple 0.3; grain 0.35; edge dark; drift out; speed 0.9
+Ancient: ripple 0.05; grain 0.55; edge dark; drift up; speed 0.6; holes 0.15
+Ghostly: ripple 0.35; grain 0.35; edge light; drift up; speed 0.7; hollow 0.25; holes 0.2
+Chaotic: ripple 0.6; grain 0.5; edge none; drift out; speed 1.6; teeth 0.2
+Mossy: ripple 0.1; grain 0.5; edge dark; drift still; speed 0.7; holes 0.05
+Rusty: ripple 0; grain 0.65; edge dark; drift down; speed 0.8; holes 0.15; hot -0.1
+Gilded: ripple 0; grain 0.2; edge light; drift still; speed 0.9; hot 0.2
+Silvery: ripple 0; grain 0.15; edge light; drift out; speed 1.1; hot 0.15
+Bronze: ripple 0; grain 0.35; edge dark; drift down; speed 0.8; size 1.05
+Marble: ripple 0; grain 0.45; edge dark; drift still; speed 0.7; size 1.05
+Glassy: ripple 0; grain 0.1; edge light; drift out; speed 1.1; hollow 0.2; hot 0.1
+Pearly: ripple 0.05; grain 0.1; edge light; drift up; speed 0.8; hot 0.2
+Velvet: ripple 0.1; grain 0.3; edge none; drift still; speed 0.7; hot -0.1
+Silken: ripple 0.25; grain 0.1; edge none; drift out; speed 1
+Leathery: ripple 0.05; grain 0.5; edge dark; drift down; speed 0.8
+Woolly: ripple 0.35; grain 0.4; edge none; drift still; speed 0.7; size 1.1
+Feathered: ripple 0.3; grain 0.35; edge dark; drift up; speed 1.1; teeth 0.1
+Scaly: ripple 0.05; grain 0.65; edge dark; drift out; speed 1
+Furry: ripple 0.45; grain 0.45; edge dark; drift still; speed 0.9; size 1.05; teeth 0.15
+Barbed: ripple 0; grain 0.25; edge dark; drift out; speed 1.2; teeth 0.4
+Thorny: ripple 0.05; grain 0.35; edge dark; drift out; speed 0.9; teeth 0.35
+Knotted: ripple 0.1; grain 0.5; edge dark; drift in; speed 0.8
+Twisted: ripple 0.4; grain 0.35; edge dark; drift in; speed 1.1
+Coiled: ripple 0.3; grain 0.25; edge dark; drift in; speed 1.2; size .95
+Woven: ripple 0.05; grain 0.6; edge dark; drift still; speed 0.8
+Tangled: ripple 0.35; grain 0.45; edge dark; drift in; speed 1
+Frayed: ripple 0.35; grain 0.5; edge none; drift out; speed 1; holes 0.2; teeth 0.15
+Torn: ripple 0.2; grain 0.45; edge dark; drift out; speed 1.1; holes 0.3; teeth 0.25
+Shattered: ripple 0; grain 0.55; edge light; drift out; speed 1.5; holes 0.3; teeth 0.3
+Splintered: ripple 0; grain 0.5; edge dark; drift out; speed 1.3; teeth 0.35
+Chipped: ripple 0; grain 0.45; edge dark; drift down; speed 0.9; holes 0.1
+Pitted: ripple 0; grain 0.7; edge dark; drift down; speed 0.8; holes 0.25
+Molten: ripple 0.4; grain 0.4; edge light; drift down; speed 0.8; size 1.05; hot 0.25
+Smoldering: ripple 0.25; grain 0.55; edge none; drift up; speed 0.7; hot -0.05; holes 0.15
+Charred: ripple 0.1; grain 0.7; edge dark; drift up; speed 0.7; hot -0.25; holes 0.2
+Sooty: ripple 0.3; grain 0.6; edge none; drift up; speed 0.7; hot -0.25
+Ashen: ripple 0.2; grain 0.55; edge none; drift up; speed 0.5; hot -0.1; holes 0.25
+Blazing: ripple 0.55; grain 0.3; edge none; drift up; speed 1.6; size 1.1; hot 0.3
+Flickering: ripple 0.6; grain 0.25; edge none; drift up; speed 1.8; size .95; hot 0.15
+Radiant: ripple 0.05; grain 0.05; edge light; drift out; speed 1.1; size 1.1; hot 0.35
+Shimmering: ripple 0.2; grain 0.2; edge light; drift out; speed 1.2; hot 0.2
+Sparkling: ripple 0; grain 0.25; edge light; drift out; speed 1.4; hot 0.25
+Pale: ripple 0.1; grain 0.15; edge light; drift up; speed 0.7; hot 0.1
+Faded: ripple 0.15; grain 0.4; edge none; drift up; speed 0.6; hollow 0.2; hot -0.1
+Dim: ripple 0.1; grain 0.3; edge dark; drift in; speed 0.7; size .95; hot -0.2
+Shadowed: ripple 0.35; grain 0.35; edge none; drift in; speed 0.8; hot -0.3
+Moonlit: ripple 0.05; grain 0.2; edge light; drift still; speed 0.7; hot 0.1
+Starry: ripple 0; grain 0.55; edge light; drift up; speed 0.8; hot 0.1
+Misty: ripple 0.4; grain 0.25; edge none; drift still; speed 0.5; size 1.1; holes 0.15
+Foggy: ripple 0.45; grain 0.35; edge none; drift still; speed 0.4; size 1.15; holes 0.25; hot -0.1
+Dewy: ripple 0.15; grain 0.2; edge light; drift down; speed 0.7; hot 0.1
+Dripping: ripple 0.35; grain 0.3; edge dark; drift down; speed 0.8
+Slimy: ripple 0.4; grain 0.25; edge dark; drift down; speed 0.6; size 1.05; hot 0.05
+Oily: ripple 0.3; grain 0.2; edge light; drift down; speed 0.6; hot -0.15
+Bubbling: ripple 0.45; grain 0.4; edge dark; drift up; speed 1; size 1.05; holes 0.1
+Foaming: ripple 0.5; grain 0.45; edge none; drift up; speed 1.1; size 1.1; holes 0.15
+Icy: ripple 0; grain 0.3; edge light; drift still; speed 0.8; hot 0.15
+Snowy: ripple 0.1; grain 0.35; edge light; drift down; speed 0.6; size 1.05; hot 0.1
+Windswept: ripple 0.3; grain 0.3; edge none; drift out; speed 1.6
+Dusty: ripple 0.15; grain 0.6; edge none; drift out; speed 0.7; holes 0.1
+Sandy: ripple 0.2; grain 0.6; edge none; drift out; speed 0.9
+Muddy: ripple 0.25; grain 0.55; edge dark; drift down; speed 0.5; size 1.1; hot -0.15
+Stony: ripple 0; grain 0.55; edge dark; drift down; speed 0.6; size 1.1
+Earthen: ripple 0.05; grain 0.5; edge dark; drift down; speed 0.6; size 1.05
+Wooden: ripple 0; grain 0.65; edge dark; drift down; speed 0.8
+Leafy: ripple 0.2; grain 0.35; edge dark; drift out; speed 0.9; teeth 0.1
+Blooming: ripple 0.2; grain 0.25; edge light; drift out; speed 0.9; size 1.05; hot 0.1
+Withered: ripple 0.2; grain 0.6; edge dark; drift down; speed 0.5; size .95; holes 0.25; hot -0.15
+Rotten: ripple 0.3; grain 0.6; edge dark; drift down; speed 0.5; holes 0.3; hot -0.15
+Bony: ripple 0; grain 0.3; edge dark; drift down; speed 0.9; hot 0.05
+Bloody: ripple 0.3; grain 0.3; edge dark; drift down; speed 0.9
+Veined: ripple 0.15; grain 0.6; edge dark; drift out; speed 0.8
+Pulsing: ripple 0.45; grain 0.2; edge light; drift out; speed 1.3; size 1.05; hot 0.1
+Humming: ripple 0.35; grain 0.15; edge light; drift out; speed 1.5
+Magnetic: ripple 0.1; grain 0.3; edge dark; drift in; speed 1.2
+Charged: ripple 0.3; grain 0.3; edge light; drift out; speed 1.7; hot 0.2; teeth 0.1
+Clockwork: ripple 0; grain 0.5; edge dark; drift out; speed 1.1
+Carved: ripple 0; grain 0.55; edge dark; drift still; speed 0.8
+Jeweled: ripple 0; grain 0.35; edge light; drift still; speed 1; hot 0.15
+Painted: ripple 0.05; grain 0.55; edge dark; drift still; speed 1
+Hooked: ripple 0; grain 0.2; edge dark; drift in; speed 1.2; teeth 0.25
+Swollen: ripple 0.2; grain 0.25; edge dark; drift out; speed 0.6; size 1.2
+Slender: ripple 0; grain 0.15; edge dark; drift out; speed 1.3; size .95
+Huge: ripple 0; grain 0.3; edge dark; drift down; speed 0.6; size 1.3

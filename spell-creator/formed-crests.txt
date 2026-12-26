@@ -1,0 +1,101 @@
+# Formed crests: the new idea two crests add up to, like Blood and Shadow becoming Doom. One simple word each. The one whose ideas fit both parents best is chosen; several pairs can lead to the same one. made of A + B sets a pair by hand. Everything else as in crests.txt.
+Doom: ideas dark, death, fate, end, guilt; type Void; effects Mark, Weaken, Fear; looks Dark, Heavy; adjectives Doomed, Final, Dreadful; nouns Doom, Verdict, Countdown, Toll; made of Blood + Shadow
+Dragon: ideas beast, power, heat, sky, greed; type Fire; effects Burn, Fear, Strengthen; looks Burning, Spiked; adjectives Draconic, Scaled, Mighty; nouns Wyrm, Scale, Hoard, Flame
+Phoenix: ideas heat, life, sky, end; type Fire; effects Burn, Heal over time, Cleanse; looks Burning, Glowing; adjectives Reborn, Blazing, Undying; nouns Plume, Rebirth, Ash, Pinion
+Exile: ideas motion, guilt, past, freedom; type Wind; effects Slow, Silence, Haste; looks Hollow, Cracked; adjectives Banished, Forsaken, Outcast; nouns Exile, Border, Parting, Dust
+Throne: ideas power, order, greed, craft; type Metal; effects Shield, Weaken, Strengthen; looks Metallic, Heavy; adjectives Royal, Crowned, Commanding; nouns Throne, Decree, Scepter, Court
+Revenge: ideas passion, war, guilt, hunt; type Blood; effects Reflect, Bleed, Mark; looks Sharp, Burning; adjectives Vengeful, Bitter, Avenging; nouns Revenge, Grudge, Payback, Retort
+Ruin: ideas ruin, past, decay, earth; type Earth; effects Expose, Weaken, Stun; looks Cracked, Ancient; adjectives Ruined, Crumbling, Fallen; nouns Ruin, Rubble, Collapse, Remnant
+Eclipse: ideas dark, light, sky, change; type Shadow; effects Blind, Silence, Expose; looks Dark, Glowing; adjectives Eclipsed, Blackened, Dimming; nouns Eclipse, Corona, Totality, Shade
+Titan: ideas earth, power, endure, war; type Earth; effects Stun, Shield, Strengthen; looks Heavy, Cracked; adjectives Titanic, Colossal, Towering; nouns Titan, Fist, Footfall, Shoulder
+Hunt: ideas hunt, beast, stealth, hunger; type Physical; effects Mark, Bleed, Root; looks Sharp, Living; adjectives Hunting, Tracked, Relentless; nouns Hunt, Quarry, Trail, Kill
+Ghost: ideas death, secret, past, cold; type Spirit; effects Invisible, Fear, Slow; looks Ghostly, Hollow; adjectives Haunted, Ghostly, Lingering; nouns Ghost, Haunting, Shroud, Wail
+Grave: ideas death, earth, calm, end; type Earth; effects Root, Weaken, Silence; looks Ancient, Heavy; adjectives Buried, Sunken, Resting; nouns Grave, Coffin, Epitaph, Tomb
+Prophecy: ideas fate, time, truth, mind; type Time; effects Mark, Expose, Haste; looks Glowing, Ancient; adjectives Foretold, Prophetic, Written; nouns Prophecy, Vision, Sign, Oracle
+Paradise: ideas growth, kindness, calm, light; type Nature; effects Heal over time, Cleanse, Charm; looks Soft, Glowing; adjectives Blissful, Eden, Perfect; nouns Paradise, Bliss, Orchard, Haven
+Nightmare: ideas mind, fear, dark; type Shadow; effects Fear, Blind, Weaken; looks Dark, Chaotic; adjectives Nightmarish, Sleepless, Screaming; nouns Nightmare, Terror, Bedside, Scream
+Madness: ideas mind, passion, ruin, sound; type Arcane; effects Charm, Fear, Expose; looks Chaotic, Jagged; adjectives Mad, Raving, Unhinged; nouns Madness, Laughter, Delusion, Fit
+Glory: ideas heart, light, war, power; type Light; effects Strengthen, Haste, Shield; looks Glowing, Metallic; adjectives Glorious, Triumphant, Victorious; nouns Glory, Triumph, Laurel, Trumpet
+Wrath: ideas ruin, passion, heat, power; type Fire; effects Burn, Stun, Strengthen; looks Burning, Jagged; adjectives Wrathful, Furious, Seething; nouns Wrath, Outburst, Fury, Temper
+Eternity: ideas time, endure, calm, sky; type Time; effects Slow, Shield, Heal over time; looks Ancient, Smooth; adjectives Eternal, Endless, Ageless; nouns Eternity, Infinity, Forever, Loop
+Rebirth: ideas life, change, growth, death; type Nature; effects Heal over time, Cleanse, Haste; looks Living, Soft; adjectives Renewed, Newborn, Awakened; nouns Rebirth, Cocoon, Spring, Cradle
+Fortune: ideas luck, greed, fate, power; type Arcane; effects Haste, Strengthen, Charm; looks Glowing, Metallic; adjectives Fortunate, Gilded, Priceless; nouns Fortune, Treasure, Windfall, Stake
+Pilgrim: ideas motion, truth, endure, sacrifice; type Light; effects Haste, Cleanse, Heal over time; looks Ancient, Soft; adjectives Faithful, Weary, Devoted; nouns Pilgrimage, Staff, Shrine, Lantern
+Judgment: ideas order, truth, guilt, light; type Light; effects Silence, Stun, Mark; looks Heavy, Glowing; adjectives Righteous, Condemned, Just; nouns Judgment, Gavel, Sentence, Scale
+Labyrinth: ideas secret, craft, mind, earth; type Earth; effects Root, Blind, Slow; looks Ancient, Hollow; adjectives Twisting, Winding, Lost; nouns Labyrinth, Corridor, Dead End, Thread
+Abyss: ideas sea, dark, end, cold; type Water; effects Slow, Fear, Silence; looks Liquid, Dark; adjectives Abyssal, Bottomless, Drowning; nouns Abyss, Trench, Pressure, Deep
+Sanctuary: ideas guard, kindness, calm, bond; type Light; effects Shield, Heal over time, Cleanse; looks Smooth, Glowing; adjectives Sacred, Sheltered, Safe; nouns Sanctuary, Refuge, Shelter, Hearth
+Rebellion: ideas freedom, war, passion, heart; type Physical; effects Strengthen, Expose, Haste; looks Jagged, Burning; adjectives Rebel, Defiant, Unchained; nouns Rebellion, Uprising, Barricade, Torch
+Masquerade: ideas trick, secret, sound, change; type Arcane; effects Charm, Invisible, Blind; looks Smooth, Smoky; adjectives Masked, Disguised, Painted; nouns Masquerade, Mask, Costume, Curtain
+Martyr: ideas sacrifice, heart, kindness, guilt; type Blood; effects Shield, Reflect, Heal over time; looks Cracked, Glowing; adjectives Selfless, Suffering, Given; nouns Martyr, Offering, Wound, Burden
+Forge: ideas craft, heat, earth, war; type Metal; effects Burn, Shield, Strengthen; looks Burning, Metallic; adjectives Hammered, White-hot, Wrought; nouns Forge, Hammer, Ingot, Bellows
+Witch: ideas magic, secret, growth, trick; type Arcane; effects Poison, Charm, Weaken; looks Smoky, Living; adjectives Bewitched, Hexed, Whispered; nouns Hex, Cauldron, Broom, Charm
+Carnival: ideas sound, trick, luck, passion; type Sound; effects Charm, Blind, Haste; looks Chaotic, Soft; adjectives Merry, Festive, Dizzy; nouns Carnival, Juggler, Parade, Firework
+Siege: ideas war, guard, ruin, endure; type Physical; effects Stun, Expose, Shield; looks Heavy, Metallic; adjectives Besieged, Battering, Iron-clad; nouns Siege, Ram, Rampart, Barrage
+Harmony: ideas sound, calm, bond, order; type Sound; effects Heal over time, Strengthen, Cleanse; looks Smooth, Soft; adjectives Harmonious, Balanced, Tuned; nouns Harmony, Chord, Balance, Accord
+Thief: ideas stealth, greed, trick, freedom; type Shadow; effects Invisible, Haste, Weaken; looks Dark, Sharp; adjectives Stolen, Thieving, Nimble; nouns Heist, Lockpick, Loot, Getaway
+Horizon: ideas sky, motion, end, light; type Light; effects Haste, Slow, Expose; looks Smooth, Glowing; adjectives Distant, Open, Unreached; nouns Horizon, Edge, Sunset, Crossing
+Legend: ideas past, heart, truth, sound; type Light; effects Strengthen, Shield, Fear; looks Ancient, Glowing; adjectives Legendary, Fabled, Remembered; nouns Legend, Saga, Tale, Statue
+Swarm: ideas beast, hunger, growth, decay; type Nature; effects Poison, Bleed, Slow; looks Living, Chaotic; adjectives Swarming, Crawling, Countless; nouns Swarm, Hive, Sting, Brood
+Plunder: ideas greed, war, motion, sea; type Metal; effects Expose, Bleed, Haste; looks Jagged, Metallic; adjectives Plundered, Lawless, Seized; nouns Plunder, Raid, Spoils, Broadside
+Ritual: ideas sacrifice, magic, order, fear; type Blood; effects Weaken, Strengthen, Mark; looks Ancient, Dark; adjectives Ritual, Chanted, Forbidden; nouns Ritual, Altar, Circle, Incense
+Curse: ideas magic, decay, guilt, bond; type Poison; effects Weaken, Silence, Poison; looks Dark, Smoky; adjectives Cursed, Afflicted, Unlucky; nouns Curse, Malice, Jinx, Affliction
+Angel: ideas kindness, light, guard, sky; type Light; effects Shield, Cleanse, Heal over time; looks Glowing, Soft; adjectives Angelic, Winged, Heavenly; nouns Angel, Wing, Hymn, Descent
+Ancestor: ideas past, bond, truth, death; type Spirit; effects Strengthen, Shield, Reflect; looks Ancient, Ghostly; adjectives Ancestral, Inherited, Honored; nouns Ancestor, Heirloom, Lineage, Memory
+Tyrant: ideas power, fear, order, war; type Metal; effects Fear, Weaken, Expose; looks Spiked, Heavy; adjectives Tyrannical, Cruel, Merciless; nouns Tyrant, Lash, Command, Shackle
+Frenzy: ideas passion, hunger, motion, beast; type Blood; effects Bleed, Haste, Strengthen; looks Jagged, Chaotic; adjectives Frenzied, Rabid, Unstoppable; nouns Frenzy, Rush, Thirst, Rampage
+Mirage: ideas trick, heat, light, mind; type Light; effects Blind, Invisible, Charm; looks Smoky, Smooth; adjectives Shimmering, Illusory, Vanishing; nouns Mirage, Illusion, Haze, Oasis
+Ocean: ideas sea, power, motion, life; type Water; effects Slow, Cleanse, Heal over time; looks Liquid, Heavy; adjectives Oceanic, Crashing, Boundless; nouns Ocean, Wave, Undertow, Reef
+Volcano: ideas heat, earth, ruin, change; type Fire; effects Burn, Stun, Slow; looks Burning, Cracked; adjectives Volcanic, Erupting, Smoldering; nouns Volcano, Magma, Crater, Tremor
+Garden: ideas growth, calm, life, kindness; type Nature; effects Heal over time, Root, Charm; looks Living, Soft; adjectives Blooming, Tended, Fragrant; nouns Garden, Petal, Vine, Bloom
+Echo: ideas sound, past, change, mind; type Sound; effects Silence, Mark, Slow; looks Hollow, Smooth; adjectives Echoing, Repeating, Fading; nouns Echo, Resonance, Ripple, Reply
+Executioner: ideas death, war, order, end; type Metal; effects Bleed, Mark, Stun; looks Sharp, Heavy; adjectives Condemning, Hooded, Unerring; nouns Axe, Block, Last Word, Sentence
+Mystery: ideas secret, magic, fate, dark; type Arcane; effects Blind, Silence, Invisible; looks Smoky, Dark; adjectives Mysterious, Unknown, Cryptic; nouns Mystery, Riddle, Enigma, Cipher
+Union: ideas bond, heart, life, order; type Spirit; effects Shield, Heal over time, Strengthen; looks Smooth, Living; adjectives United, Shared, Entwined; nouns Union, Knot, Promise, Pair
+Avalanche: ideas cold, earth, motion, ruin; type Ice; effects Slow, Stun, Root; looks Frozen, Heavy; adjectives Tumbling, Thundering, Buried; nouns Avalanche, Slide, Snowfall, Cliff
+Peace: ideas calm, kindness, end, truth; type Spirit; effects Cleanse, Charm, Heal over time; looks Soft, Smooth; adjectives Peaceful, Still, Tranquil; nouns Peace, Truce, Dove, Rest
+Envy: ideas greed, passion, trick, hunger; type Acid; effects Weaken, Expose, Poison; looks Liquid, Sharp; adjectives Envious, Green, Covetous; nouns Envy, Longing, Stare, Rival
+Machine: ideas craft, time, order, magic; type Metal; effects Shield, Stun, Haste; looks Metallic, Hollow; adjectives Mechanical, Wound-up, Ticking; nouns Machine, Gear, Piston, Spring
+Murder: ideas stealth, death, hunt, dark; type Shadow; effects Bleed, Mark, Invisible; looks Dark, Sharp; adjectives Unseen, Lethal, Patient; nouns Killing, Shadow, Alibi, Garrote
+Winter: ideas cold, calm, endure, hunger; type Ice; effects Slow, Root, Weaken; looks Frozen, Crystal; adjectives Wintry, Bitter, Snowbound; nouns Winter, Blizzard, Frostbite, Solstice
+Destiny: ideas fate, sky, heart, luck; type Time; effects Strengthen, Mark, Haste; looks Glowing, Ancient; adjectives Destined, Chosen, Inevitable; nouns Destiny, Thread, Calling, Path
+Alchemy: ideas magic, change, craft, greed; type Bile; effects Corrode, Attune, Quicken; looks Liquid, Glowing; adjectives Transmuted, Bubbling, Distilled; nouns Alchemy, Flask, Catalyst, Tincture
+Ambush: ideas stealth, hunt, trick, war; type Piercing; effects Hunt, Daze, Bleed; looks Sharp, Dark; adjectives Sudden, Waiting, Sprung; nouns Ambush, Thicket, Trap, Surprise
+Armageddon: ideas end, ruin, heat, sky; type Meteor; effects Scorch, Terrify, Shatter; looks Burning, Chaotic; adjectives Final, Falling, Blazing; nouns Armageddon, Last Day, Trumpet, Crater
+Aurora: ideas sky, light, cold, calm; type Aurora; effects Dazzle, Charm, Clear mind; looks Glowing, Soft; adjectives Northern, Dancing, Silent; nouns Aurora, Curtain, Shimmer, Pole
+Banquet: ideas hunger, passion, bond, greed; type Blood; effects Bloodlust, Heal over time, Charm; looks Liquid, Metallic; adjectives Lavish, Endless, Gluttonous; nouns Banquet, Goblet, Toast, Crumb
+Behemoth: ideas beast, earth, power, hunger; type Crushing; effects Stun, Harden, Gore; looks Heavy, Living; adjectives Lumbering, Monstrous, Mountainous; nouns Behemoth, Stomp, Hide, Tusk
+Betrayal: ideas trick, bond, guilt, heart; type Shadow; effects Betray, Lacerate, Confuse; looks Sharp, Smoky; adjectives Faithless, Broken, Smiling; nouns Betrayal, Backstab, Kiss, Lie
+Blizzard: ideas cold, sky, motion, ruin; type Snow; effects Freeze, Chill, Befog; looks Frozen, Chaotic; adjectives Howling, White, Blinding; nouns Blizzard, Whiteout, Drift, Gale
+Champion: ideas war, heart, power, order; type Physical; effects Strengthen, Taunt, Last stand; looks Metallic, Heavy; adjectives Undefeated, Chosen, Mighty; nouns Champion, Laurel, Duel, Victory
+Comet: ideas sky, motion, cold, fate; type Star; effects Haste, Chill, Doom; looks Glowing, Frozen; adjectives Streaking, Rare, Returning; nouns Comet, Tail, Omen, Orbit
+Conspiracy: ideas secret, trick, order, mind; type Ink; effects Mark, Silence, Jinx; looks Dark, Smooth; adjectives Whispered, Coded, Hidden; nouns Conspiracy, Cipher, Handshake, Plot
+Dawn: ideas light, change, sky, heart; type Dawn; effects Purify, Strengthen, Dazzle; looks Glowing, Soft; adjectives First, Rising, Rosy; nouns Dawn, Daybreak, Dew, Horizon
+Delirium: ideas mind, heat, decay, passion; type Fever; effects Confuse, Boil, Numb; looks Chaotic, Liquid; adjectives Delirious, Sweating, Babbling; nouns Delirium, Fever Dream, Shiver, Ramble
+Demon: ideas dark, passion, greed, power; type Nightmare; effects Terrify, Burn, Beguile; looks Dark, Burning; adjectives Horned, Damned, Bargaining; nouns Demon, Bargain, Horn, Brimstone
+Djinn: ideas magic, freedom, sky, greed; type Smoke; effects Weightless, Charm, Jinx; looks Smoky, Glowing; adjectives Bottled, Wishful, Unbound; nouns Djinn, Wish, Lamp, Whirl
+Earthquake: ideas earth, ruin, power, motion; type Stone; effects Stun, Shatter, Slow; looks Cracked, Heavy; adjectives Shaking, Splitting, Deep; nouns Earthquake, Fault, Tremor, Chasm
+Famine: ideas hunger, death, end, earth; type Dust; effects Wither, Exhaust, Sicken; looks Hollow, Ancient; adjectives Starved, Barren, Thin; nouns Famine, Empty Bowl, Stubble, Locust
+Funeral: ideas death, heart, calm, past; type Grief; effects Silence, Weaken, Haunt; looks Dark, Soft; adjectives Mourning, Veiled, Last; nouns Funeral, Pall, Wreath, Procession
+Gallows: ideas death, order, guilt, craft; type Wood; effects Suspend, Condemn, Fear; looks Ancient, Hollow; adjectives Hanged, Creaking, Sentenced; nouns Gallows, Noose, Trapdoor, Rope
+Golem: ideas earth, magic, craft, guard; type Clay; effects Harden, Stun, Steadfast; looks Heavy, Cracked; adjectives Animated, Tireless, Carved; nouns Golem, Seal, Fist, Clay
+Heist: ideas greed, stealth, craft, luck; type Gold; effects Camouflage, Disarm, Haste; looks Smooth, Metallic; adjectives Masked, Daring, Silent; nouns Heist, Vault, Getaway, Crowbar
+Hibernation: ideas calm, cold, endure, beast; type Snow; effects Sleep, Harden, Heal over time; looks Soft, Frozen; adjectives Sleeping, Deep, Warm; nouns Hibernation, Den, Slumber, Thaw
+Hydra: ideas beast, sea, growth, ruin; type Venom; effects Infect, Bleed, Fear; looks Living, Spiked; adjectives Many-headed, Regrowing, Hissing; nouns Hydra, Head, Swamp, Fang
+Inferno: ideas heat, ruin, end, dark; type Magma; effects Scorch, Panic, Expose; looks Burning, Chaotic; adjectives Infernal, Consuming, Roaring; nouns Inferno, Furnace, Circle, Pit
+Inquisition: ideas order, truth, fear, heat; type Holy; effects Unmask, Scorch, Interrupt; looks Burning, Metallic; adjectives Zealous, Questioning, Branded; nouns Inquisition, Confession, Pyre, Verdict
+Kraken: ideas sea, beast, dark, power; type Abyss; effects Ensnare, Gore, Fear; looks Liquid, Living; adjectives Coiling, Sunken, Vast; nouns Kraken, Tentacle, Beak, Shipwreck
+Leviathan: ideas sea, power, endure, beast; type Tide; effects Soak, Stun, Harden; looks Liquid, Heavy; adjectives Ancient, Surfacing, Immense; nouns Leviathan, Spine, Wake, Gulf
+Lullaby: ideas sound, kindness, calm, mind; type Song; effects Sleep, Heal over time, Pacify; looks Soft, Smooth; adjectives Hummed, Cradled, Drowsy; nouns Lullaby, Cradle, Hum, Hush
+Meadow: ideas life, growth, light, freedom; type Pollen; effects Heal over time, Clear mind, Charm; looks Soft, Living; adjectives Sunlit, Buzzing, Open; nouns Meadow, Clover, Daisy, Breeze
+Mercenary: ideas war, greed, freedom, hunt; type Slashing; effects Blunt, Hunt, Quicken; looks Metallic, Sharp; adjectives Hired, Scarred, Paid; nouns Mercenary, Contract, Purse, Campaign
+Monsoon: ideas sky, sea, motion, life; type Storm; effects Soak, Electrify, Slow; looks Liquid, Chaotic; adjectives Drenching, Seasonal, Warm; nouns Monsoon, Deluge, Season, Cloudburst
+Obsession: ideas passion, mind, bond, guilt; type Fever; effects Mark, Beguile, Drain; looks Dark, Living; adjectives Obsessive, Fixed, Sleepless; nouns Obsession, Shrine, Portrait, Itch
+Oracle: ideas truth, magic, time, light; type Fate; effects Expose, Focus, Delay; looks Glowing, Ancient; adjectives Foreseeing, Cryptic, Blindfolded; nouns Oracle, Riddle, Omen, Tripod
+Pact: ideas bond, sacrifice, power, secret; type Sacrifice; effects Drain, Strengthen, Condemn; looks Dark, Liquid; adjectives Signed, Sealed, Unequal; nouns Pact, Signature, Seal, Clause
+Pandemic: ideas decay, motion, end, bond; type Plague; effects Infect, Exhaust, Sicken; looks Living, Smoky; adjectives Spreading, Quarantined, Coughing; nouns Pandemic, Quarantine, Cough, Carrier
+Sacrifice: ideas sacrifice, heart, life, power; type Sacrifice; effects Bloodlust, Shield, Doom; looks Glowing, Cracked; adjectives Willing, Offered, Holy; nouns Sacrifice, Altar, Lamb, Gift
+Serenity: ideas calm, sea, mind, light; type Mist; effects Clear mind, Cleanse, Pacify; looks Smooth, Soft; adjectives Serene, Unmoved, Mirror-still; nouns Serenity, Pond, Lotus, Breath
+Shipwreck: ideas sea, ruin, past, greed; type Tide; effects Mire, Expose, Slow; looks Ancient, Cracked; adjectives Sunken, Splintered, Barnacled; nouns Shipwreck, Mast, Anchor, Flotsam
+Tournament: ideas war, order, luck, passion; type Physical; effects Riposte, Taunt, Precision; looks Metallic, Sharp; adjectives Jousting, Cheered, Noble; nouns Tournament, Joust, Lists, Pennant
+Vampire: ideas death, hunger, dark, passion; type Marrow; effects Drain, Beguile, Bloodlust; looks Dark, Smooth; adjectives Undead, Thirsty, Pale; nouns Vampire, Coffin, Bite, Cape

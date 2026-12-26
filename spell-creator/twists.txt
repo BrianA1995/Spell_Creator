@@ -1,0 +1,102 @@
+# Twists. One per line. A new line may be just a name; after the colon it can say: needs what the skill must have · only: the triggers it may follow · never: the ones it may not · says.
+Splits in two: needs moving; says it splits into {2-4} smaller ones, each {30-60}% as strong
+Bounces: needs moving; says it bounces to {1-3} more enemies; never When it misses
+Returns to you: needs moving, oneway; says it turns around and strikes again on the way back
+Explodes: needs enemy; says it explodes {2-4} m wide for {30-70}% of its power; never When it misses
+Repeats weaker: needs active; says it repeats {1-3} times, {40-70}% as strong; never On kill
+Leaves ground behind: needs enemy; says it leaves {type} energy on the ground for {2-6} seconds
+Pulls enemies in: needs enemy; says it drags enemies {2-5} m closer
+Spreads its effect: needs foe-effect; says its effect jumps to enemies within {3-6} m
+Grows with distance: needs moving; only On hit, When the target is alone, At full health; says it is up to {30-80}% stronger the farther it travelled
+Grows with each hit: needs enemy; only On hit, On critical, While you move, When you stand still, On kill; says it grows {5-15}% stronger until the fight ends
+Refunds its cost: needs cost; only On kill, On critical, When it misses, When the target is alone, When enemies are grouped, On the third hit; says it gives back {30-80}% of its cost
+Resets its cooldown: needs cooldown; only On kill, When it misses, When a shield breaks; says it is ready again, once in {8-15} seconds
+Steals a buff: needs enemy; says it steals a buff from the enemy; never When it misses
+Swaps your places: needs enemy, active; only On hit, On critical, When the target is alone, When it ends; says you and the target swap places
+Copies your last spell: needs active; only After another skill, On critical, On the third hit, At low health; says it also casts that last skill at {30-60}% strength
+Turns healing into damage: needs healing; says {40-100}% of its healing also strikes the nearest enemy
+Stores damage then releases it: needs lasting; only When it ends, When a shield breaks; says it releases {30-80}% of the damage you took meanwhile
+Links enemies so they share damage: needs enemy; says it links up to {2-4} enemies, who share {20-50}% of all damage; never When it misses
+Leaves a decoy: needs active; says it leaves a decoy of you for {2-5} seconds
+Changes damage type: needs damage; only On critical, On the third hit, When enemies are grouped, When the target is alone, When the target already has an effect, At low health, At full health; says it turns into {othertype} damage and hits {15-40}% harder
+# From here on: sorts of the twists above. What a line does not say comes from its kind. again yes: it starts the skill over, so not after something that happens all the time
+Splits into three rings: kind Splits in two; needs area, enemy; says it breaks into {2-3} smaller rings, each {30-50}% as strong
+Splits on the way: kind Splits in two; says it splits up halfway and comes from {2-3} sides
+Bursts into splinters: kind Splits in two; needs enemy; says splinters fly from the target, each {15-35}% as strong
+Rolls on: kind Bounces; says it rolls on for {3-6} m behind the target
+Bounces off walls: kind Bounces; says it bounces off walls {1-3} times
+Seeks the weakest: kind Bounces; never On kill, When it misses; says it jumps to the enemy with the least health
+Pierces everything: kind Bounces; says it passes through every enemy in its way, losing {10-30}% strength each time
+Circles once: kind Returns to you; says it circles you once before it is gone, {40-70}% as strong
+Hangs in the air: kind Returns to you; says it hangs in the air for {1-3} seconds and strikes whoever touches it
+Follows your aim: kind Returns to you; says it turns once to where you aim
+Explodes late: kind Explodes; says it explodes {1-2} seconds later, {3-5} m wide, for {50-90}% of its power
+Explodes in a line: kind Explodes; says it tears the ground open for {4-8} m behind the target, for {30-60}% of its power
+Explodes twice: kind Explodes; says it explodes twice, {2-3} m wide, for {20-40}% of its power each time
+Shakes the ground: kind Explodes; says the ground shakes {3-5} m around and enemies stumble
+Echoes: kind Repeats weaker; says it echoes {1-2} seconds later, {30-60}% as strong
+Echoes elsewhere: kind Repeats weaker; says it happens a second time at a random enemy nearby, {40-70}% as strong
+Echoes from your companion: kind Repeats weaker; says your companion casts it too, {30-50}% as strong
+Grows with every repeat: kind Repeats weaker; says it repeats twice, first at {20-40}% strength, then at {50-80}%
+Leaves a burning trail: kind Leaves ground behind; needs enemy, active; says it leaves a trail of {type} energy behind for {2-5} seconds
+Leaves a slowing field: kind Leaves ground behind; says it leaves a field {2-4} m wide that slows by {20-50}% for {2-5} seconds
+Leaves a healing spot: kind Leaves ground behind; says it leaves a spot that heals you for {3-8} a second for {2-5} seconds
+Leaves a mine: kind Leaves ground behind; says it leaves a mine of {type} energy that waits for {5-10} seconds
+Leaves a dark cloud: kind Leaves ground behind; says it leaves a cloud {2-4} m wide in which nobody sees far, for {2-5} seconds
+Pushes enemies away: kind Pulls enemies in; says it throws enemies {2-5} m back
+Lifts enemies up: kind Pulls enemies in; says it lifts enemies off the ground for {1-2} seconds
+Pulls you along: kind Pulls enemies in; says it pulls you to the target
+Swings enemies around: kind Pulls enemies in; says it swings the target around you and lets go
+Chains them to the spot: kind Pulls enemies in; says enemies can't go farther than {2-4} m from where they stood, for {2-4} seconds
+Doubles its effect: kind Spreads its effect; says its effect counts twice
+Passes its effect on: kind Spreads its effect; says its effect passes to the next enemy when the target dies
+Makes its effect last: kind Spreads its effect; says its effect lasts {30-80}% longer
+Turns its effect on others: kind Spreads its effect; says other effects on the target start over
+Sharpens near you: kind Grows with distance; needs enemy; says it is up to {30-80}% stronger the closer you stand
+Gains speed: kind Grows with distance; says it gets faster and up to {20-60}% stronger as it flies
+Grows larger: kind Grows with distance; needs area, enemy; says it spreads to {120-200}% of its size
+Grows with your wounds: kind Grows with each hit; only At low health, When you're hit, On hit, Near death; says it is up to {30-80}% stronger the less health you have
+Grows with your enemies: kind Grows with each hit; only When enemies are grouped, On hit, When you're surrounded; says it is {5-15}% stronger for every enemy nearby
+Grows with your calm: kind Grows with each hit; only When you stand still, When you wait, When you go unhurt, At full health; says it gains {5-15}% strength each second until you use it
+Grows with your mana: kind Grows with each hit; only With full mana, On hit, After another skill; says it is up to {20-60}% stronger the more mana you have
+Grows with every cast: kind Grows with each hit; only On the third hit, On the fifth cast, After another skill, After the same skill twice; says it grows {5-12}% stronger with every cast in a row
+Gives back mana: kind Refunds its cost; says it gives you {5-20} mana
+Gives back stamina: kind Refunds its cost; says it gives you {5-20} stamina
+Costs nothing next time: kind Refunds its cost; says its next use within {4-8} seconds costs nothing
+Pays with health instead: kind Refunds its cost; only At low health, When you're out of mana, On critical, With little mana; says it takes half of its cost from your health and hits {20-40}% harder
+Shortens every cooldown: kind Resets its cooldown; says all your cooldowns get {1-3} seconds shorter
+Shortens its cooldown: kind Resets its cooldown; again yes; only On kill, On critical, When it misses, On the third hit, When a shield breaks; says its cooldown gets {20-60}% shorter
+Gains a charge: kind Resets its cooldown; says you may use it once more within {3-6} seconds
+Steals speed: kind Steals a buff; says it steals {10-30}% of the target's speed for {2-5} seconds
+Steals strength: kind Steals a buff; says it steals {10-25}% of the target's strength for {2-5} seconds
+Steals health: kind Steals a buff; needs damage; says {20-50}% of its damage comes back to you as health
+Steals gold: kind Steals a buff; says it knocks {1-5} coins out of the enemy
+Burns away a buff: kind Steals a buff; says it burns a buff off the enemy, for {10-25} damage each
+Brings you behind them: kind Swaps your places; says you appear behind the target
+Throws you clear: kind Swaps your places; says it throws you {3-6} m back, out of reach
+Brings you back: kind Swaps your places; needs active; says you return to where you cast it
+Copies the enemy's spell: kind Copies your last spell; needs active, enemy; says it copies the last attack of the target at {40-70}% strength
+Casts itself again later: kind Copies your last spell; again yes; says it casts itself once more after {3-6} seconds, free of cost
+Blends with your last spell: kind Copies your last spell; says it takes on the damage type of your last skill and hits {15-35}% harder
+Heals your companion: kind Turns healing into damage; says your companion is healed for the same
+Turns extra healing into a shield: kind Turns healing into damage; says healing you don't need becomes a shield
+Heals in one burst: kind Turns healing into damage; says all of its healing comes at once, {110-140}% as strong
+Throws damage back: kind Stores damage then releases it; only When it ends, When you're hit, When a shield breaks, When you're hit hard; says it throws {30-70}% of the last blow back
+Turns damage into mana: kind Stores damage then releases it; only When it ends, When you're hit, At low health; says {20-50}% of the damage you took comes back as mana
+Turns damage into healing: kind Stores damage then releases it; only When it ends, When a shield breaks, At low health; says {15-35}% of the damage you took comes back as health
+Holds back death: kind Stores damage then releases it; only At low health, Near death, When a deadly blow lands; says for {1-2} seconds nothing can kill you
+Ties the enemy to you: kind Links enemies so they share damage; says the target takes {20-40}% of the damage you take, for {3-6} seconds
+Ties you to your companion: kind Links enemies so they share damage; needs lasting; says you and your companion share all damage meanwhile
+Chains fall together: kind Links enemies so they share damage; says when one of them dies, those within {3-5} m take {20-50}% of its health as damage
+Leaves two shadows: kind Leaves a decoy; says two shadows of you repeat your attacks for {2-4} seconds at {10-25}% strength
+Leaves a statue: kind Leaves a decoy; says it leaves a statue that draws enemies for {2-5} seconds and then breaks apart
+Hides you: kind Leaves a decoy; says nobody sees you for {1-3} seconds
+Raises the fallen: kind Leaves a decoy; needs enemy; only On kill, On two kills, On an assist, On killing a marked enemy; says the fallen enemy fights for you for {4-8} seconds
+Calls a small helper: kind Leaves a decoy; says a small creature of {type} energy fights beside you for {4-8} seconds
+Turns raw: kind Changes damage type; says it ignores {20-50}% of all resistance
+Turns to its opposite: kind Changes damage type; says it heals you instead of hurting them, for {20-40}% as much
+Hits twice as two types: kind Changes damage type; says a second hit of {othertype} damage follows, {30-60}% as strong
+Rolls the dice: kind Changes damage type; says it is anywhere from {40-70}% to {150-220}% as strong
+Reveals the hidden: kind Leaves a decoy; needs enemy; says everything hidden within {6-12} m shows itself for {3-6} seconds
+Frees you: kind Leaves a decoy; says it frees you from everything that slows or holds you
+Shields you a little: kind Leaves a decoy; says it gives you a shield of {8-20} for {2-4} seconds

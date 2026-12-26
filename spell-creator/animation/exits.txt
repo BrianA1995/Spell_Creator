@@ -1,0 +1,31 @@
+# Exits: how a part leaves. Written like entrances; the amount is where it ends up.
+Fade: gone 1.0 ease; suits calm, soft
+Shrink away: size -0.95 slow; suits end, guilt
+Swell and vanish: size 0.7 fast; gone 1.0 slow; suits spirit, sound
+Crumble: gone 1.0 steps; y 0.2 slow; suits earth, ancient
+Burn up: gone 1.0 fast; size 0.15 ease; suits fire, heat
+Shatter: gone 1.0 snap; size 0.45 fast; turn 0.08 fast; suits ice, crystal, ruin
+Dissolve: gone 1.0 slow; suits water, mind
+Drain: size -0.6 slow; stretch 0.5 slow; gone 0.8 slow; suits blood, liquid
+Evaporate: gone 1.0 ease; y -0.4 ease; suits water, smoky
+Spin off: turn 1.6 slow; size -0.9 slow; suits motion, wind
+Fold away: stretch -0.95 ease; suits secret, magic
+Snuff out: size -0.7 snap; gone 0.7 snap; suits dark, end
+Fly off: x 2.4 slow; stretch 0.4 slow; suits freedom, sky
+Slip away: x -1.2 slow; gone 0.9 slow; suits stealth, trick
+Sink: size -0.4 slow; gone 0.8 ease; y 0.35 slow; suits sea, death
+Ascend: y -0.9 slow; gone 0.8 ease; suits light, kindness
+Implode: size -0.95 snap; turn 0.5 fast; suits gravity, void
+Unravel: gone 1.0 slow; turn 0.8 slow; suits mind, fate
+Rot: gone 1.0 steps; stretch -0.15 slow; suits decay, poison
+Melt: stretch 0.4 slow; y 0.3 slow; gone 0.9 slow; suits heat, acid
+Blow away: x 1.0 slow; gone 1.0 ease; turn 0.15 slow; suits wind, past
+Close like an eye: stretch 1.2 slow; size -0.6 slow; suits mind, dark
+Wilt: turn 0.12 slow; size -0.3 slow; gone 0.8 slow; suits nature, growth
+Scatter: far 1.2 slow; gone 0.8 slow; suits chaotic, luck
+Return: x -1.6 fast; size -0.6 slow; suits bond, past
+Stop dead: gone 0.9 snap; suits time, order
+Last pulse: size 0.5 pop; gone 1.0 slow; suits heart, power
+Wind down: turn 0.7 fast; gone 0.8 slow; suits craft, metal
+Sleep: size -0.12 slow; gone 0.9 slow; suits calm, guard
+Swallow itself: size -0.95 slow; round 0.6 slow; suits hunger, void

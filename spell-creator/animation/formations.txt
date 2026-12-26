@@ -1,0 +1,21 @@
+# Formations: where the pieces stand when a spell has several. step: how far round the next one is, in turns (without it they share the circle) · out from>to: how far from the middle · mess: how untidy · line yes: in a row, bow: how curved · face in, out, along or free
+Circle: out 1>1; face out
+Circle looking in: out 1>1; face in; suits guard, control
+Carousel: out 1>1; face along; suits motion, sound
+Loose circle: out 0.85>1.1; mess 0.25; face free; suits life, nature
+Two rings: out 0.55>1.1; step 0.5; face out; suits magic, order
+Spiral: out 0.35>1.2; face along; suits fate, sea
+Galaxy: out 0.25>1.25; step 0.382; face along; suits sky, magic
+Sunflower: out 0.3>1.15; step 0.618; face out; suits growth, light
+Scattered: out 0.4>1.15; step 0.71; mess 0.5; face free; suits chaotic, luck
+Swarm: out 0.3>0.9; step 0.43; mess 0.8; face free; suits hunger, beast
+Fan: out 1>1; span 0.42; face out; suits offensive, sky
+Crescent: out 1>1; span 0.6; face in; suits stealth, dark
+Horseshoe: out 1>1; span 0.78; face in; suits guard, luck
+Line: line yes; face free; suits war, order
+Battle line: line yes; bow 0.4; face out; suits war, defensive
+Arrowhead: line yes; bow -0.7; face free; suits hunt, offensive
+Broken line: line yes; mess 0.4; face free; suits ruin, earth
+Pairs: out 0.7>1.1; step 0.52; face along; suits bond, trick
+Constellation: out 0.5>1.25; step 0.27; mess 0.3; face free; suits sky, fate
+Pack: out 0.45>1; step 0.3; span 0.7; mess 0.2; face in; suits hunt, beast

@@ -1,0 +1,285 @@
+# What a skill DOES in the game, step by step. One line per way (the names of deliveries.txt), then the twists. The game plays exactly this, among real enemies.
+# Name: put how-many what at-where … > step > step > step      & starts a second row that runs at the same time; "each:" is a row that runs at every strike or shot.
+# What: thing (the picture of the skill), motif (sign of the crest), bit, weapon, creature, patch (its element on the ground), shade (a copy of you), hero (you yourself), none.
+# Where: me, ahead, back, aim, foe, foes, behind (the target), path (from you to where you aim), edge, here, center. Around it: fan= degrees, across=, round=, scatter=, arc=, spiral=, sides= meters. gap= seconds between them, delay=, size=.
+# Steps: fly meters, seek, hop times, zip, to place, home, orbit, bounce, crawl, wander, gather, burst meters, swing, thrust, drop, rise, sink, stay, wait (for an enemy), cling, follow, guard, bite, strike times, shoot times, lash times, pulse times, blink place, hide, land, split.
+# On a step: speed= time= turns= r= ease=out high= spin= grow=from:to wave= curve= · trail · pierce / stop / push= / drag / launch / pull · rope=me, next, all, star, start, foe, center and cut (the rope hurts) · tick (hurts again and again) · block · leave (its element stays on the ground) · x3 (do the whole row three times).
+# Numbers: 2~4 is another one in every skill, a|b picks one, size, reach and last are the area, the distance and the duration of the skill. N= uses the number of projectiles of the skill, or else the number given.
+
+# ---- things you shoot
+Projectile: put N=1 thing at me fan=12 > fly trail stop > cling 0.7
+Homing shot: put N=1~2 thing at me fan=170 > fly 1.6~2.6 ease=out spin=1 > stay 0.2 > seek 3 trail stop > cling 0.4
+Lobbed shot: put N=1 thing at me fan=24 gap=0.15 > to aim time=0.7 high=3 spin=1.5 > to beyond time=0.3 high=1 spin=1.5 > land bits=8 leave
+Fan of shots: put N=5~7 thing at me fan=55~85 size=0.6 > fly reach*0.6 ease=out pierce spin=2 > stay 0.25 > to aim time=0.3 pierce trail
+Volley: put N=6~9 thing at back across=4 gap=0.07 size=0.55 > fly trail stop > cling 0.4
+Heavy shot: put 1 thing at me size=1.7 > fly speed=5 spin=0.5 drag leave > land bits=9
+Spiral shot: put N=2~3 thing at me size=0.7 > fly wave=1.1 trail pierce
+Beam: put 1 motif at me size=0.7 > fly speed=30 rope=me cut pierce thick=1.6 > stay 1 rope=me cut thick=1.6 > home speed=30 rope=me
+Sweeping beam: put 1 motif at me size=0.7 > swing from=-50 to=50 r=reach time=1.3 rope=me cut thick=1.4
+Twin beam: put 2 motif at me sides=2.6 size=0.6 > fly speed=26 rope=start cut pierce > to aim time=0.7 rope=start cut > land bits=4
+Pulsing beam: put 6 bit at me gap=0.15 across=0.7 > zip aim cut thick=0.8 > land bits=3
+Cone: put 16 bit at me fan=60 gap=0.035 size=1.3 > fly 5 ease=out pierce wave=0.3 grow=0.6:1.8
+Thunderclap cone: put 7 motif at me fan=75 size=0.7 > fly 3.8 time=0.18 pierce push=1.5 rope=next cut > stay 0.2 rope=next
+Spray: put 20 bit at me fan=42 gap=0.05 size=1.2 > fly 4 loose ease=out stop > sink 0.2 leave
+Fissure: put 9 patch at path gap=0.06 size=0.8 > rise 0.12 area=0.9 launch > stay 0.9 > sink 0.3
+# ---- the ground
+Ground circle: put 7~10 thing at aim round=size gap=0.05 size=0.6 > rise 0.2 > stay 1.2 rope=next cut > gather 0.25 pull > land bits=6
+Vortex: put 9 thing at aim round=4 size=0.55 > orbit of=aim r=3.6:0.4 turns=1.7 time=1.7 pull trail tick > burst 4 time=0.3 pierce
+Cloud: put 7 patch at aim scatter=2 size=1.2 faint > wander last speed=0.7 tick
+Rain: put 24 bit at aim scatter=size*1.2 gap=0.07 size=1.4 > drop 0.3 area=0.8 > land bits=2 small
+Glyph: put 5 motif at aim round=size gap=0.13 size=0.6 > stay 0.8 rope=star thick=0.5 > stay 0.35 rope=star cut thick=1.6 launch > sink 0.2
+Growing circle: put 15 thing at aim spiral=size gap=0.1 size=0.45 > rise 0.25 area=0.8 > stay 1 > sink 0.3
+Wandering circle: put 3 patch at aim scatter=0.7 size=1.4 > crawl last speed=1.8 tick leave
+# ---- around you
+Ring around you: put 8 thing at me round=0.6 size=0.55 > orbit of=me r=0.7:size*1.4 turns=1.2 time=0.9 pierce trail push=1 > fly 1 ease=out
+Double ring: put 7 thing at me round=1 size=0.5 > orbit of=me r=0.8:4 turns=0.8 time=0.9 pierce trail & put 7 motif at me round=4 delay=0.3 size=0.5 > orbit of=me r=4:0.8 turns=-0.8 time=0.9 pierce trail
+Closing ring: put 10 thing at me round=4.5 size=0.6 > drop 0.2 > to me time=0.5 pull pierce > land bits=8 push=2
+Star burst: put 8 thing at me round=0.4 size=0.7 > fly 4 time=0.14 pierce rope=start cut thick=0.7 > stay 0.25 rope=start > home speed=26 rope=me
+Whirlwind: put 1 hero at me > spin 2.2 speed=3 & put 5 thing at me round=1.4 size=0.6 > orbit of=me r=1.2:2.2 turns=5 time=2.2 pull trail tick
+# ---- from above and below
+Falling from above: put 4 thing at foes gap=0.22 size=0.9 > drop 0.35 area=1.2 trail > stay 0.6 > sink 0.2
+Meteor: put 1 thing at aim size=2.2 > drop 0.95 slant=5 trail area=size > land bits=14 leave push=1.5
+Pillar from above: put 6 thing at aim round=1.5 gap=0.08 size=0.75 > drop 0.18 area=0.8 > stay 0.6 rope=next cut > gather 0.15 pull > land bits=6
+Carpet of blows: put 7~9 thing at path gap=0.12 size=0.75 > drop 0.28 slant=2 area=1 > land bits=4
+Erupting from below: put 1 patch at me size=0.6 > seek 2 speed=9 leave stop > rise 0.12 as=thing big=1.7 launch area > stay 0.35 > sink 0.2
+Geyser: put 1 patch at aim size=0.8 > stay 0.5 shake > land area launch & put 16 bit at aim delay=0.5 gap=0.03 size=1.3 > to scatter r=2.6 time=0.7 high=3 > land bits=1 small
+Row of spikes: put 9 thing at path gap=0.06 size=0.7 zig > rise 0.1 area=0.8 launch=0.6 > stay 0.5 > sink 0.2
+Grasping field: put 6 thing at aim scatter=2.4 gap=0.1 size=0.8 > rise 0.3 > lash 3 every=0.5 pull > sink 0.2
+# ---- moving yourself
+Dash: put 1 hero at me > fly 6 speed=20 ghosts pierce & put 1 thing at me size=1.3 > follow 0.5 ahead=1.1 pierce push=2
+Leap: put 1 hero at me > to aim time=0.5 high=2.5 > land area push=1 & put 7 thing at aim round=0.4 delay=0.5 size=0.6 > fly 2 time=0.18 pierce > stay 0.3 > sink 0.2
+Slide: put 1 hero at me > fly 8 speed=13 wave=1 pierce leave trail & put 1 thing at me size=1 under > follow 0.7 ahead=0.2
+Triple dash: put 1 hero at me > hop 3 time=0.16 through ghosts rope=path cut thick=0.8 > stay 0.2
+Backstep: put 1 hero at me > fly -4 speed=18 ghosts & put 1 thing at me size=1.2 > rise 0.1 > stay 0.6 pull > land area bits=8
+Teleport: put 5 bit at me round=1 size=1.2 > gather 0.15 > zip behind & put 1 hero at me delay=0.2 > blink behind > strike 1
+Swap: put 1 thing at aim > drop 0.2 > stay 0.4 rope=me > land area bits=5 & put 1 hero at me delay=0.4 > blink aim > stay 0.6 > blink start
+Double: put 2 shade at me sides=2.6 > stay 0.15 > strike 3 every=0.35 & put 1 hero at me > fly -2 speed=12
+Vanish and strike: put 1 hero at me > hide 0.5 > blink behind > strike 1 & put 2 thing at foe sides=2.4 delay=0.55 > to foe time=0.1 pierce > to beyond time=0.1 trail
+# ---- traps and walls
+Trap: put 1 motif at aim size=0.7 faint > drop 0.2 > wait 4 near=1.3 > sink 0.05 & put 2 thing at aim sides=2 faint delay=0.2 > wait 4 near=1.3 > to center time=0.07 hold > cling 1
+Mines: put 5 thing at me size=0.55 gap=0.06 > to scatter r=2.6 time=0.5 high=2 spin=1 > wait 5 near=1 > land area=1.4 bits=7
+Tripwire: put 2 motif at path across=5 size=0.6 mid > drop 0.15 > wait 5 line rope=next thick=0.5 > to foe time=0.12 rope=next > cling 0.9 rope=next hold
+Cage: put 8 thing at foe round=1.7 size=0.6 gap=0.05 > drop 0.15 > orbit of=foe r=1.6:1.4 turns=0.15 time=1.6 rope=next hold tick > gather 0.15 > land bits=6
+Web: put 6 motif at aim round=0.3 size=0.5 > burst size time=0.25 > stay last rope=all hold tick thick=0.5 > gather 0.35 rope=all drag thick=0.5
+Wall: put 7 thing at ahead across=5 gap=0.05 size=0.8 > rise 0.15 push=1 > stay last block > sink 0.2
+Curved wall: put 9 thing at me arc=140 r=2.3 size=0.7 gap=0.03 > rise 0.15 push=1 > stay 1.5 block > fly 5 pierce trail
+Moving wall: put 7 thing at ahead across=5 size=0.8 > rise 0.15 > fly 7 speed=4.5 drag > land bits=3 small
+Dome: put 9 thing at me round=1.9 size=0.65 > drop 0.2 > orbit of=me r=1.9 turns=0.35 time=last block rope=next thick=0.4 > burst 3 time=0.2 pierce push=1.5
+# ---- things that work by themselves
+Summon: put 1 thing at ahead size=1.3 > drop 0.2 > lash 11 every=0.55 > sink 0.3
+Turret: put 1 thing at ahead size=1.2 > drop 0.2 > shoot 13 every=0.45 > sink 0.3 & each: put 1 bit at here size=1.4 > fly 8 speed=17 trail stop
+Beacon: put 1 thing at ahead size=1.2 > drop 0.2 > stay last > sink 0.3 & put 1 motif at ahead size=0.7 delay=0.3 > orbit of=start r=4 turns=1.6 time=last rope=start cut thick=1.1
+Standing banner: put 1 thing at me size=1.3 > drop 0.25 area=1.5 push=1 > stay last > sink 0.3 & put 3 shade at back across=3.4 delay=0.5 gap=0.35 > fly 9 speed=8 pierce push=1
+Portal: put 1 patch at ahead size=1.6 > rise 0.3 > shoot 3 every=0.6 > stay 0.8 > sink 0.3 & each: put 1 creature at here size=0.8 > bite 2 time=2
+Summoned beast: put 1 patch at ahead size=1 > rise 0.2 > sink 0.5 & put 1 creature at ahead size=1.2 delay=0.15 > rise 0.2 > bite 99 time=last > sink 0.3
+Pack: put 3 creature at me across=2.6 size=0.8 gap=0.12 > rise 0.15 > bite 99 time=last flank > sink 0.3
+Swarm: put 11 creature at me scatter=0.8 size=0.32 gap=0.05 > seek 2.6 speed=6 loose tick > cling 1 loose tick > fly 5 loose
+Guardian beast: put 1 creature at me size=1.1 > guard last r=1.6 near=3 back
+Risen fighter: put 1 patch at aim size=0.8 > rise 0.2 > sink 0.6 & put 1 shade at aim delay=0.2 > rise 0.3 > bite 99 time=last > sink 0.3
+Nest: put 1 patch at ahead size=1.1 > rise 0.2 > shoot 6 every=0.4 > sink 0.3 & each: put 1 creature at here size=0.4 > to scatter r=1.2 time=0.25 high=1 > bite 1 time=2
+# ---- changing yourself
+Transformation: put 2 thing at me sides=1.3 size=0.9 > rise 0.2 > follow last wide=0.65 & put 1 hero at me delay=0.3 > strike 3 every=0.55 & each: put 2 thing at here sides=1.6 size=0.8 > to foe time=0.12 pierce > to beyond time=0.15
+Second skin: put 7 thing at me round=0.75 size=0.4 > rise 0.2 > guard last r=0.75 near=1.8 > burst 3 time=0.2 pierce
+Giant form: put 1 hero at me > grow 1.6 time=0.3 > strike 3 every=0.7 > grow 1 time=0.2 & each: put 6 thing at here round=0.5 size=0.6 > fly 2 time=0.15 pierce launch=0.5 > sink 0.2
+Half form: put 1 thing at me size=0.9 > rise 0.2 > follow last ahead=0.7 & put 1 hero at me delay=0.3 > strike 3 every=0.6 & each: put 1 thing at me size=1.4 > swing from=-80 to=80 r=2.2 time=0.2 trail
+Spirit form: put 1 shade at me faint > bite 5 time=last > home speed=16 & put 1 hero at me > stay last faint
+Beast form: put 1 hero at me > hide last & put 1 creature at me size=1.4 > bite 6 time=last flank > home speed=14
+Wings: put 2 thing at me sides=1.8 size=1 > rise 0.2 > follow 1.6 wide=0.9 flap & put 1 hero at me delay=0.2 > to aim time=0.8 high=2 > stay 0.2 & put 10 bit at me delay=0.5 fan=300 gap=0.04 size=1.2 > fly 4 trail pierce
+Claws: put 1 hero at me > hop 3 time=0.14 > stay 0.1 & put 3 thing at me fan=50 size=0.6 > follow 0.8 ahead=1 pierce tick
+Tail sweep: put 1 hero at me > spin 0.5 speed=0 & put 6 thing at back size=0.5 > swing from=180 to=-180 r=0.7:3 time=0.45 rope=next cut push=2
+# ---- thrown, circling, jumping
+Thrown object that returns: put 1 thing at me size=1.1 > fly curve=55 ease=out spin=3 pierce trail > home curve=55 spin=3 pierce trail
+Circling throw: put 1 thing at me > orbit of=ahead r=0.4:reach*0.5 turns=1.6 time=1 spin=3 pierce trail > home spin=3 pierce trail
+Yo-yo: put 1 thing at me turnby=38 x3 > fly reach*0.8 speed=20 ease=out rope=me pierce spin=2 > home speed=20 rope=me pierce spin=2
+Orbiting objects: put 3~4 thing at me round=1 size=0.7 > orbit of=me r=1:size turns=3 time=last trail tick > fly 5 pierce
+Tight orbit: put 5 thing at me round=0.9 size=0.5 > guard last r=1 near=2.8 back
+Widening orbit: put 6 thing at me size=0.6 gap=0.1 > orbit of=me r=0.8:5 turns=3 time=2.4 trail pierce
+Released orbit: put N=4 thing at me round=1.4 size=0.65 > orbit of=me r=1.4 turns=1.5 time=0.9 > seek 2 speed=20 trail stop late=0.13 > cling 0.3
+Chain between enemies: put 1 motif at me size=0.8 > hop 4 zip trail > land bits=4 small
+Split chain: put 1 thing at me size=0.8 > hop 1 time=0.2 trail > split 3 > hop 2 time=0.2 trail > land bits=3 small
+Closed chain: put 1 thing at me size=0.8 > hop 3 time=0.2 trail rope=path > to first time=0.2 rope=path > stay 0.6 rope=path cut pull > land bits=4
+# ---- striking up close
+Melee swing: put 1 hero at me > strike 1 & put 1 thing at me size=1.2 > swing from=-85 to=85 r=1.9 time=0.24 trail
+Thrust: put 1 hero at me > fly 1.6 speed=16 & put 1 thing at me size=1.2 > thrust 3.4 time=0.3 pierce push=1 trail
+Overhead blow: put 1 hero at me > strike 1 & put 1 thing at me size=1.7 > swing from=-170 to=0 r=2 time=0.3 lift > land area bits=8 push=1 leave
+Spinning blow: put 1 hero at me > spin 0.8 speed=2 & put 2 thing at me round=1.8 size=1 > orbit of=me r=1.8 turns=2.4 time=0.8 trail tick push=0.5
+Flurry: put 1 hero at me > strike 2 every=0.25 & put 7 thing at me fan=55 gap=0.07 size=0.7 mix > thrust 2.6 time=0.14 pierce
+Uppercut: put 1 hero at me > fly 1.2 speed=12 > strike 1 & put 1 thing at me size=1.2 delay=0.1 > swing from=75 to=-30 r=1.8 time=0.2 trail launch=2 > to foe time=0.35 high=2 > land bits=6
+Dash cut: put 1 hero at me > stay 0.25 > to beyond time=0.12 ghosts > stay 0.3 & put 1 weapon at me delay=0.25 > to beyond time=0.12 trail pierce > stay 0.4 & put 5 thing at path delay=0.55 gap=0.04 size=0.6 > rise 0.08 area=0.9 > sink 0.3
+Skewer: put 1 hero at me > fly 1.5 speed=14 & put 1 weapon at me size=1.2 > thrust 3 time=0.25 drag > swing from=0 to=160 r=2.4 time=0.3 drag > fly 3 drag
+Ground slam: put 1 hero at me > strike 1 & put 1 weapon at me size=1.3 > swing from=-150 to=0 r=1.7 time=0.3 lift area=1.2 > sink 0.3 & put 7 thing at path delay=0.35 gap=0.06 size=0.7 zig > rise 0.1 area=0.9 launch=0.6 > stay 0.4 > sink 0.2
+Draining strike: put 1 hero at me > strike 1 & put 1 weapon at me > swing from=-80 to=70 r=1.8 time=0.2 trail & put 7 bit at foe delay=0.25 gap=0.07 scatter=0.5 size=1.2 > fly 0.8 loose ease=out > home wave=0.6 trail heal
+Execution: put 1 hero at me > to foe time=0.4 high=2.5 short=1.2 > strike 1 & put 1 weapon at foe size=2 delay=0.1 > drop 0.45 area=1 trail > stay 0.3 > sink 0.2
+Crosscut: put 1 hero at me > strike 2 every=0.22 & put 2 thing at me size=1.2 gap=0.2 mix fan=80 > thrust 2.4 time=0.16 trail > to center time=0.05 > fly reach speed=15 pierce spin=1 trail
+Counter: put 1 hero at me > stay 0.9 glint > strike 1 & put 1 weapon at ahead turned size=1.1 > stay 0.9 block > swing from=-90 to=90 r=2 time=0.16 trail push=2 & put 3 thing at me fan=40 delay=0.95 size=0.8 > fly 4 pierce trail
+Weapon throw: put 1 hero at me > strike 1 & put 1 weapon at me size=1.1 > fly spin=2.5 trail stop > cling 0.9 rope=me tick > home speed=20 spin=2.5 pierce
+Three-part combo: put 1 hero at me > strike 3 every=0.4 & put 1 weapon at me > swing from=-80 to=80 r=1.8 time=0.2 trail > stay 0.2 > swing from=80 to=-80 r=1.8 time=0.2 trail > stay 0.2 > thrust 3.6 time=0.22 pierce push=2 trail & put 1 thing at me delay=0.95 size=1.2 > fly 5 pierce trail
+# ---- with a bow or crossbow
+Pinning shot: put 1 hero at me > strike 1 & put 1 thing at me size=0.9 delay=0.2 > fly 12 speed=24 drag trail > stay 1 hold
+Splitting arrow: put 1 hero at me > strike 1 & put 1 thing at me size=0.8 delay=0.2 > fly 3 speed=18 trail > split 5 fan=70 > fly 6 speed=18 trail stop > cling 0.4
+Rain of arrows: put 1 hero at me > strike 1 & put 12 thing at me fan=16 gap=0.03 size=0.45 delay=0.2 > fly 2 high=4 speed=16 fade & put 12 thing at aim scatter=size delay=0.8 gap=0.05 size=0.5 > drop 0.22 slant=2 area=0.7 > stay 0.5 > sink 0.2
+Rope arrow: put 1 hero at me > strike 1 > stay 0.25 > to foe time=0.25 short=1.3 ghosts > strike 1 & put 1 thing at me size=0.8 delay=0.2 > fly 12 speed=30 rope=me stop > cling 0.5 rope=me
+Ricochet shot: put 1 hero at me > strike 1 & put 1 thing at me size=0.7 delay=0.2 > bounce 1.8 speed=20 trail
+Charged shot: put 1 hero at me > stay 0.7 glint > strike 1 > fly -1 speed=8 & put 8 bit at me round=1.6 size=1.1 > orbit of=me r=1.6:0.2 turns=0.7 time=0.8 trail & put 1 thing at me size=1.8 delay=0.9 > fly 14 speed=34 pierce push=3 trail
+Whistling arrow: put 1 hero at me > strike 1 & put 1 thing at me size=0.8 delay=0.2 > to aim time=0.4 high=2 trail > stay 0.9 shake pull > land area bits=9
+# ---- your weapon, made better
+Weapon enhancement: put 1 hero at me > strike 6 every=0.5 & each: put 3 bit at foe scatter=0.3 size=1.4 > fly 2.2 loose pierce trail
+Loaded strike: put 1 hero at me > stay 0.6 glint > strike 1 & put 6 bit at me round=1.5 size=1.2 > orbit of=me r=1.5:0.3 turns=0.6 time=0.6 trail & each: put 1 thing at here size=1.5 > fly 5 speed=14 push=1 pierce trail
+Living weapon: put 1 hero at me > strike 6 every=0.6 & each: put 1 thing at here size=0.9 > to foe time=0.12 wave=1 > hop 1 time=0.2 trail > home speed=18 trail
+Shadow strikes: put 1 hero at me > strike 6 every=0.45 & each: put 1 weapon at here faint delay=0.25 > swing from=80 to=-80 r=1.8 time=0.2 trail
+Hanging cuts: put 1 hero at me > strike 6 every=0.4 & each: put 1 thing at foe size=1 delay=0.1 > stay 1 faint > land area=1.4 bits=6
+Leaping edge: put 1 hero at me > strike 6 every=0.5 & each: put 1 motif at foe size=0.6 > hop 2 zip trail > land bits=3 small
+Growing edge: put 1 hero at me > strike 6 every=0.42 & each: put 1 weapon at me swell=0.35 > swing from=-70 to=70 r=1.7 time=0.18 trail
+Marking blows: put 1 hero at me > strike 6 every=0.45 & put 3 motif at foe round=0.8 gap=0.45 delay=0.15 size=0.5 > cling 0.5 round=0.8 > stay 0.1 > gather 0.12 > land area=1.6 bits=5
+Second edge: put 1 hero at me > strike 6 every=0.5 & each: put 1 thing at me size=0.9 > swing from=100 to=-60 r=2.4 time=0.2 trail pierce
+Biting weapon: put 1 hero at me > strike 6 every=0.55 & each: put 2 thing at foe sides=1.8 size=0.7 > to foe time=0.1 pierce > cling 0.4 tick > home heal trail
+# ---- weapons you conjure
+Conjured weapon: put 1 hero at me > strike 6 every=0.45 & each: put 1 weapon at me size=1.3 mix > swing from=-85 to=85 r=1.9 time=0.22 trail
+Twin weapons: put 1 hero at me > strike 6 every=0.4 & each: put 1 weapon at me > swing from=-120 to=20 r=1.8 time=0.2 trail & each: put 1 weapon at me > swing from=120 to=-20 r=1.8 time=0.2 trail
+Giant weapon: put 1 hero at me > stay 0.3 > spin 0.6 speed=0 & put 1 weapon at me size=2.2 > swing from=-150 to=-130 r=2.4 time=0.3 > swing from=-130 to=150 r=2.8 time=0.5 drag trail
+Floating weapon: put 1 weapon at me > rise 0.2 > bite 6 time=last spin > home speed=16
+Weapon rain: put 9 weapon at aim scatter=size gap=0.1 size=0.8 > drop 0.25 slant=1.5 area=0.9 > stay 0.8 > sink 0.2
+Weapon ring: put 6 weapon at me round=1.5 size=0.8 gap=0.05 > drop 0.15 > orbit of=me r=1.5 turns=0.5 time=0.6 > seek 2 speed=24 trail stop late=0.12 > cling 0.4
+Conjured armor: put 5 thing at me round=2.4 size=0.55 gap=0.08 > to me time=0.15 round=0.7 > follow last round=0.7 block > burst 3 time=0.2 pierce push=1
+Weapon wall: put 7 weapon at ahead across=4.6 gap=0.05 size=0.9 turned > drop 0.15 area=0.8 > stay last block > fly 6 speed=20 pierce trail
+# ---- waves, ties, marks
+Moving wave: put 9 thing at me across=5 size=0.6 > fly 8 speed=8 wave=0.4 rope=next cut push=0.6 pierce
+Double wave: put 7 thing at back across=4.4 size=0.6 > fly 7 speed=9 rope=next cut push=0.5 pierce & put 7 motif at beyond across=4.4 size=0.5 turned delay=0.35 > fly 7 speed=9 rope=next cut push=0.5 pierce
+Stampede: put 8 creature at back scatter=2 gap=0.1 size=0.7 > fly 14 speed=9 wave=0.25 push=1 pierce
+Creeping wave: put 12 patch at me across=3.6 gap=0.12 size=0.8 mix > fly 6 speed=3 tick loose leave
+Link to a target: put 1 motif at me size=0.8 > seek 1 speed=20 stop rope=me > cling last rope=me tick thick=0.9 > home rope=me
+Leash: put 1 thing at me > fly speed=24 stop rope=me > cling 0.35 rope=me > home speed=14 rope=me drag
+Siphon: put 1 motif at me size=0.6 > seek 1 speed=20 stop rope=me thick=0.4 > cling last rope=me tick thick=0.4 & put 12 bit at foe delay=0.5 gap=0.18 size=1.3 > home speed=9 wave=0.5 heal
+Three-way link: put 2 motif at me sides=1 size=0.7 > seek 1 speed=18 stop other rope=me > cling last rope=both tick cut thick=0.7
+Mark that detonates: put 1 motif at foe size=1.5 > cling 1.1 grow=1.3:0.5 spin=1 > land area bits=9
+Slow curse: put 1 thing at foe size=0.8 > cling 1.8 grow=0.3:1.5 tick > split 6 fan=360 > fly 3 time=0.25 pierce spin=1
+Stacking mark: put 4 motif at foe round=0.9 gap=0.35 size=0.5 > cling 0.6 round=0.9 > gather 0.12 > land area bits=5
+Contagious mark: put 1 motif at foe size=0.8 > cling 0.7 tick > split 2 > hop 1 time=0.3 high=1 other > cling 0.7 tick > land area=1.2 bits=5
+Mount: put 1 creature at me size=1.6 under > follow 1.6 & put 1 hero at me > fly 9 speed=11 wave=1.2 pierce push=2 & put 9 patch at me gap=0.13 size=0.5 behindyou > stay 0.6 > sink 0.3
+Passive trait: put 1 none at me > stay 0.1
+
+# ---- auras: hardly visible, always there, each one works in its own way
+Footsteps: put 1 none at me > stay always steps & each: put 1 patch at me size=0.7 faint > rise 0.3 > stay 2.5 tick > sink 0.5
+Watchers: put 4 creature at me round=3 size=0.35 faint > orbit of=me r=3:2.4 turns=always wave=0.5 tick
+Reaching tendrils: put 1 none at me > lash always every=0.9 faint thick=0.6 r=4
+Falling motes: put 1 none at me > stay always every=0.3 & each: put 1 bit at me scatter=3.2 size=1 faint > drop 0.8 area=0.6 > sink 0.3
+Drifting mist: put 5 patch at me scatter=2.2 size=1.3 faint > wander always speed=0.5 around=2.6 tick
+Hovering splinters: put 3 thing at me round=1.3 size=0.35 faint > guard always r=1.3 near=3.2 back
+Lighting tiles: put 1 none at me > stay always every=0.5 & each: put 1 patch at foe size=0.8 faint near=3.5 > rise 0.2 area=0.8 > stay 0.6 > sink 0.3
+Ticking hand: put 1 motif at me size=0.4 faint > orbit of=me r=3 turns=always slow rope=me cut thick=0.4
+Bent space: put 6 bit at me round=3.4 faint size=0.9 > to me time=1.6 pull soft > sink 0.1 again
+Whispering threads: put 1 none at me > stay always threads=3.8 faint thick=0.3 tick
+Second shadow: put 1 shade at back faint > follow always late=0.5 strikes
+Growing garden: put 1 none at me > stay always still & each: put 1 thing at me spiral=2.6 size=0.35 faint > rise 0.4 area=0.5 > stay 3 > sink 0.5
+Breathing ground: put 7 patch at me round=1.6 size=0.7 faint > orbit of=me r=1.4:2.4 turns=always breathe tick
+Star signs: put 6 motif at me scatter=3 size=0.3 faint > follow always loose rope=star thick=0.25 cut
+Leaning wind: put 1 none at me > stay always every=0.35 & each: put 1 bit at me scatter=2.5 size=0.9 faint > fly 3 speed=6 wave=0.4 push=0.3 pierce
+Leaping sparks: put 1 none at me > stay always every=1.2 & each: put 1 motif at foe size=0.3 near=4 faint > hop 2 zip trail > sink 0.1
+Turning pages: put 2 thing at me sides=1.6 size=0.4 faint > orbit of=me r=0.9:1.8 turns=always breathe spin=0.3 tick
+Low growl: put 1 none at me > stay always every=1.6 & each: put 5 bit at me arc=100 r=1.2 faint > fly 2 time=0.5 ease=out pierce push=0.4
+Watchful blade: put 1 weapon at me round=1.2 size=0.7 faint > guard always r=1.2 near=2.6 back
+Open eyes: put 1 none at me > stay always every=0.8 & each: put 1 motif at me scatter=3 size=0.6 faint > rise 0.15 > wait 1.5 near=1.2 > land area=1 small
+Sinking floor: put 1 none at me > stay always every=0.7 & each: put 1 patch at foe near=4 size=1 faint > rise 0.4 hold > stay 0.8 tick > sink 0.4
+Aura: put 8 bit at me round=2.6 size=0.9 faint > orbit of=me r=2.2:2.8 turns=always breathe tick
+
+# ---- twists: what happens in the moment the trigger comes true ("said" is the number in the text of the twist)
+Splits in two: put said thing at here fan=110 size=0.6 > fly 3.5 pierce trail
+Bounces: put 1 thing at here size=0.8 > hop said time=0.22 high=1 trail
+Returns to you: put 1 thing at here size=0.9 > home curve=40 spin=2 pierce trail
+Explodes: put 1 none at here > land area=said bits=10
+Repeats weaker: put said thing at me gap=0.25 size=0.7 > to foe time=0.25 wave=0.8 trail pierce > sink 0.1
+Leaves ground behind: put 3 patch at here scatter=0.9 size=1 > rise 0.2 > stay 2.5 tick > sink 0.4
+Pulls enemies in: put 6 bit at here round=3 size=1.2 > to here time=0.35 pull trail > sink 0.1
+Spreads its effect: put 3 bit at here size=1.4 > hop 1 time=0.3 high=0.6 other trail > cling 0.5
+Grows with distance: put 1 motif at here size=1.4 > stay 0.3 grow=0.4:1.6 fade
+Grows with each hit: put 1 motif at here size=0.6 > to me time=0.35 trail > follow 1 ahead=0
+Refunds its cost: put 5 bit at here gap=0.05 size=1.2 scatter=0.6 > home speed=10 trail heal
+Resets its cooldown: put 8 bit at me round=1.6 size=1 > orbit of=me r=1.6:0.2 turns=-1 time=0.5 trail
+Steals a buff: put 1 motif at here size=0.7 > stay 0.2 > home speed=12 trail heal
+Swaps your places: put 1 hero at me > blink foe > stay 0.1 & put 2 bit at here size=1.5 > zip me
+Copies your last spell: put 1 shade at me faint > strike 2 every=0.3 > sink 0.2
+Turns healing into damage: put 4 bit at me gap=0.08 size=1.3 > seek 1.5 trail stop
+Stores damage then releases it: put 7 motif at me round=0.5 size=0.6 > stay 0.3 > burst 3.5 time=0.25 pierce trail
+Links enemies so they share damage: put 1 motif at here size=0.5 > hop said time=0.12 rope=path > stay 1.2 rope=path cut thick=0.5
+Leaves a decoy: put 1 shade at me > stay 2.5 > sink 0.3
+Changes damage type: put 3 motif at here round=0.9 size=0.5 > orbit of=here r=0.9:0.2 turns=1 time=0.3 trail > land small bits=3
+Splits into three rings: put said thing at here round=1.2 size=0.6 > orbit of=here r=0.4:1.8 turns=1 time=0.5 trail pierce
+Splits on the way: put 3 thing at path sides=4 size=0.6 > to foe time=0.25 trail pierce
+Bursts into splinters: put 9 bit at here round=0.2 size=1.4 > fly 3 loose pierce
+Rolls on: put 1 thing at here size=0.9 > fly said speed=9 spin=1 push=0.7 pierce leave
+Bounces off walls: put 1 thing at here size=0.7 > bounce 1.4 speed=16 trail
+Seeks the weakest: put 1 thing at here size=0.7 > stay 0.15 > hop 1 time=0.25 weak trail > land small bits=4
+Pierces everything: put 1 thing at here > fly 10 speed=22 pierce trail
+Circles once: put 1 thing at here size=0.8 > to me time=0.3 > orbit of=me r=0.4:2 turns=1 time=0.6 pierce trail
+Hangs in the air: put 1 thing at here size=0.9 > stay 2 spin=0.4 tick shake > sink 0.2
+Follows your aim: put 1 thing at here size=0.8 > seek 1.5 trail stop other
+Explodes late: put 1 motif at here size=0.9 > stay 1.1 shake grow=0.6:1.4 > land area=3 bits=12
+Explodes in a line: put 6 patch at here line=1 gap=0.07 size=0.7 > rise 0.1 area=0.8 launch=0.5 > sink 0.4
+Explodes twice: put 2 none at here gap=0.35 scatter=0.8 > land area=said bits=7
+Shakes the ground: put 6 patch at here round=1.8 size=0.6 gap=0.03 > rise 0.08 hold > sink 0.4
+Echoes: put 1 thing at here size=1 faint delay=0.8 > rise 0.1 area=1 > sink 0.3
+Echoes elsewhere: put 1 thing at here size=0.9 > zip other > land area=1.2 bits=5
+Echoes from your companion: put 1 creature at me sides=2 size=0.6 > stay 0.2 > bite 1 time=1.2 > sink 0.2
+Grows with every repeat: put 1 thing at foe size=0.7 > rise 0.1 area=0.8 > stay 0.25 grow=1:1.9 > land area=1.6 bits=6
+Leaves a burning trail: put 6 patch at path gap=0.06 size=0.8 > rise 0.15 > stay said tick > sink 0.4
+Leaves a slowing field: put 5 patch at here scatter=1.4 size=1.1 faint > rise 0.2 > stay 2.5 hold > sink 0.4
+Leaves a healing spot: put 3 motif at here round=0.7 size=0.45 > rise 0.2 > stay 2 > home speed=8 heal
+Leaves a mine: put 1 motif at here size=0.6 > drop 0.2 > wait 4 near=1 late=0.8 > land area=1.6 bits=8
+Leaves a dark cloud: put 6 patch at here scatter=1.2 size=1.3 faint > wander 2.5 speed=0.5
+Pushes enemies away: put 5 bit at here arc=120 r=0.4 size=1.4 > fly 2.5 time=0.2 push=2.5 pierce
+Lifts enemies up: put 4 bit at here round=0.6 size=1.2 > rise 0.15 launch=2 > sink 0.6
+Pulls you along: put 1 hero at me > to foe time=0.2 short=1.2 ghosts & put 1 motif at here size=0.5 > stay 0.25 rope=me
+Swings enemies around: put 1 motif at here size=0.6 > orbit of=me r=2.5 turns=1 time=0.6 rope=me drag > fly 4 drag
+Chains them to the spot: put 1 motif at here size=0.7 > drop 0.15 > stay 2 rope=foe hold thick=0.5 > sink 0.2
+Doubles its effect: put 2 motif at here sides=1.2 size=0.6 > to here time=0.15 > land small bits=4
+Passes its effect on: put 1 motif at here size=0.6 > stay 0.2 > hop 1 time=0.35 high=1 other trail > cling 0.6
+Makes its effect last: put 4 bit at here round=0.8 size=1.2 > cling 1.6 round=0.8 tick
+Turns its effect on others: put 3 bit at here round=0.6 size=1.2 > orbit of=foe r=0.8 turns=-1.5 time=0.7 trail
+Sharpens near you: put 1 thing at me size=0.7 > thrust 2 time=0.2 pierce trail
+Gains speed: put 1 thing at me size=0.6 > to foe time=0.12 trail pierce > fly 5 speed=30 trail
+Grows larger: put 6 patch at here round=0.6 size=0.8 > burst 1.6 time=0.3 tick > sink 0.3
+Grows with your wounds: put 5 bit at me gap=0.05 size=1.2 > to foe time=0.3 wave=1 trail > land small bits=2
+Grows with your enemies: put 6 motif at foes size=0.45 gap=0.05 > to me time=0.35 trail > sink 0.1
+Grows with your calm: put 4 motif at me round=1.4 size=0.4 gap=0.15 > orbit of=me r=1.4:0.3 turns=0.6 time=0.7 trail
+Grows with your mana: put 6 bit at me round=1.2 size=1.2 > gather 0.25 > seek 1.5 trail stop
+Grows with every cast: put said bit at me across=1.6 size=1.2 gap=0.06 > follow 1 ahead=1
+Gives back mana: put 4 motif at here size=0.35 gap=0.06 > home speed=11 wave=0.5 heal
+Gives back stamina: put 3 bit at here size=1.4 gap=0.08 > home speed=16 trail heal
+Costs nothing next time: put 1 motif at me size=0.8 > stay 0.6 grow=0.3:1.2 fade
+Pays with health instead: put 5 bit at me gap=0.05 size=1.2 > to foe time=0.2 trail > land small bits=3
+Shortens every cooldown: put 3 motif at me round=1.8 size=0.4 > orbit of=me r=1.8:0.4 turns=-1.5 time=0.6 trail
+Shortens its cooldown: put 1 motif at here size=0.5 > home speed=14 spin=2 trail heal
+Gains a charge: put 1 thing at me sides=1.4 size=0.5 > rise 0.15 > follow 1.5 ahead=-0.6
+Steals speed: put 4 bit at here gap=0.05 size=1.2 > home speed=18 wave=0.8 trail heal
+Steals strength: put 1 thing at here size=0.5 > stay 0.15 > home speed=9 trail heal
+Steals health: put 5 bit at here gap=0.07 scatter=0.4 size=1.3 > home speed=8 wave=0.7 trail heal
+Steals gold: put said motif at here size=0.35 > to scatter r=1.2 time=0.4 high=1.5 spin=1 > stay 0.4 > home speed=12 heal
+Burns away a buff: put 1 motif at here size=0.9 > stay 0.4 shake > land small bits=8
+Brings you behind them: put 1 hero at me > blink behind > stay 0.2 > strike 1
+Throws you clear: put 1 hero at me > fly -4 speed=20 ghosts & put 1 thing at me size=0.7 > fly 1.5 push=1
+Brings you back: put 1 hero at me > stay 0.5 > blink start & put 1 shade at me faint > stay 0.6 rope=me > sink 0.1
+Copies the enemy's spell: put 1 thing at foe size=0.8 > to me time=0.3 > stay 0.15 > seek 1.5 speed=18 trail stop
+Casts itself again later: put 1 motif at me size=0.8 > stay 1 grow=0.3:1 > seek 1.5 speed=20 trail stop
+Blends with your last spell: put 2 thing at me sides=1.6 size=0.6 > orbit of=me r=1:0.4 turns=1 time=0.3 > to foe time=0.2 trail pierce
+Heals your companion: put 4 bit at here gap=0.08 size=1.2 > to me time=0.4 wave=0.8 trail > follow 0.6 ahead=-1.4
+Turns extra healing into a shield: put 5 thing at me round=1.8 size=0.4 > orbit of=me r=1.8:0.9 turns=0.4 time=0.3 > follow 1.5 round=0.9 block
+Heals in one burst: put 8 bit at me round=1.8 size=1.3 > gather 0.2 heal > land small bits=5
+Throws damage back: put 3 thing at me fan=30 size=0.6 > seek 1.5 speed=20 trail stop
+Turns damage into mana: put 5 motif at me round=2 size=0.35 gap=0.05 > to me time=0.3 trail heal
+Turns damage into healing: put 5 bit at me round=2.2 size=1.3 gap=0.05 > orbit of=me r=2.2:0.1 turns=0.5 time=0.4 trail heal
+Holds back death: put 6 thing at me round=1.1 size=0.45 > rise 0.08 > follow 1.4 round=1.1 block > burst 2 time=0.2 push=1.5 pierce
+Ties the enemy to you: put 1 motif at here size=0.5 > cling 2.5 rope=me tick thick=0.5
+Ties you to your companion: put 1 creature at me sides=2 size=0.5 > guard 2.5 r=1.8 near=3 rope=me
+Chains fall together: put 4 bit at here size=1.4 > hop 1 time=0.15 other rope=start cut > land small bits=5
+Leaves two shadows: put 2 shade at me sides=2.4 faint > strike 3 every=0.5 > sink 0.2
+Leaves a statue: put 1 shade at me stone > stay 1.8 pull soft > land area=1.8 bits=10
+Hides you: put 1 hero at me > hide 1.2 soft & put 4 patch at me scatter=0.6 size=0.8 faint > rise 0.1 > sink 0.6
+Raises the fallen: put 1 patch at here size=0.8 > rise 0.2 > sink 0.6 & put 1 shade at here delay=0.2 faint > rise 0.2 > bite 3 time=3 > sink 0.3
+Calls a small helper: put 1 creature at me sides=1.6 size=0.5 > rise 0.15 > bite 3 time=3 > home speed=8
+Turns raw: put 3 bit at foe line=0.5 size=1.6 > thrust 1.4 time=0.12 pierce
+Turns to its opposite: put 6 motif at here round=1 size=0.4 > orbit of=here r=1:0.3 turns=-1 time=0.3 > home speed=12 heal trail
+Hits twice as two types: put 1 motif at here size=0.9 delay=0.25 > drop 0.18 area=1 > land small bits=5
+Rolls the dice: put 2 motif at me size=0.5 gap=0.1 > to foe time=0.5 high=1.5 spin=2 > land small bits=6
+Reveals the hidden: put 5 motif at foes size=0.45 > drop 0.2 > stay 1.2 shake > sink 0.2
+Frees you: put 6 bit at me round=0.7 size=1.4 > burst 2 time=0.2 push=0.5
+Shields you a little: put 4 thing at me round=1.6 size=0.45 > to me time=0.2 round=0.85 > follow 1.6 round=0.85 block

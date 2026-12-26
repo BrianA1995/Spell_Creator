@@ -1,0 +1,107 @@
+# How a delivery is staged. One line per delivery: name: one or more layouts, the spell picks one of them. A delivery with no line uses burst.
+# Layouts: fly, beam, cone, field, ring, fall, rise, dash, blink, trap, wall, totem, form, returning, orbit, chain, swing, wave, link, brand, enchant, conjure, burst, none (nothing to see, only an icon)
+Projectile: fly
+Beam: beam
+Cone: cone
+Ground circle: field
+Ring around you: ring
+Falling from above: fall
+Erupting from below: rise
+Dash: dash
+Teleport: blink
+Trap: trap
+Wall: wall
+Summon: totem
+Transformation: form
+Thrown object that returns: returning
+Orbiting objects: orbit
+Chain between enemies: chain
+Melee swing: swing
+Moving wave: wave
+Link to a target: link
+Mark that detonates: brand
+Weapon enhancement: enchant
+Conjured weapon: conjure
+Passive trait: none
+# The sorts. A few words may follow a layout: "fly many" shows more pieces, "one" a single one, "big" and "small" change its size.
+Homing shot: fly one
+Lobbed shot: lob
+Fan of shots: fan
+Volley: fly many, fan
+Heavy shot: fly one big, lob big
+Spiral shot: fly one
+Sweeping beam: sweep
+Twin beam: beam many
+Pulsing beam: beam
+Thunderclap cone: cone big
+Spray: cone many, fan small
+Fissure: fissure
+Vortex: vortex
+Cloud: cloud
+Rain: rain
+Glyph: field one big
+Growing circle: field
+Wandering circle: vortex small, cloud small
+Double ring: ring many
+Closing ring: vortex big
+Aura: ring, cloud
+Star burst: burst many, fan big
+Whirlwind: whirl
+Meteor: fall one big
+Pillar from above: fall one, burst big
+Carpet of blows: fissure many, rain
+Geyser: rise one big
+Row of spikes: fissure
+Grasping field: rise many
+Leap: lob, dash
+Slide: dash one
+Triple dash: dash many
+Backstep: dash, blink
+Swap: mirror
+Double: mirror
+Vanish and strike: blink
+Mines: mines
+Tripwire: wall small, mines many
+Cage: cage
+Web: web
+Curved wall: wall
+Moving wall: wave
+Dome: cage big, form
+Turret: totem
+Beacon: totem big
+Standing banner: totem one
+Portal: vortex, mirror
+Second skin: form
+Giant form: form big
+Half form: form small
+Spirit form: mirror, form
+Circling throw: orbit one, returning
+Yo-yo: returning
+Tight orbit: orbit small
+Widening orbit: orbit many, whirl
+Released orbit: orbit, fan
+Split chain: chain many
+Closed chain: chain
+Thrust: fly one small, swing one
+Overhead blow: fall one, swing big
+Spinning blow: whirl
+Flurry: swing many
+Uppercut: swing
+Double wave: wave many
+Stampede: wave many big
+Creeping wave: wave, fissure
+Leash: link one
+Siphon: link
+Three-way link: link many, web
+Slow curse: brand
+Stacking mark: brand many
+Contagious mark: brand, cloud
+Loaded strike: enchant
+Living weapon: enchant big
+Twin weapons: conjure many
+Giant weapon: conjure big
+Floating weapon: conjure small
+Weapon rain: fall
+Weapon ring: orbit
+Conjured armor: form
+Weapon wall: wall

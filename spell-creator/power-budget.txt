@@ -1,0 +1,44 @@
+# Power budget. One per line: add, change or delete lines freely. A normal spell gets 100 points; minus gives points back.
+10 damage: 20
+10 healing: 25
+10 shield: 18
+Area instead of single target: 30
+Each extra projectile: 15
+Each pierce: 8
+Each bounce: 12
+Long range: 10
+1 second of stun: 35
+1 second of root: 20
+1 second of slow: 8
+1 second of silence: 15
+10% critical chance: 10
+10% life steal: 20
+Each extra charge: 20
+A twist: 25
+10 mana cost: -10
+10 health cost: -20
+1 second of cast time: -25
+5 extra seconds of cooldown: -20
+Active skill budget: 100
+Passive skill budget: 60
+Companion budget: 75
+1 second of burn: 6
+1 second of bleed: 6
+1 second of poison: 5
+1 second of blind: 12
+1 second of fear: 25
+1 second of charm: 28
+1 second of weaken: 8
+1 second of expose: 10
+1 second of mark: 6
+1 second of haste: 8
+1 second of strengthen: 10
+1 second of reflect: 9
+1 second of invisible: 16
+Cleanse: 20
+10% critical damage: 4
+10% armor penetration: 8
+1 meter of knockback or pull: 6
+1 meter of movement: 5
+Channeling: -15
+10 stamina cost: -10

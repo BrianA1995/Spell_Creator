@@ -1,0 +1,11 @@
+# Ready-made styles for the Art tuning screen. One per line: name: option value; option value. What is not named goes back to usual.
+# 0 to 1: wild complex thick sharp even wear spikes round hot · curves dots · facets lean · length ornament engrave · fresh fx_fill fx_rim. pixels 1-4 · shades 2-6 · outline 0-4 · fx_glow 0.4-1.8 · fx_line 0.7-1.6 · fx_sparks 0.4-2 · fx_steps 8-24 · fx_color 0.6-1.3 · fx_hue -0.08 to 0.08
+Usual:
+Chunky: pixels 3; shades 4; outline 1; complex 0.3; thick 0.75; engrave 0; fx_detail Chunky; fx_steps 9; fx_line 1.4
+Clean and simple: complex 0.2; wear 0; spikes 0; engrave 0; ornament 0.15; even 1; wild 0.5; fx_sparks 0.6; fx_steps 8
+Ornate: complex 0.85; ornament 0.95; engrave 0.8; even 1; spikes 0.3; thick 0.4; facets 0.9
+Ancient ruin: wear 0.8; even 0.6; hot 0.05; engrave 0.6; fx_color 0.65; fx_glow 0.7
+Savage: spikes 0.9; sharp 1; wild 1; even 0.4; wear 0.35; thick 0.7; fx_sparks 1.6
+Soft and round: sharp 0.05; round 1; hot 0.6; spikes 0; curves 0.9; fx_glow 1.4; fx_rim 0.4
+Flat poster: round 0; shades 3; outline 3; hot 0; fx_fill 0.9; fx_steps 8; fx_glow 0.6
+Pure light: hot 1; thick 0.25; outline 0; fx_glow 1.8; fx_fill 0.25; fx_line 0.7; fx_sparks 1.5

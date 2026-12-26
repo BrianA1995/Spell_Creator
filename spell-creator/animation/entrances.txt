@@ -1,0 +1,32 @@
+# Entrances: how a part arrives. One per line, after the colon: channel how much it is off at first, and how it gets there.
+# Channels as in art-motions.txt. Ways: ease, fast, slow, pop (goes a little too far), bounce, snap, steps, elastic, swirl
+Fade in: gone 0.9 ease; suits calm, soft
+Grow: size -0.9 fast; suits growth, life
+Pop in: size -0.9 pop; suits luck, passion
+Drop in: size 1.2 fast; suits heavy, war
+Drop and bounce: size 0.9 bounce; suits luck, earth
+Slam: size 1.6 snap; gone 0.3 snap; suits power, heavy
+Spin in: turn 1.2 fast; size -0.8 fast; suits motion, wind
+Unscrew: turn -1.5 slow; size -0.5 ease; suits craft, metal
+Unfold: stretch -0.9 pop; suits magic, secret
+Unroll: stretch -0.9 slow; suits past, ancient
+Slide in: x -1.4 fast; suits stealth, motion
+Slide from the side: y 1.4 fast; suits stealth, trick
+Swoop: x -1.2 swirl; y -0.8 fast; turn 0.25 fast; suits sky, beast
+Spiral home: round 0.9 swirl; far 1.1 fast; suits fate, magic
+Out of dust: gone 1.0 slow; size 0.25 ease; suits earth, death
+Out of sparks: gone 1.0 steps; suits lightning, craft
+Condense: size 0.8 slow; gone 0.8 slow; suits spirit, water, smoky
+Crystallise: gone 0.9 steps; size -0.3 steps; suits ice, crystal
+Ignite: gone 0.8 snap; size -0.4 elastic; suits fire, heat
+Boil up: size -0.7 elastic; suits poison, acid
+Hatch: gone 0.6 snap; stretch -0.4 elastic; suits life, beast
+Rise from below: size -0.6 slow; y 0.5 slow; suits death, earth
+Step out of shadow: gone 0.9 slow; x -0.4 ease; suits dark, shadow
+Snap into place: turn 0.35 snap; size 0.2 snap; suits order, metal
+Tick into place: turn 0.5 steps; suits time, craft
+Wobble in: size -0.8 elastic; turn 0.1 elastic; suits trick, soft
+Sail in: x -1.8 slow; turn -0.06 slow; suits sea, freedom
+Strike in: x -2.2 snap; stretch 0.7 fast; suits offensive, war
+Awaken: size -0.35 ease; gone 0.5 ease; turn -0.15 slow; suits life, past
+Whirl in: round -1.4 swirl; far 1.4 slow; turn 1.0 slow; suits wind, chaotic

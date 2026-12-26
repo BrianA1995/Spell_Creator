@@ -1,0 +1,101 @@
+# Creatures. One per line. A new line may be just a name; after the colon it can say the body it is drawn with (the "… body" plans in art/drawn-shapes.txt), and what it suits: names of crests (a Dragon crest calls a drake or a lizard) and ideas of crests, the closest first.
+Fox: body Beast; suits Fox, Trick, Forest, Thief, Masquerade, stealth, trick
+Raven: body Bird; suits Raven, Crow, Shadow, Doom, Grave, Prophecy, death, fate
+Hound: body Beast; suits Wolf, Oath, Hunt, Exile, hunt, bond, guard
+Moth: body Insect; suits Moth, Night, Lantern, Candle, Moon, Dream, light, dark
+Serpent: body Snake; suits Serpent, Dragon, Hydra, Sin, Curse, secret, change
+Owl: body Bird; suits Owl, Night, Book, Oracle, mind, truth
+Wisp: body Wisp; suits Light, Lantern, Ghost, Marsh, Aurora, light, magic
+Beetle: body Insect; suits Iron, Machine, Forge, endure, craft
+Cat: body Beast; suits Cat, Luck, Night, Witch, freedom, stealth
+Hare: body Beast; suits Moon, Luck, Meadow, Fear, motion, luck
+Toad: body Beast; suits Marsh, Rain, Witch, Curse, decay, magic
+Lizard: body Beast; suits Dragon, Desert, Serpent, Sun, Fire, heat, change
+Bat: body Imp; suits Night, Shadow, Vampire, Blood, dark, hunger
+Crab: body Crab; suits Coral, Water, Shipwreck, Ocean, sea, guard
+Jellyfish: body Floating; suits Water, Ocean, Dream, Abyss, sea, calm
+Imp: body Imp; suits Sin, Demon, Inferno, Djinn, Carnival, trick, guilt
+Golem: body Golem; suits Avalanche, Stone, Clay, Golem, Titan, Forge, earth, endure
+Sprite: body Insect; suits Forest, Meadow, Garden, Song, magic, kindness
+Hawk: body Bird; suits Eagle, Sun, Hunt, Horizon, sky, hunt
+Spider: body Spider; suits Spider, Needle, Labyrinth, Conspiracy, craft, secret
+Wolf: body Beast; suits Beast, Wolf, Winter, Hunt, Moon, Exile, beast, hunt
+Bear: body Beast; suits Beast, Bear, Hibernation, Mountain, Rage, beast, power
+Boar: body Beast; suits Beast, Rage, Forest, Siege, Frenzy, beast, war
+Stag: body Beast; suits Deer, Forest, Pride, Winter, growth, order
+Rat: body Beast; suits Rat, Plague, Pandemic, Hunger, Plunder, decay, greed
+Mouse: body Beast; suits Fear, Harvest, Hope, fear, stealth
+Squirrel: body Beast; suits Harvest, Forest, motion, greed
+Hedgehog: body Beast; suits Thorn, Needle, guard, fear
+Badger: body Beast; suits Beast, Courage, Clay, earth, war
+Otter: body Beast; suits River, Water, Ocean, sea, bond
+Ferret: body Beast; suits Thief, Heist, trick, greed
+Mole: body Beast; suits Clay, Root, Labyrinth, earth, secret
+Bee: body Insect; suits Bee, Garden, Swarm, Union, order, craft
+Wasp: body Insect; suits Bee, Swarm, Wrath, Rage, war, passion
+Ant: body Insect; suits Dust, Union, Machine, order, bond
+Mantis: body Insect; suits Knife, Executioner, Ambush, Harvest, hunt, sacrifice
+Dragonfly: body Insect; suits Wind, River, Marsh, sky, motion
+Butterfly: body Insect; suits Butterfly, Rebirth, Hope, Garden, change, growth
+Firefly: body Insect; suits Lantern, Night, Memory, Candle, light, past
+Scarab: body Insect; suits Sun, Desert, Eternity, Gold, time, life
+Scorpion: body Crab; suits Desert, Betrayal, Thorn, Revenge, death, war
+Centipede: body Snake; suits Plague, Root, Nightmare, fear, decay
+Snail: body Shell; suits Rain, Peace, Serenity, calm, time
+Slug: body Blob; suits Marsh, Mushroom, Plague, decay
+Worm: body Snake; suits Dust, Harvest, Earthquake, Grave, earth, decay
+Frog: body Beast; suits Rain, Marsh, River, Song, sound, sea
+Newt: body Beast; suits Alchemy, Witch, River, Dragon, magic, change
+Salamander: body Beast; suits Fire, Inferno, Dragon, Ash, Volcano, heat
+Gecko: body Beast; suits Dragon, Glass, Desert, Mirage, freedom, trick
+Turtle: body Shell; suits Time, Ancestor, Ocean, Sanctuary, endure, calm, guard
+Chameleon: body Beast; suits Mask, Masquerade, Mirage, Mirror, change, stealth
+Crow: body Bird; suits Crow, Harvest, Gallows, Murder, death, trick
+Magpie: body Bird; suits Coin, Mirror, Thief, Gold, greed, luck
+Sparrow: body Bird; suits Song, Hope, Wind, kindness, freedom
+Swan: body Bird; suits Dove, Love, Feather, Sorrow, Peace, heart, calm
+Crane: body Bird; suits Dance, Eternity, Feather, order, calm
+Heron: body Bird; suits River, Marsh, Silence, calm, hunt
+Falcon: body Bird; suits Eagle, Horizon, Tournament, Wind, sky, motion
+Vulture: body Bird; suits Ruin, Desert, Famine, Bone, Funeral, death, hunger
+Parrot: body Bird; suits Echo, Carnival, Trick, sound, trick
+Peacock: body Bird; suits Pride, Crown, Eye, Envy, Glory, light
+Rooster: body Bird; suits Dawn, Courage, Sun, light, sound
+Goose: body Bird; suits Wander, Meadow, Pilgrim, freedom, guard
+Hummingbird: body Bird; suits Rose, Love, Garden, motion, heart
+Octopus: body Floating; suits Ink, Kraken, Ocean, Mystery, sea, mind
+Squid: body Floating; suits Ink, Kraken, Leviathan, Abyss, sea, dark
+Eel: body Snake; suits River, Storm, Monsoon, power, sea
+Ray: body Fish; suits Ocean, Water, Abyss, sea, freedom
+Shark: body Fish; suits Shark, Blood, Frenzy, Ocean, sea, hunger
+Whale: body Fish; suits Ocean, Leviathan, Behemoth, Song, sea, past
+Seahorse: body Fish; suits Coral, Pearl, Ocean, sea, luck
+Lobster: body Crab; suits Coral, Banquet, sea, guard
+Starfish: body Floating; suits Star, Coral, Pearl, sea, life
+Pike: body Fish; suits River, Ambush, sea, hunt
+Koi: body Fish; suits Pearl, Fortune, Gold, River, luck, endure
+Lynx: body Beast; suits Beast, Cat, Frost, Winter, stealth, cold
+Panther: body Beast; suits Cat, Shadow, Night, Ambush, stealth, dark
+Lion: body Beast; suits Beast, Lion, Pride, Throne, Courage, Champion, power, heart
+Tiger: body Beast; suits Cat, Wrath, Rage, Tyrant, beast, passion
+Monkey: body Beast; suits Trick, Carnival, Rebellion, trick, freedom
+Goat: body Beast; suits Mountain, Sin, Sacrifice, sacrifice, earth
+Ram: body Beast; suits Mountain, Siege, Bull, power, endure
+Bull: body Beast; suits Beast, Bull, Labyrinth, Behemoth, power, beast
+Horse: body Beast; suits Horse, Wind, Wander, Pilgrim, motion, freedom
+Donkey: body Beast; suits Wander, Mercenary, endure, bond
+Drake: body Dragon; suits Dragon, Fire, Volcano, Legend, heat, power
+Wyrmling: body Dragon; suits Dragon, Frost, Hydra, Legend, Behemoth, greed, beast
+Griffin: body Bird; suits Angel, Eagle, Lion, Legend, Champion, sky, guard
+Phoenix: body Bird; suits Phoenix, Fire, Ash, Rebirth, Sun, heat, life
+Unicorn: body Beast; suits Harmony, Mercy, Paradise, Dream, kindness, magic
+Basilisk: body Beast; suits Dragon, Serpent, Stone, Eye, Curse, fear
+Gargoyle: body Imp; suits Stone, Sanctuary, Judgment, Night, guard, earth
+Homunculus: body Golem; suits Alchemy, Blood, Clay, craft, life
+Slime: body Blob; suits Marsh, Hunger, Alchemy, hunger, change
+Mimic: body Beast; suits Door, Mask, Key, Plunder, trick, greed
+Eyeling: body Blob; suits Eye, Void, Madness, Delirium, truth, mind
+Mandrake: body Golem; suits Root, Ivy, Mushroom, Garden, growth, sound
+Ghostling: body Wisp; suits Ghost, Memory, Funeral, Echo, death, past
+Skeleton: body Golem; suits Bone, Grave, Ritual, death, endure
+Puppet: body Golem; suits Doll, Carnival, Machine, craft, fear

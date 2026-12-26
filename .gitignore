@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# separate tool with its own git history and other games
+/pixel-yak/
+# old copies of the Godot AI addon
+/addons/.godot_ai_update/
